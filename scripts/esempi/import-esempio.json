@@ -1,0 +1,88 @@
+[
+  {
+    "id": "atelier-esempio-ambra-notturna",
+    "nome": "Ambra Notturna",
+    "brand": "Atelier Esempio",
+    "tipo_brand": "Nicchia",
+    "anno": 2026,
+    "profumiere": "Elena Moretti",
+    "genere_percepito": "Unisex",
+    "fascia_prezzo": "Lusso",
+    "concentrazione": "EDP",
+    "famiglia_principale": "Ambrata",
+    "sottofamiglia": "Ambrata Speziata Legnosa",
+    "descrizione_breve": "Un’ambra densa e speziata che apre su agrumi canditi e scivola su incenso, vaniglia e legni scuri.",
+    "immagine": {
+      "url": "",
+      "alt": "Flacone Ambra Notturna di Atelier Esempio",
+      "colore_accento": "#B77A3E"
+    },
+    "piramide": {
+      "testa": ["Bergamotto", "Pepe rosa", "Mandarino candito"],
+      "cuore": ["Ambra", "Cannella", "Incenso", "Iris"],
+      "fondo": ["Vaniglia bourbon", "Benzoino", "Sandalo", "Oud"]
+    },
+    "accordi_principali": [
+      { "nome": "Ambrato", "peso": 92 },
+      { "nome": "Speziato", "peso": 74 },
+      { "nome": "Legnoso", "peso": 60 },
+      { "nome": "Vanigliato", "peso": 52 }
+    ],
+    "metriche": {
+      "longevita_ore_min": 8,
+      "longevita_ore_max": 12,
+      "punteggio_longevita": 4.7,
+      "scia": "Intensa",
+      "punteggio_scia": 4.4,
+      "proiezione": "Intensa",
+      "versatilita": 3.2,
+      "rapporto_qualita_prezzo": 3.9,
+      "valutazione_media": 4.4
+    },
+    "stagioni": { "primavera": 40, "estate": 25, "autunno": 88, "inverno": 96 },
+    "giorno_vs_notte": { "giorno": 35, "notte": 92 },
+    "occasioni": ["Sera/Eventi", "Appuntamento", "Cerimonia"],
+    "prezzi_formati": [
+      { "formato_ml": 2, "tipo": "Sample", "fascia_min": 6, "fascia_max": 10, "nota_canale": "Boutique ufficiale" },
+      { "formato_ml": 10, "tipo": "Decant", "fascia_min": 24, "fascia_max": 32, "nota_canale": "Rivenditore specializzato" },
+      { "formato_ml": 50, "tipo": "Retail", "fascia_min": 120, "fascia_max": 145, "nota_canale": "Boutique ufficiale" },
+      { "formato_ml": 100, "tipo": "Retail", "fascia_min": 185, "fascia_max": 215, "nota_canale": "Boutique ufficiale" }
+    ],
+    "guida_uso": {
+      "punti_consigliati": ["lati_collo", "centro_petto", "polsi", "nuca"],
+      "dove_non_metterlo": [
+        "Su pelle appena rasata o irritata: l’alcol e le spezie possono pizzicare.",
+        "Su seta, lino e tessuti chiari: l’ambra lascia aloni difficili da rimuovere."
+      ],
+      "note_tessuti": "Ottimo su lana, cachemire e cotone scuro: nebulizza a 20–30 cm dall’interno del capo."
+    },
+    "abbinamenti": {
+      "stili_outfit": ["Sartoriale serale", "Total black", "Cappotto in lana"],
+      "note_layering": ["Vaniglia bourbon", "Legni secchi", "Incenso"],
+      "alternative_id": []
+    },
+    "popolarita": 72
+  },
+  {
+    "id": "atelier-esempio-lino-chiaro",
+    "nome": "Lino Chiaro",
+    "brand": "Atelier Esempio",
+    "tipo_brand": "Indie",
+    "anno": 2026,
+    "profumiere": "Marco Villa",
+    "genere_percepito": "Unisex",
+    "concentrazione": "EDT",
+    "famiglia_principale": "Agrumata",
+    "sottofamiglia": "Agrumata Aromatica",
+    "descrizione_breve": "Scheda volutamente minimale: solo i campi essenziali più il prezzo di riferimento al 100 ml. Formati, accordi e metriche mancanti vengono generati automaticamente.",
+    "piramide": {
+      "testa": ["Limone di Sicilia", "Bergamotto"],
+      "cuore": ["Neroli", "Tè verde"],
+      "fondo": ["Muschio bianco", "Cedro"]
+    },
+    "prezzo_100ml": 58,
+    "stagioni": { "primavera": 85, "estate": 95, "autunno": 45, "inverno": 20 },
+    "giorno_vs_notte": { "giorno": 90, "notte": 35 },
+    "occasioni": ["Quotidiano", "Ufficio/Scuola", "Sport/Palestra"]
+  }
+]

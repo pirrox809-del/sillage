@@ -1,0 +1,4975 @@
+[
+  {
+    "id": "creed-millesime-imperial",
+    "nome": "Millésime Impérial",
+    "brand": "Creed",
+    "tipo": "Nicchia",
+    "anno": 1995,
+    "naso": "Olivier Creed e Pierre Bourdon",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Acquatica Agrumata Salata",
+    "descrizione": "Dall'apertura di sale marino e note fruttate al cuore di limone di Sicilia, bergamotto e iris, fino a note marine, muschio e note legnose. Una firma floreale delicata e raffinata. La scia fresca è perfetta anche con il caldo. Delicata ma difficile da dimenticare, portabile da tutti.",
+    "testa": [
+      "Sale marino",
+      "Note fruttate"
+    ],
+    "cuore": [
+      "Limone di Sicilia",
+      "Bergamotto",
+      "Iris",
+      "Mandarino"
+    ],
+    "fondo": [
+      "Note marine",
+      "Muschio",
+      "Note legnose"
+    ],
+    "accordi": [
+      [
+        "Acquatico",
+        95
+      ],
+      [
+        "Agrumato",
+        90
+      ],
+      [
+        "Salato",
+        85
+      ],
+      [
+        "Fruttato",
+        77
+      ],
+      [
+        "Aromatico",
+        72
+      ],
+      [
+        "Talcato",
+        57
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      98,
+      98,
+      51,
+      20
+    ],
+    "gn": [
+      94,
+      20
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Intima",
+    "vers": 4,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 87,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi"
+    ]
+  },
+  {
+    "id": "creed-royal-oud",
+    "nome": "Royal Oud",
+    "brand": "Creed",
+    "tipo": "Nicchia",
+    "anno": 2011,
+    "naso": "Olivier Creed e Julien Rasquinet",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Legnosa Muschiata Talcata",
+    "descrizione": "Testa di pepe rosa, limone e bergamotto di Sicilia, cuore di legno di cedro, angelica e galbano, fondo di sandalo, legno di agar (Oud) e muschio. Una firma ambrata magnetica e opulenta. Il legno dà struttura e profondità. Da riservare ai momenti speciali, unisex, da condividere senza etichette.",
+    "testa": [
+      "Pepe rosa",
+      "Limone",
+      "Bergamotto di Sicilia"
+    ],
+    "cuore": [
+      "Legno di cedro",
+      "Angelica",
+      "Galbano"
+    ],
+    "fondo": [
+      "Sandalo",
+      "Legno di agar (Oud)",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Muschiato",
+        73
+      ],
+      [
+        "Talcato",
+        70
+      ],
+      [
+        "Agrumato",
+        59
+      ],
+      [
+        "Aromatico",
+        55
+      ],
+      [
+        "Speziato",
+        54
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      53,
+      23,
+      91,
+      98
+    ],
+    "gn": [
+      43,
+      64
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.8,
+    "qp": 3.5,
+    "voto": 4.3,
+    "pop": 87,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "creed-viking",
+    "nome": "Viking",
+    "brand": "Creed",
+    "tipo": "Nicchia",
+    "anno": 2017,
+    "naso": "Olivier Creed",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Speziata Verde Agrumata",
+    "descrizione": "Pepe rosa, menta piperita e bergamotto: poi lavanda, chiodi di garofano e rosa bulgara, quindi vetiver, legno di cedro e muschio bianco. Il taglio aromatico la rende pulita e portabile. Una firma aromatica brillante e portabile, perfetta tutti i giorni: dal carattere deciso.",
+    "testa": [
+      "Pepe rosa",
+      "Menta piperita",
+      "Bergamotto",
+      "Limone",
+      "Assenzio",
+      "Arancia"
+    ],
+    "cuore": [
+      "Lavanda",
+      "Chiodi di garofano",
+      "Rosa bulgara",
+      "Pimento",
+      "Rizoma di iris",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Vetiver",
+      "Legno di cedro",
+      "Muschio bianco",
+      "Fava tonka"
+    ],
+    "accordi": [
+      [
+        "Aromatico",
+        95
+      ],
+      [
+        "Speziato",
+        76
+      ],
+      [
+        "Verde",
+        73
+      ],
+      [
+        "Agrumato",
+        71
+      ],
+      [
+        "Lavanda",
+        55
+      ],
+      [
+        "Legnoso",
+        53
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      98,
+      98,
+      72,
+      50
+    ],
+    "gn": [
+      92,
+      20
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.3,
+    "qp": 3.3,
+    "voto": 4,
+    "pop": 83,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "creed-original-vetiver",
+    "nome": "Original Vetiver",
+    "brand": "Creed",
+    "tipo": "Nicchia",
+    "anno": 2004,
+    "naso": "Olivier Creed e Erwin Creed",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Agrumata Aromatica Speziata",
+    "descrizione": "Apre su bergamotto, zenzero e mandarino, con vetiver di Haiti, sandalo e iris nel cuore e muschio e ambra grigia nel fondo. Una firma legnosa calda e sofisticata, da indossare quando vuoi lasciare il segno: portabile da tutti.",
+    "testa": [
+      "Bergamotto",
+      "Zenzero",
+      "Mandarino"
+    ],
+    "cuore": [
+      "Vetiver di Haiti",
+      "Sandalo",
+      "Iris"
+    ],
+    "fondo": [
+      "Muschio",
+      "Ambra grigia"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Legnoso",
+        91
+      ],
+      [
+        "Aromatico",
+        79
+      ],
+      [
+        "Speziato",
+        72
+      ],
+      [
+        "Terroso",
+        67
+      ],
+      [
+        "Talcato",
+        63
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      79,
+      60,
+      89,
+      86
+    ],
+    "gn": [
+      67,
+      43
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 3.9,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 83,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "amouage-guidance",
+    "nome": "Guidance",
+    "brand": "Amouage",
+    "tipo": "Nicchia",
+    "anno": 2023,
+    "naso": "Quentin Bisch",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Legnosa Ambrata Speziata",
+    "descrizione": "Si apre su pera, nocciola e olibano, evolve su osmanto, rosa e zafferano e si chiude su sandalo, vaniglia e Akigalawood. Una firma floreale romantica e delicata, perfetta per un appuntamento: unisex, da condividere senza etichette.",
+    "testa": [
+      "Pera",
+      "Nocciola",
+      "Olibano"
+    ],
+    "cuore": [
+      "Osmanto",
+      "Rosa",
+      "Zafferano",
+      "Gelsomino sambac"
+    ],
+    "fondo": [
+      "Sandalo",
+      "Vaniglia",
+      "Akigalawood",
+      "Ambra grigia",
+      "Labdano"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Ambrato",
+        67
+      ],
+      [
+        "Speziato",
+        64
+      ],
+      [
+        "Fruttato",
+        62
+      ],
+      [
+        "Frutta secca",
+        56
+      ],
+      [
+        "Dolce",
+        54
+      ]
+    ],
+    "p100": 320,
+    "stag": [
+      75,
+      37,
+      91,
+      89
+    ],
+    "gn": [
+      66,
+      41
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 3.9,
+    "qp": 3.1,
+    "voto": 3.8,
+    "pop": 84,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "amouage-reflection-man",
+    "nome": "Reflection Man",
+    "brand": "Amouage",
+    "tipo": "Nicchia",
+    "anno": 2006,
+    "naso": "Lucas Sieuzac",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Legnosa Aromatica Talcata",
+    "descrizione": "Si apre su rosmarino, pepe rosa e petitgrain, evolve su gelsomino, neroli e rizoma di iris e si chiude su sandalo, legno di cedro e vetiver. Una firma floreale delicata e romantica, delicata ma difficile da dimenticare: declinata al maschile con carattere.",
+    "testa": [
+      "Rosmarino",
+      "Pepe rosa",
+      "Petitgrain"
+    ],
+    "cuore": [
+      "Gelsomino",
+      "Neroli",
+      "Rizoma di iris",
+      "Ylang ylang"
+    ],
+    "fondo": [
+      "Sandalo",
+      "Legno di cedro",
+      "Vetiver",
+      "Patchouli"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Floreale bianco",
+        80
+      ],
+      [
+        "Aromatico",
+        66
+      ],
+      [
+        "Talcato",
+        58
+      ],
+      [
+        "Speziato",
+        53
+      ],
+      [
+        "Iridato",
+        51
+      ]
+    ],
+    "p100": 320,
+    "stag": [
+      80,
+      55,
+      79,
+      71
+    ],
+    "gn": [
+      72,
+      31
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.1,
+    "qp": 3.6,
+    "voto": 4.4,
+    "pop": 90,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "amouage-jubilation-xxv-man",
+    "nome": "Jubilation XXV Man",
+    "brand": "Amouage",
+    "tipo": "Nicchia",
+    "anno": 2007,
+    "naso": "Bertrand Duchaufour",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Dolce Speziata Legnosa",
+    "descrizione": "Testa di mora, olibano e labdano, cuore di miele, legno di guaiaco e cannella, fondo di opoponax, legno di agar (Oud) e mirra. Una firma ambrata calda e sensuale. L'ambra avvolge la pelle con calore. Un abbraccio che resta sulla pelle, pensata per lui.",
+    "testa": [
+      "Mora",
+      "Olibano",
+      "Labdano",
+      "Arancia",
+      "Coriandolo",
+      "Dragoncello"
+    ],
+    "cuore": [
+      "Miele",
+      "Legno di guaiaco",
+      "Cannella",
+      "Chiodi di garofano",
+      "Foglia d'alloro",
+      "Rosa"
+    ],
+    "fondo": [
+      "Opoponax",
+      "Legno di agar (Oud)",
+      "Mirra",
+      "Patchouli",
+      "Ambra grigia",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Ambrato",
+        95
+      ],
+      [
+        "Dolce",
+        74
+      ],
+      [
+        "Speziato",
+        65
+      ],
+      [
+        "Legnoso",
+        64
+      ],
+      [
+        "Resinoso",
+        59
+      ],
+      [
+        "Fruttato",
+        56
+      ]
+    ],
+    "p100": 320,
+    "stag": [
+      36,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      27,
+      83
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.6,
+    "voto": 4.4,
+    "pop": 88,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "amouage-beach-hut-man",
+    "nome": "Beach Hut Man",
+    "brand": "Amouage",
+    "tipo": "Nicchia",
+    "anno": 2017,
+    "naso": "Elise Benat",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Verde Legnosa Terrosa",
+    "descrizione": "Menta, galbano e fiore d'arancio su edera, muschio vegetale e vetiver, con note legnose, mirra e patchouli. Una firma aromatica portabile e fresca, il jolly del guardaroba: dal carattere deciso.",
+    "testa": [
+      "Menta",
+      "Galbano",
+      "Fiore d'arancio"
+    ],
+    "cuore": [
+      "Edera",
+      "Muschio vegetale",
+      "Vetiver"
+    ],
+    "fondo": [
+      "Note legnose",
+      "Mirra",
+      "Patchouli"
+    ],
+    "accordi": [
+      [
+        "Verde",
+        95
+      ],
+      [
+        "Legnoso",
+        73
+      ],
+      [
+        "Aromatico",
+        72
+      ],
+      [
+        "Terroso",
+        57
+      ],
+      [
+        "Muschiato",
+        48
+      ],
+      [
+        "Fresco",
+        46
+      ]
+    ],
+    "p100": 320,
+    "stag": [
+      98,
+      98,
+      67,
+      43
+    ],
+    "gn": [
+      95,
+      20
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.3,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 84,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "amouage-epic-man",
+    "nome": "Epic Man",
+    "brand": "Amouage",
+    "tipo": "Nicchia",
+    "anno": 2009,
+    "naso": "Randa Hammami",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Speziata Affumicata Legnosa",
+    "descrizione": "Testa di pepe rosa, olibano e zafferano, cuore di mirra e geranio, fondo di incenso, legno di agar (Oud) e cuoio. Una firma ambrata calda e avvolgente, un abbraccio che resta sulla pelle: dal carattere deciso.",
+    "testa": [
+      "Pepe rosa",
+      "Olibano",
+      "Zafferano",
+      "Noce moscata",
+      "Cardamomo",
+      "Carvi"
+    ],
+    "cuore": [
+      "Mirra",
+      "Geranio"
+    ],
+    "fondo": [
+      "Incenso",
+      "Legno di agar (Oud)",
+      "Cuoio",
+      "Castoreo",
+      "Patchouli",
+      "Legno di cedro"
+    ],
+    "accordi": [
+      [
+        "Ambrato",
+        95
+      ],
+      [
+        "Speziato",
+        87
+      ],
+      [
+        "Affumicato",
+        72
+      ],
+      [
+        "Legnoso",
+        67
+      ],
+      [
+        "Cuoiato",
+        67
+      ],
+      [
+        "Resinoso",
+        61
+      ]
+    ],
+    "p100": 320,
+    "stag": [
+      32,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      20,
+      95
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 84,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia",
+      "fumo"
+    ]
+  },
+  {
+    "id": "amouage-enclave",
+    "nome": "Enclave",
+    "brand": "Amouage",
+    "tipo": "Nicchia",
+    "anno": 2020,
+    "naso": "Julien Rasquinet",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Aromatica Speziata Verde",
+    "descrizione": "Apre su menta piperita, cardamomo e cannella, con olibano, patchouli e vetiver nel cuore e ambra xtreme, labdano e cuoio nel fondo. L'ambra avvolge la pelle con calore. Una firma ambrata calda e sensuale, da riservare ai momenti speciali: senza confini di genere.",
+    "testa": [
+      "Menta piperita",
+      "Cardamomo",
+      "Cannella",
+      "Pepe rosa",
+      "Menta romana"
+    ],
+    "cuore": [
+      "Olibano",
+      "Patchouli",
+      "Vetiver",
+      "Rosa"
+    ],
+    "fondo": [
+      "Ambra xtreme",
+      "Labdano",
+      "Cuoio"
+    ],
+    "accordi": [
+      [
+        "Ambrato",
+        95
+      ],
+      [
+        "Aromatico",
+        83
+      ],
+      [
+        "Speziato",
+        82
+      ],
+      [
+        "Verde",
+        81
+      ],
+      [
+        "Legnoso",
+        72
+      ],
+      [
+        "Resinoso",
+        55
+      ]
+    ],
+    "p100": 320,
+    "stag": [
+      51,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      33,
+      81
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 78,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "maison-francis-kurkdjian-grand-soir",
+    "nome": "Grand Soir",
+    "brand": "Maison Francis Kurkdjian",
+    "tipo": "Nicchia",
+    "anno": 2016,
+    "naso": "Francis Kurkdjian",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Talcata Dolce",
+    "descrizione": "Apre su labdano Spagnolo e arancia, con lavanda e benzoino del siam nel cuore e ambra, vaniglia e fava tonka nel fondo. L'ambra avvolge la pelle con calore. Una firma ambrata opulenta e calda, un abbraccio che resta sulla pelle: senza confini di genere.",
+    "testa": [
+      "Labdano Spagnolo",
+      "Arancia"
+    ],
+    "cuore": [
+      "Lavanda",
+      "Benzoino del siam"
+    ],
+    "fondo": [
+      "Ambra",
+      "Vaniglia",
+      "Fava tonka",
+      "Muschio",
+      "Legno di cedro"
+    ],
+    "accordi": [
+      [
+        "Ambrato",
+        95
+      ],
+      [
+        "Vanigliato",
+        79
+      ],
+      [
+        "Talcato",
+        49
+      ],
+      [
+        "Dolce",
+        48
+      ],
+      [
+        "Aromatico",
+        42
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      41,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      30,
+      78
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.5,
+    "voto": 4.3,
+    "pop": 91,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "maison-francis-kurkdjian-oud-satin-mood",
+    "nome": "Oud Satin Mood",
+    "brand": "Maison Francis Kurkdjian",
+    "tipo": "Nicchia",
+    "anno": 2015,
+    "naso": "Francis Kurkdjian",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Rosa Floreale Oud",
+    "descrizione": "Testa di rosa bulgara, violetta e fragola, cuore di rosa Turca, fondo di legno di agar (Oud), vaniglia e ambra. Una firma ambrata magnetica e avvolgente, da riservare ai momenti speciali: senza confini di genere.",
+    "testa": [
+      "Rosa bulgara",
+      "Violetta",
+      "Fragola"
+    ],
+    "cuore": [
+      "Rosa Turca"
+    ],
+    "fondo": [
+      "Legno di agar (Oud)",
+      "Vaniglia",
+      "Ambra",
+      "Benzoino",
+      "Caramello",
+      "Legno di cedro"
+    ],
+    "accordi": [
+      [
+        "Rosa",
+        95
+      ],
+      [
+        "Floreale",
+        54
+      ],
+      [
+        "Oud",
+        52
+      ],
+      [
+        "Ambrato",
+        51
+      ],
+      [
+        "Vanigliato",
+        50
+      ],
+      [
+        "Talcato",
+        46
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      44,
+      10,
+      96,
+      98
+    ],
+    "gn": [
+      31,
+      76
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 88,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "maison-francis-kurkdjian-baccarat-rouge-540-extrait-de-parfum",
+    "nome": "Baccarat Rouge 540 Extrait de Parfum",
+    "brand": "Maison Francis Kurkdjian",
+    "tipo": "Nicchia",
+    "anno": 2017,
+    "naso": "Francis Kurkdjian",
+    "genere": "Unisex",
+    "conc": "Extrait",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Mandorlata Speziata Legnosa",
+    "descrizione": "Mandorla amara e zafferano su gelsomino Egiziano e cedro della Virginia, con ambra grigia, note legnose e muschio. L'ambra avvolge la pelle con calore. Una firma ambrata opulenta e calda, da riservare ai momenti speciali: unisex, da condividere senza etichette.",
+    "testa": [
+      "Mandorla amara",
+      "Zafferano"
+    ],
+    "cuore": [
+      "Gelsomino Egiziano",
+      "Cedro della Virginia"
+    ],
+    "fondo": [
+      "Ambra grigia",
+      "Note legnose",
+      "Muschio",
+      "Ambroxan",
+      "Cashmeran"
+    ],
+    "accordi": [
+      [
+        "Ambrato",
+        95
+      ],
+      [
+        "Mandorla",
+        91
+      ],
+      [
+        "Speziato",
+        82
+      ],
+      [
+        "Legnoso",
+        81
+      ],
+      [
+        "Muschiato",
+        76
+      ],
+      [
+        "Animalico",
+        70
+      ]
+    ],
+    "p100": 390,
+    "stag": [
+      36,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      29,
+      79
+    ],
+    "long": [
+      11,
+      14
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 89,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "maison-francis-kurkdjian-gentle-fluidity-gold",
+    "nome": "Gentle Fluidity Gold",
+    "brand": "Maison Francis Kurkdjian",
+    "tipo": "Nicchia",
+    "anno": 2019,
+    "naso": "Francis Kurkdjian",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Talcata Muschiata",
+    "descrizione": "Testa di bacche di ginepro e noce moscata, cuore di coriandolo, fondo di vaniglia, muschio e caramello. Il fondo goloso allunga la scia. Una firma ambrata sensuale e magnetica, da riservare ai momenti speciali: senza confini di genere.",
+    "testa": [
+      "Bacche di ginepro",
+      "Noce moscata"
+    ],
+    "cuore": [
+      "Coriandolo"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Muschio",
+      "Caramello",
+      "Amberwood"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Talcato",
+        70
+      ],
+      [
+        "Muschiato",
+        69
+      ],
+      [
+        "Dolce",
+        53
+      ],
+      [
+        "Speziato",
+        50
+      ],
+      [
+        "Aromatico",
+        49
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      42,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      31,
+      75
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.4,
+    "voto": 4.1,
+    "pop": 86,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "maison-francis-kurkdjian-724",
+    "nome": "724",
+    "brand": "Maison Francis Kurkdjian",
+    "tipo": "Nicchia",
+    "anno": 2022,
+    "naso": "Francis Kurkdjian",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Aldeidica Muschiata Agrumata",
+    "descrizione": "Apre su aldeidi e bergamotto di Calabria, con gelsomino Egiziano, filadelfo (Fior d'angelo) e pisello odoroso nel cuore e muschio bianco e sandalo nel fondo. Le aldeidi aggiungono uno splendore classico. Una firma floreale elegante e luminosa, ideale quando vuoi farti notare senza alzare la voce: unisex, da condividere senza etichette.",
+    "testa": [
+      "Aldeidi",
+      "Bergamotto di Calabria"
+    ],
+    "cuore": [
+      "Gelsomino Egiziano",
+      "Filadelfo (Fior d'angelo)",
+      "Pisello odoroso"
+    ],
+    "fondo": [
+      "Muschio bianco",
+      "Sandalo"
+    ],
+    "accordi": [
+      [
+        "Aldeidico",
+        95
+      ],
+      [
+        "Floreale bianco",
+        93
+      ],
+      [
+        "Muschiato",
+        81
+      ],
+      [
+        "Agrumato",
+        73
+      ],
+      [
+        "Fresco",
+        73
+      ],
+      [
+        "Talcato",
+        68
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      98,
+      98,
+      54,
+      27
+    ],
+    "gn": [
+      91,
+      20
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Intima",
+    "vers": 4,
+    "qp": 3.2,
+    "voto": 3.9,
+    "pop": 81,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "maison-francis-kurkdjian-amyris-homme",
+    "nome": "Amyris Homme",
+    "brand": "Maison Francis Kurkdjian",
+    "tipo": "Nicchia",
+    "anno": 2012,
+    "naso": "Francis Kurkdjian",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Legnosa Agrumata Iridata",
+    "descrizione": "Dall'apertura di mandarino di Sicilia e rosmarino al cuore di amyris, iris e cioccolato al latte, fino a fava tonka e legno di agar (Oud). Una firma aromatica pulita e brillante, da tenere a portata di mano: pensata per lui.",
+    "testa": [
+      "Mandarino di Sicilia",
+      "Rosmarino"
+    ],
+    "cuore": [
+      "Amyris",
+      "Iris",
+      "Cioccolato al latte",
+      "Cocco",
+      "Caffè"
+    ],
+    "fondo": [
+      "Fava tonka",
+      "Legno di agar (Oud)"
+    ],
+    "accordi": [
+      [
+        "Aromatico",
+        95
+      ],
+      [
+        "Legnoso",
+        87
+      ],
+      [
+        "Agrumato",
+        71
+      ],
+      [
+        "Iridato",
+        62
+      ],
+      [
+        "Dolce",
+        62
+      ],
+      [
+        "Vanigliato",
+        61
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      88,
+      70,
+      85,
+      73
+    ],
+    "gn": [
+      85,
+      24
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.3,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 83,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "parfums-de-marly-delina",
+    "nome": "Delina",
+    "brand": "Parfums de Marly",
+    "tipo": "Nicchia",
+    "anno": 2017,
+    "naso": "Quentin Bisch",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Rosa Fruttata Fresca",
+    "descrizione": "Dall'apertura di litchi, rabarbaro e bergamotto al cuore di rosa Turca, peonia e muschio, fino a Cashmeran, incenso e legno di cedro. Una firma floreale romantica e delicata. La rosa è il cuore luminoso della composizione. Delicata ma difficile da dimenticare, dichiaratamente femminile.",
+    "testa": [
+      "Litchi",
+      "Rabarbaro",
+      "Bergamotto",
+      "Noce moscata",
+      "Ribes nero"
+    ],
+    "cuore": [
+      "Rosa Turca",
+      "Peonia",
+      "Muschio",
+      "Petalia",
+      "Vaniglia"
+    ],
+    "fondo": [
+      "Cashmeran",
+      "Incenso",
+      "Legno di cedro",
+      "Vetiver di Haiti",
+      "Caramello"
+    ],
+    "accordi": [
+      [
+        "Rosa",
+        95
+      ],
+      [
+        "Floreale",
+        84
+      ],
+      [
+        "Fruttato",
+        75
+      ],
+      [
+        "Fresco",
+        73
+      ],
+      [
+        "Muschiato",
+        56
+      ],
+      [
+        "Aromatico",
+        54
+      ]
+    ],
+    "p100": 290,
+    "stag": [
+      98,
+      94,
+      60,
+      38
+    ],
+    "gn": [
+      85,
+      20
+    ],
+    "long": [
+      6,
+      8
+    ],
+    "scia": "Moderata",
+    "vers": 3.8,
+    "qp": 3.2,
+    "voto": 3.9,
+    "pop": 87,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "nuca",
+      "dietro_orecchie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "parfums-de-marly-herod",
+    "nome": "Herod",
+    "brand": "Parfums de Marly",
+    "tipo": "Nicchia",
+    "anno": 2012,
+    "naso": "Olivier Pescheux",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Speziata",
+    "sottofamiglia": "Speziata Tabaccata Vanigliata Ambrata",
+    "descrizione": "Testa di cannella e pepperwood, cuore di foglia di tabacco, incenso e osmanto, fondo di vaniglia, iso e super e legno di cedro. Una firma speziata calda e avvolgente. Il tabacco scalda il fondo. Perfetta per un appuntamento, pensata per lui.",
+    "testa": [
+      "Cannella",
+      "Pepperwood"
+    ],
+    "cuore": [
+      "Foglia di tabacco",
+      "Incenso",
+      "Osmanto",
+      "Labdano"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Iso e super",
+      "Legno di cedro",
+      "Muschio",
+      "Olio di cypriol o nagarmotha",
+      "Vetiver"
+    ],
+    "accordi": [
+      [
+        "Tabacco",
+        95
+      ],
+      [
+        "Vanigliato",
+        88
+      ],
+      [
+        "Speziato",
+        79
+      ],
+      [
+        "Ambrato",
+        79
+      ],
+      [
+        "Cannella",
+        78
+      ],
+      [
+        "Dolce",
+        77
+      ]
+    ],
+    "p100": 290,
+    "stag": [
+      38,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      23,
+      95
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.6,
+    "voto": 4.4,
+    "pop": 90,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "parfums-de-marly-althair",
+    "nome": "Althaïr",
+    "brand": "Parfums de Marly",
+    "tipo": "Nicchia",
+    "anno": 2023,
+    "naso": "Hamid Merati-Kashani e Ilias Ermenidis",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Dolce Vanigliata Speziata",
+    "descrizione": "Cannella, fiore d'arancio e cardamomo su vaniglia Bourbon e elemi, con pralina, muschio e Ambroxan. Il tocco dolce la rende immediata. Una firma ambrata magnetica e sensuale, da riservare ai momenti speciali: declinata al maschile con carattere.",
+    "testa": [
+      "Cannella",
+      "Fiore d'arancio",
+      "Cardamomo",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Vaniglia Bourbon",
+      "Elemi"
+    ],
+    "fondo": [
+      "Pralina",
+      "Muschio",
+      "Ambroxan",
+      "Fava tonka",
+      "Legno di guaiaco",
+      "Mandorla caramellata"
+    ],
+    "accordi": [
+      [
+        "Dolce",
+        95
+      ],
+      [
+        "Vanigliato",
+        92
+      ],
+      [
+        "Speziato",
+        83
+      ],
+      [
+        "Cannella",
+        64
+      ],
+      [
+        "Aromatico",
+        61
+      ],
+      [
+        "Talcato",
+        59
+      ]
+    ],
+    "p100": 290,
+    "stag": [
+      37,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      26,
+      85
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.6,
+    "voto": 4.4,
+    "pop": 91,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "parfums-de-marly-delina-exclusif",
+    "nome": "Delina Exclusif",
+    "brand": "Parfums de Marly",
+    "tipo": "Nicchia",
+    "anno": 2018,
+    "naso": "Quentin Bisch",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Rosa Fruttata Vanigliata",
+    "descrizione": "Apre su litchi, pera e bergamotto, con rosa Turca, legno di agar (Oud) e incenso nel cuore e vaniglia, ambra e note legnose nel fondo. La rosa è il cuore luminoso della composizione. Una firma ambrata sensuale e magnetica, perfetta per le serate importanti: luminosa e femminile.",
+    "testa": [
+      "Litchi",
+      "Pera",
+      "Bergamotto",
+      "Pepe rosa",
+      "Pompelmo"
+    ],
+    "cuore": [
+      "Rosa Turca",
+      "Legno di agar (Oud)",
+      "Incenso"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Ambra",
+      "Note legnose",
+      "Muschio",
+      "Evernyl",
+      "Vetiver"
+    ],
+    "accordi": [
+      [
+        "Rosa",
+        95
+      ],
+      [
+        "Fruttato",
+        81
+      ],
+      [
+        "Vanigliato",
+        74
+      ],
+      [
+        "Ambrato",
+        72
+      ],
+      [
+        "Tropicale",
+        58
+      ],
+      [
+        "Fresco",
+        56
+      ]
+    ],
+    "p100": 290,
+    "stag": [
+      62,
+      37,
+      86,
+      94
+    ],
+    "gn": [
+      38,
+      73
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 3.1,
+    "qp": 3.4,
+    "voto": 4.1,
+    "pop": 86,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "parfums-de-marly-percival",
+    "nome": "Percival",
+    "brand": "Parfums de Marly",
+    "tipo": "Nicchia",
+    "anno": 2018,
+    "naso": "Hamid Merati-Kashani",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Agrumata",
+    "sottofamiglia": "Agrumata Ambrata Aromatica Legnosa",
+    "descrizione": "Dall'apertura di lavanda, mandarino e bergamotto al cuore di Hedione, violetta e gelsomino, fino a Ambroxan, amberwood e muschio. Una firma agrumata luminosa e rivitalizzante. L'ambra avvolge la pelle con calore. Il jolly per le giornate piene, portabile da tutti.",
+    "testa": [
+      "Lavanda",
+      "Mandarino",
+      "Bergamotto",
+      "Geranio",
+      "Pepe rosa"
+    ],
+    "cuore": [
+      "Hedione",
+      "Violetta",
+      "Gelsomino",
+      "Coriandolo",
+      "Cannella",
+      "Cardamomo"
+    ],
+    "fondo": [
+      "Ambroxan",
+      "Amberwood",
+      "Muschio",
+      "Abete balsamico (Abies balsamea)",
+      "Clearwood",
+      "Fava tonka"
+    ],
+    "accordi": [
+      [
+        "Ambrato",
+        95
+      ],
+      [
+        "Aromatico",
+        86
+      ],
+      [
+        "Agrumato",
+        85
+      ],
+      [
+        "Legnoso",
+        84
+      ],
+      [
+        "Speziato",
+        83
+      ],
+      [
+        "Muschiato",
+        79
+      ]
+    ],
+    "p100": 290,
+    "stag": [
+      93,
+      76,
+      77,
+      58
+    ],
+    "gn": [
+      83,
+      29
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.1,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 86,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito"
+    ],
+    "flags": [
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "parfums-de-marly-valaya",
+    "nome": "Valaya",
+    "brand": "Parfums de Marly",
+    "tipo": "Nicchia",
+    "anno": 2023,
+    "naso": "Quentin Bisch",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Muschiata Agrumata Fresca",
+    "descrizione": "Si apre su aldeidi, pesca bianca e bergamotto, evolve su fiore d'arancio, mughetto e petalia e si chiude su muschio, Ambroxan e Akigalawood. Una firma floreale luminosa e delicata. La carezza muschiata la avvicina alla pelle. Un classico che non stanca mai, pensata per lei.",
+    "testa": [
+      "Aldeidi",
+      "Pesca bianca",
+      "Bergamotto",
+      "Mandarino"
+    ],
+    "cuore": [
+      "Fiore d'arancio",
+      "Mughetto",
+      "Petalia",
+      "Nympheal",
+      "Vetiver",
+      "Mahonia"
+    ],
+    "fondo": [
+      "Muschio",
+      "Ambroxan",
+      "Akigalawood",
+      "Vaniglia"
+    ],
+    "accordi": [
+      [
+        "Muschiato",
+        95
+      ],
+      [
+        "Agrumato",
+        91
+      ],
+      [
+        "Floreale bianco",
+        80
+      ],
+      [
+        "Fresco",
+        80
+      ],
+      [
+        "Aldeidico",
+        73
+      ],
+      [
+        "Talcato",
+        66
+      ]
+    ],
+    "p100": 290,
+    "stag": [
+      98,
+      98,
+      52,
+      23
+    ],
+    "gn": [
+      93,
+      20
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Intima",
+    "vers": 4,
+    "qp": 3.2,
+    "voto": 3.9,
+    "pop": 84,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "parfums-de-marly-oajan",
+    "nome": "Oajan",
+    "brand": "Parfums de Marly",
+    "tipo": "Nicchia",
+    "anno": 2013,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Speziata Vanigliata Cannellata",
+    "descrizione": "Testa di cannella, miele e osmanto, cuore di benzoino, labdano e ambra grigia, fondo di vaniglia, fava tonka e muschio. Una firma ambrata sensuale e calda, un abbraccio che resta sulla pelle: portabile da tutti.",
+    "testa": [
+      "Cannella",
+      "Miele",
+      "Osmanto"
+    ],
+    "cuore": [
+      "Benzoino",
+      "Labdano",
+      "Ambra grigia",
+      "Artemisia"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Fava tonka",
+      "Muschio",
+      "Patchouli"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Ambrato",
+        94
+      ],
+      [
+        "Vanigliato",
+        91
+      ],
+      [
+        "Cannella",
+        83
+      ],
+      [
+        "Miele",
+        77
+      ],
+      [
+        "Dolce",
+        74
+      ]
+    ],
+    "p100": 290,
+    "stag": [
+      29,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      20,
+      95
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.6,
+    "voto": 4.4,
+    "pop": 88,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "parfums-de-marly-carlisle",
+    "nome": "Carlisle",
+    "brand": "Parfums de Marly",
+    "tipo": "Nicchia",
+    "anno": 2015,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Vanigliata Patchouli Speziata",
+    "descrizione": "Noce moscata, mela verde e zafferano: poi fava tonka, rosa e osmanto, quindi patchouli, vaniglia e opoponax. Il fondo goloso allunga la scia. Una firma floreale raffinata e elegante, un classico che non stanca mai: unisex, da condividere senza etichette.",
+    "testa": [
+      "Noce moscata",
+      "Mela verde",
+      "Zafferano"
+    ],
+    "cuore": [
+      "Fava tonka",
+      "Rosa",
+      "Osmanto",
+      "Davana"
+    ],
+    "fondo": [
+      "Patchouli",
+      "Vaniglia",
+      "Opoponax"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Patchouli",
+        80
+      ],
+      [
+        "Speziato",
+        71
+      ],
+      [
+        "Resinoso",
+        63
+      ],
+      [
+        "Fruttato",
+        63
+      ],
+      [
+        "Legnoso",
+        63
+      ]
+    ],
+    "p100": 290,
+    "stag": [
+      74,
+      35,
+      92,
+      91
+    ],
+    "gn": [
+      60,
+      51
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 3.9,
+    "qp": 3.6,
+    "voto": 4.4,
+    "pop": 88,
+    "occasioni": [
+      "Appuntamento",
+      "Quotidiano",
+      "Sera/Eventi"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "xerjoff-erba-pura",
+    "nome": "Erba Pura",
+    "brand": "Xerjoff",
+    "tipo": "Nicchia",
+    "anno": 2019,
+    "naso": "Christian Carbonnel e Laura Santander",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Agrumata Fruttata Dolce",
+    "descrizione": "Testa di arancia di Sicilia, bergamotto di Calabria e limone di Sicilia, cuore di frutti, fondo di muschio bianco, vaniglia del Madagascar e ambra. Una firma ambrata sensuale e avvolgente. L'apertura sferzante mette subito di buon umore. Perfetta per le serate importanti, unisex, da condividere senza etichette.",
+    "testa": [
+      "Arancia di Sicilia",
+      "Bergamotto di Calabria",
+      "Limone di Sicilia"
+    ],
+    "cuore": [
+      "Frutti"
+    ],
+    "fondo": [
+      "Muschio bianco",
+      "Vaniglia del Madagascar",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Fruttato",
+        94
+      ],
+      [
+        "Dolce",
+        80
+      ],
+      [
+        "Muschiato",
+        72
+      ],
+      [
+        "Talcato",
+        65
+      ],
+      [
+        "Vanigliato",
+        61
+      ]
+    ],
+    "p100": 300,
+    "stag": [
+      60,
+      33,
+      87,
+      97
+    ],
+    "gn": [
+      46,
+      63
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Intensa",
+    "vers": 2.9,
+    "qp": 3.1,
+    "voto": 3.8,
+    "pop": 86,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "xerjoff-alexandria-ii",
+    "nome": "Alexandria II",
+    "brand": "Xerjoff",
+    "tipo": "Nicchia",
+    "anno": 2012,
+    "naso": "Chris Maurice",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Legnosa Talcata Lavandata",
+    "descrizione": "Si apre su legno di palissandro, lavanda e cannella, evolve su rosa, legno di cedro e mughetto e si chiude su legno di agar (Oud), sandalo e ambra. Una firma ambrata opulenta e calda. Il legno dà struttura e profondità. Perfetta per le serate importanti, unisex, da condividere senza etichette.",
+    "testa": [
+      "Legno di palissandro",
+      "Lavanda",
+      "Cannella",
+      "Mela"
+    ],
+    "cuore": [
+      "Rosa",
+      "Legno di cedro",
+      "Mughetto"
+    ],
+    "fondo": [
+      "Legno di agar (Oud)",
+      "Sandalo",
+      "Ambra",
+      "Vaniglia",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Ambrato",
+        66
+      ],
+      [
+        "Talcato",
+        64
+      ],
+      [
+        "Lavanda",
+        62
+      ],
+      [
+        "Oud",
+        62
+      ],
+      [
+        "Speziato",
+        61
+      ]
+    ],
+    "p100": 300,
+    "stag": [
+      39,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      29,
+      80
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 87,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "xerjoff-40-knots",
+    "nome": "40 Knots",
+    "brand": "Xerjoff",
+    "tipo": "Nicchia",
+    "anno": 2012,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Legnosa Acquatica Salata",
+    "descrizione": "Note legnose e legno di cedro su sale e acqua di mare, con note verdi. Il legno dà struttura e profondità. Una firma aromatica brillante e portabile, da tenere a portata di mano: portabile da tutti.",
+    "testa": [
+      "Note legnose",
+      "Legno di cedro"
+    ],
+    "cuore": [
+      "Sale",
+      "Acqua di mare"
+    ],
+    "fondo": [
+      "Note verdi"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Acquatico",
+        64
+      ],
+      [
+        "Salato",
+        60
+      ],
+      [
+        "Verde",
+        48
+      ],
+      [
+        "Aromatico",
+        48
+      ]
+    ],
+    "p100": 300,
+    "stag": [
+      98,
+      96,
+      72,
+      50
+    ],
+    "gn": [
+      94,
+      20
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.3,
+    "qp": 3.5,
+    "voto": 4.3,
+    "pop": 87,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": []
+  },
+  {
+    "id": "xerjoff-torino21",
+    "nome": "Torino21",
+    "brand": "Xerjoff",
+    "tipo": "Nicchia",
+    "anno": 2021,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Speziata Verde Agrumata",
+    "descrizione": "Menta, limone e basilico: poi ribes nero, rosmarino e lavanda, quindi muschio e verbena. Il taglio aromatico la rende pulita e portabile. Una firma aromatica pulita e dinamica, il jolly del guardaroba: senza confini di genere.",
+    "testa": [
+      "Menta",
+      "Limone",
+      "Basilico",
+      "Timo"
+    ],
+    "cuore": [
+      "Ribes nero",
+      "Rosmarino",
+      "Lavanda",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Muschio",
+      "Verbena"
+    ],
+    "accordi": [
+      [
+        "Aromatico",
+        95
+      ],
+      [
+        "Speziato",
+        79
+      ],
+      [
+        "Verde",
+        76
+      ],
+      [
+        "Agrumato",
+        58
+      ],
+      [
+        "Muschiato",
+        43
+      ]
+    ],
+    "p100": 300,
+    "stag": [
+      98,
+      98,
+      68,
+      45
+    ],
+    "gn": [
+      91,
+      20
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.3,
+    "qp": 3.6,
+    "voto": 4.4,
+    "pop": 89,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "xerjoff-tony-iommi-monkey-special",
+    "nome": "Tony Iommi Monkey Special",
+    "brand": "Xerjoff",
+    "tipo": "Nicchia",
+    "anno": 2021,
+    "naso": "Chris Maurice",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Gourmand",
+    "sottofamiglia": "Gourmand Speziata Legnosa Dolce",
+    "descrizione": "Dall'apertura di rum, frutto della passione e geranio al cuore di patchouli di singapore, cannella e cuoio, fino a caramello, vaniglia e fava tonka. Una firma gourmand confortante e cremosa, perfetta per l'inverno: senza confini di genere.",
+    "testa": [
+      "Rum",
+      "Frutto della passione",
+      "Geranio",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Patchouli di singapore",
+      "Cannella",
+      "Cuoio",
+      "Rosa bulgara"
+    ],
+    "fondo": [
+      "Caramello",
+      "Vaniglia",
+      "Fava tonka",
+      "Sandalo",
+      "Labdano",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Legnoso",
+        87
+      ],
+      [
+        "Dolce",
+        80
+      ],
+      [
+        "Alcolico",
+        70
+      ],
+      [
+        "Patchouli",
+        69
+      ],
+      [
+        "Vanigliato",
+        68
+      ]
+    ],
+    "p100": 300,
+    "stag": [
+      42,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      28,
+      79
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.5,
+    "voto": 4.3,
+    "pop": 86,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "xerjoff-xj-1861-renaissance",
+    "nome": "XJ 1861 Renaissance",
+    "brand": "Xerjoff",
+    "tipo": "Nicchia",
+    "anno": 2011,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Agrumata",
+    "sottofamiglia": "Agrumata Verde Aromatica Speziata",
+    "descrizione": "Testa di limone di Amalfi, tangerino e bergamotto, cuore di menta, mughetto e rosa, fondo di muschio, cedro della Virginia e patchouli. Una firma agrumata luminosa e fresca, il jolly per le giornate piene: senza confini di genere.",
+    "testa": [
+      "Limone di Amalfi",
+      "Tangerino",
+      "Bergamotto",
+      "Petitgrain"
+    ],
+    "cuore": [
+      "Menta",
+      "Mughetto",
+      "Rosa"
+    ],
+    "fondo": [
+      "Muschio",
+      "Cedro della Virginia",
+      "Patchouli",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Verde",
+        64
+      ],
+      [
+        "Aromatico",
+        64
+      ],
+      [
+        "Speziato",
+        53
+      ],
+      [
+        "Legnoso",
+        46
+      ],
+      [
+        "Floreale bianco",
+        45
+      ]
+    ],
+    "p100": 300,
+    "stag": [
+      98,
+      98,
+      56,
+      23
+    ],
+    "gn": [
+      95,
+      20
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Intima",
+    "vers": 4.1,
+    "qp": 3.5,
+    "voto": 4.3,
+    "pop": 86,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Sport/Palestra",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "kilian-love-dont-be-shy",
+    "nome": "Love Don't Be Shy",
+    "brand": "Kilian",
+    "tipo": "Nicchia",
+    "anno": 2007,
+    "naso": "Calice Becker",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Dolce Floreale Vanigliata",
+    "descrizione": "Neroli, bergamotto e pepe rosa su fiore d'arancio, caprifoglio e gelsomino, con zucchero, vaniglia e caramello. Il tocco dolce la rende immediata. Una firma ambrata sensuale e avvolgente, da riservare ai momenti speciali: luminosa e femminile.",
+    "testa": [
+      "Neroli",
+      "Bergamotto",
+      "Pepe rosa",
+      "Coriandolo"
+    ],
+    "cuore": [
+      "Fiore d'arancio",
+      "Caprifoglio",
+      "Gelsomino",
+      "Marshmallow",
+      "Iris",
+      "Rosa"
+    ],
+    "fondo": [
+      "Zucchero",
+      "Vaniglia",
+      "Caramello",
+      "Muschio",
+      "Zibetto",
+      "Labdano"
+    ],
+    "accordi": [
+      [
+        "Dolce",
+        95
+      ],
+      [
+        "Floreale bianco",
+        90
+      ],
+      [
+        "Vanigliato",
+        72
+      ],
+      [
+        "Agrumato",
+        61
+      ],
+      [
+        "Caramello",
+        58
+      ],
+      [
+        "Talcato",
+        56
+      ]
+    ],
+    "p100": 250,
+    "stag": [
+      51,
+      13,
+      97,
+      98
+    ],
+    "gn": [
+      37,
+      71
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.3,
+    "voto": 4,
+    "pop": 87,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "kilian-black-phantom",
+    "nome": "Black Phantom",
+    "brand": "Kilian",
+    "tipo": "Nicchia",
+    "anno": 2017,
+    "naso": "Sidonie Lancesseur",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Dolce Speziata Caramellata",
+    "descrizione": "Dall'apertura di rum al cuore di cioccolato fondente, caffè e mandorla, fino a caramello, canna da zucchero e sandalo. Una firma ambrata sensuale e avvolgente, un abbraccio che resta sulla pelle: unisex, da condividere senza etichette.",
+    "testa": [
+      "Rum"
+    ],
+    "cuore": [
+      "Cioccolato fondente",
+      "Caffè",
+      "Mandorla",
+      "Eliotropio"
+    ],
+    "fondo": [
+      "Caramello",
+      "Canna da zucchero",
+      "Sandalo",
+      "Vaniglia",
+      "Fava tonka",
+      "Vetiver"
+    ],
+    "accordi": [
+      [
+        "Dolce",
+        95
+      ],
+      [
+        "Speziato",
+        87
+      ],
+      [
+        "Caramello",
+        65
+      ],
+      [
+        "Cioccolato",
+        64
+      ],
+      [
+        "Caffè",
+        64
+      ],
+      [
+        "Alcolico",
+        62
+      ]
+    ],
+    "p100": 250,
+    "stag": [
+      38,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      23,
+      89
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.4,
+    "voto": 4.1,
+    "pop": 87,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "kilian-back-to-black",
+    "nome": "Back to Black",
+    "brand": "Kilian",
+    "tipo": "Nicchia",
+    "anno": 2009,
+    "naso": "Calice Becker",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Dolce Mielata Tabaccata",
+    "descrizione": "Testa di miele bianco, tabacco e ciliegia, cuore di fava tonka, noce moscata e benzoino, fondo di labdano Francese, patchouli e quercia. Una firma ambrata sensuale e calda. Il tocco dolce la rende immediata. Un abbraccio che resta sulla pelle, portabile da tutti.",
+    "testa": [
+      "Miele bianco",
+      "Tabacco",
+      "Ciliegia",
+      "Vaniglia",
+      "Lampone",
+      "Mandorla"
+    ],
+    "cuore": [
+      "Fava tonka",
+      "Noce moscata",
+      "Benzoino",
+      "Camomilla",
+      "Zafferano",
+      "Cardamomo"
+    ],
+    "fondo": [
+      "Labdano Francese",
+      "Patchouli",
+      "Quercia",
+      "Cedro della Virginia",
+      "Coriandolo",
+      "Geranio"
+    ],
+    "accordi": [
+      [
+        "Dolce",
+        95
+      ],
+      [
+        "Miele",
+        69
+      ],
+      [
+        "Tabacco",
+        58
+      ],
+      [
+        "Ambrato",
+        57
+      ],
+      [
+        "Fruttato",
+        54
+      ],
+      [
+        "Ciliegia",
+        52
+      ]
+    ],
+    "p100": 250,
+    "stag": [
+      39,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      33,
+      72
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.3,
+    "voto": 4,
+    "pop": 84,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "kilian-straight-to-heaven",
+    "nome": "Straight to Heaven",
+    "brand": "Kilian",
+    "tipo": "Nicchia",
+    "anno": 2007,
+    "naso": "Sidonie Lancesseur",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Patchouli Alcolica Speziata",
+    "descrizione": "Testa di rum e frutti essiccati, cuore di patchouli, noce moscata e gelsomino, fondo di cedro della Virginia, muschio e ambra. Una firma legnosa avvolgente e calda. Il legno dà struttura e profondità. Da indossare quando vuoi lasciare il segno, declinata al maschile con carattere.",
+    "testa": [
+      "Rum",
+      "Frutti essiccati"
+    ],
+    "cuore": [
+      "Patchouli",
+      "Noce moscata",
+      "Gelsomino",
+      "Hedione"
+    ],
+    "fondo": [
+      "Cedro della Virginia",
+      "Muschio",
+      "Ambra",
+      "Vaniglia",
+      "Legno di guaiaco",
+      "Cuoio"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Patchouli",
+        62
+      ],
+      [
+        "Alcolico",
+        53
+      ],
+      [
+        "Speziato",
+        53
+      ],
+      [
+        "Talcato",
+        50
+      ],
+      [
+        "Fruttato",
+        45
+      ]
+    ],
+    "p100": 250,
+    "stag": [
+      64,
+      39,
+      95,
+      98
+    ],
+    "gn": [
+      59,
+      46
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 3.1,
+    "qp": 3.3,
+    "voto": 4,
+    "pop": 83,
+    "occasioni": [
+      "Sera/Eventi",
+      "Cerimonia",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "kilian-apple-brandy-on-the-rocks",
+    "nome": "Apple Brandy on the Rocks",
+    "brand": "Kilian",
+    "tipo": "Nicchia",
+    "anno": 2021,
+    "naso": "Sidonie Lancesseur",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Fruttata Legnosa Speziata",
+    "descrizione": "Si apre su cardamomo e bergamotto, evolve su mela, rum e brandy e si chiude su legno di cedro e Ambroxan. Una firma aromatica dinamica e brillante, perfetta tutti i giorni: senza confini di genere.",
+    "testa": [
+      "Cardamomo",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Mela",
+      "Rum",
+      "Brandy",
+      "Ananas",
+      "Vaniglia",
+      "Muschio vegetale"
+    ],
+    "fondo": [
+      "Legno di cedro",
+      "Ambroxan"
+    ],
+    "accordi": [
+      [
+        "Fruttato",
+        95
+      ],
+      [
+        "Legnoso",
+        86
+      ],
+      [
+        "Speziato",
+        73
+      ],
+      [
+        "Fresco",
+        65
+      ],
+      [
+        "Alcolico",
+        61
+      ],
+      [
+        "Dolce",
+        59
+      ]
+    ],
+    "p100": 250,
+    "stag": [
+      87,
+      67,
+      86,
+      75
+    ],
+    "gn": [
+      83,
+      25
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.3,
+    "qp": 3.4,
+    "voto": 4.1,
+    "pop": 84,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "kilian-intoxicated",
+    "nome": "Intoxicated",
+    "brand": "Kilian",
+    "tipo": "Nicchia",
+    "anno": 2014,
+    "naso": "Calice Becker",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Speziata",
+    "sottofamiglia": "Speziata Caffè Aromatica Cannellata",
+    "descrizione": "Testa di cardamomo, caffè e bergamotto, cuore di noce moscata, cannella e tabacco, fondo di caramello, moka e vaniglia. Le spezie accendono il carattere. Una firma speziata sicura e avvolgente, perfetta per un appuntamento: senza confini di genere.",
+    "testa": [
+      "Cardamomo",
+      "Caffè",
+      "Bergamotto",
+      "Aldeidi"
+    ],
+    "cuore": [
+      "Noce moscata",
+      "Cannella",
+      "Tabacco",
+      "Zenzero",
+      "Geranio"
+    ],
+    "fondo": [
+      "Caramello",
+      "Moka",
+      "Vaniglia",
+      "Abete balsamico (Abies balsamea)",
+      "Patchouli",
+      "Cumarina"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Caffè",
+        56
+      ],
+      [
+        "Aromatico",
+        52
+      ],
+      [
+        "Cannella",
+        49
+      ]
+    ],
+    "p100": 250,
+    "stag": [
+      52,
+      25,
+      98,
+      98
+    ],
+    "gn": [
+      37,
+      73
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.8,
+    "qp": 3.4,
+    "voto": 4.1,
+    "pop": 84,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "le-labo-another-13",
+    "nome": "Another 13",
+    "brand": "Le Labo",
+    "tipo": "Nicchia",
+    "anno": 2010,
+    "naso": "Nathalie Lorson",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Muschiata Legnosa Animalica",
+    "descrizione": "Pera, agrumi e mela su semi di ambretta (Malva muschiata), amyl salicylate e muschio vegetale, con iso e super, Cetalox e elvetolide. La carezza muschiata la avvicina alla pelle. Una firma ambrata opulenta e calda, un abbraccio che resta sulla pelle: unisex, da condividere senza etichette.",
+    "testa": [
+      "Pera",
+      "Agrumi",
+      "Mela"
+    ],
+    "cuore": [
+      "Semi di ambretta (Malva muschiata)",
+      "Amyl salicylate",
+      "Muschio vegetale",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Iso e super",
+      "Cetalox",
+      "Elvetolide",
+      "Ambrettolide"
+    ],
+    "accordi": [
+      [
+        "Muschiato",
+        95
+      ],
+      [
+        "Ambrato",
+        79
+      ],
+      [
+        "Legnoso",
+        64
+      ],
+      [
+        "Animalico",
+        50
+      ],
+      [
+        "Fruttato",
+        46
+      ],
+      [
+        "Talcato",
+        45
+      ]
+    ],
+    "p100": 230,
+    "stag": [
+      44,
+      10,
+      95,
+      98
+    ],
+    "gn": [
+      35,
+      69
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.5,
+    "voto": 4,
+    "pop": 86,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "macchia"
+    ]
+  },
+  {
+    "id": "le-labo-the-noir-29",
+    "nome": "The Noir 29",
+    "brand": "Le Labo",
+    "tipo": "Nicchia",
+    "anno": 2015,
+    "naso": "Frank Voelkl",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Legnosa Speziata Dolce",
+    "descrizione": "Apre su fico, foglia d'alloro e bergamotto, con legno di cedro, vetiver e muschio nel cuore e tabacco e fieno nel fondo. Il legno dà struttura e profondità. Una firma aromatica pulita e dinamica, il jolly del guardaroba: unisex, da condividere senza etichette.",
+    "testa": [
+      "Fico",
+      "Foglia d'alloro",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Legno di cedro",
+      "Vetiver",
+      "Muschio"
+    ],
+    "fondo": [
+      "Tabacco",
+      "Fieno"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Speziato",
+        82
+      ],
+      [
+        "Dolce",
+        71
+      ],
+      [
+        "Aromatico",
+        71
+      ],
+      [
+        "Fruttato",
+        65
+      ],
+      [
+        "Tabacco",
+        64
+      ]
+    ],
+    "p100": 230,
+    "stag": [
+      73,
+      38,
+      98,
+      98
+    ],
+    "gn": [
+      71,
+      37
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 3.6,
+    "qp": 3.7,
+    "voto": 4.2,
+    "pop": 87,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "le-labo-the-matcha-26",
+    "nome": "The Matcha 26",
+    "brand": "Le Labo",
+    "tipo": "Nicchia",
+    "anno": 2021,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Agrumata",
+    "sottofamiglia": "Agrumata Legnosa Fruttata Verde",
+    "descrizione": "Fico e legno di cedro: poi tè matcha e arancia amara, quindi vetiver. Una firma agrumata solare e nitida, ideale dalla primavera in poi: unisex, da condividere senza etichette.",
+    "testa": [
+      "Fico",
+      "Legno di cedro"
+    ],
+    "cuore": [
+      "Tè matcha",
+      "Arancia amara"
+    ],
+    "fondo": [
+      "Vetiver"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Fruttato",
+        63
+      ],
+      [
+        "Agrumato",
+        57
+      ],
+      [
+        "Verde",
+        53
+      ],
+      [
+        "Aromatico",
+        53
+      ],
+      [
+        "Talcato",
+        52
+      ]
+    ],
+    "p100": 230,
+    "stag": [
+      98,
+      98,
+      60,
+      31
+    ],
+    "gn": [
+      95,
+      20
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Intima",
+    "vers": 4,
+    "qp": 3.6,
+    "voto": 4.1,
+    "pop": 84,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Sport/Palestra",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi"
+    ]
+  },
+  {
+    "id": "le-labo-rose-31",
+    "nome": "Rose 31",
+    "brand": "Le Labo",
+    "tipo": "Nicchia",
+    "anno": 2006,
+    "naso": "Daphné Bugey",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Rosa Speziata Aromatica",
+    "descrizione": "Dall'apertura di rosa e cumino al cuore di rosa, vetiver e legno di cedro, fino a muschio, legno di guaiaco e legno di agar (Oud). Una firma legnosa calda e morbida. Il legno dà struttura e profondità. Un passepartout dalle grandi occasioni, portabile da tutti.",
+    "testa": [
+      "Rosa",
+      "Cumino"
+    ],
+    "cuore": [
+      "Rosa",
+      "Vetiver",
+      "Legno di cedro"
+    ],
+    "fondo": [
+      "Muschio",
+      "Legno di guaiaco",
+      "Legno di agar (Oud)",
+      "Olibano",
+      "Labdano"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Rosa",
+        72
+      ],
+      [
+        "Speziato",
+        59
+      ],
+      [
+        "Aromatico",
+        55
+      ],
+      [
+        "Ambrato",
+        54
+      ],
+      [
+        "Muschiato",
+        54
+      ]
+    ],
+    "p100": 230,
+    "stag": [
+      62,
+      31,
+      98,
+      98
+    ],
+    "gn": [
+      55,
+      52
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 3.1,
+    "qp": 3.6,
+    "voto": 4.1,
+    "pop": 83,
+    "occasioni": [
+      "Sera/Eventi",
+      "Cerimonia",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa"
+    ]
+  },
+  {
+    "id": "le-labo-bergamote-22",
+    "nome": "Bergamote 22",
+    "brand": "Le Labo",
+    "tipo": "Nicchia",
+    "anno": 2006,
+    "naso": "Daphné Bugey",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Agrumata Legnosa Speziata",
+    "descrizione": "Apre su bergamotto, vetiver e pompelmo, con fiore d'arancio, petitgrain e muschio nel cuore e legno di cedro, vaniglia e ambra nel fondo. Una firma aromatica dinamica e brillante. L'apertura sferzante mette subito di buon umore. Perfetta tutti i giorni, portabile da tutti.",
+    "testa": [
+      "Bergamotto",
+      "Vetiver",
+      "Pompelmo"
+    ],
+    "cuore": [
+      "Fiore d'arancio",
+      "Petitgrain",
+      "Muschio"
+    ],
+    "fondo": [
+      "Legno di cedro",
+      "Vaniglia",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Aromatico",
+        64
+      ],
+      [
+        "Legnoso",
+        59
+      ],
+      [
+        "Speziato",
+        56
+      ],
+      [
+        "Floreale bianco",
+        48
+      ]
+    ],
+    "p100": 230,
+    "stag": [
+      96,
+      89,
+      75,
+      56
+    ],
+    "gn": [
+      89,
+      20
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.2,
+    "qp": 3.6,
+    "voto": 4.1,
+    "pop": 83,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "byredo-bal-dafrique",
+    "nome": "Bal d'Afrique",
+    "brand": "Byredo",
+    "tipo": "Nicchia",
+    "anno": 2009,
+    "naso": "Jérôme Epinette",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Legnosa Aromatica Terrosa",
+    "descrizione": "Testa di bergamotto, tagete e bucco o agathosma, cuore di violetta e ciclamino, fondo di vetiver e legno di cedro. Una firma floreale romantica e luminosa. Il legno dà struttura e profondità. Delicata ma difficile da dimenticare, unisex, da condividere senza etichette.",
+    "testa": [
+      "Bergamotto",
+      "Tagete",
+      "Bucco o agathosma"
+    ],
+    "cuore": [
+      "Violetta",
+      "Ciclamino"
+    ],
+    "fondo": [
+      "Vetiver",
+      "Legno di cedro"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Aromatico",
+        90
+      ],
+      [
+        "Terroso",
+        74
+      ],
+      [
+        "Violetta",
+        68
+      ],
+      [
+        "Floreale",
+        64
+      ],
+      [
+        "Talcato",
+        63
+      ]
+    ],
+    "p100": 190,
+    "stag": [
+      82,
+      63,
+      75,
+      63
+    ],
+    "gn": [
+      76,
+      25
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.1,
+    "qp": 3.6,
+    "voto": 4.1,
+    "pop": 90,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "byredo-mojave-ghost",
+    "nome": "Mojave Ghost",
+    "brand": "Byredo",
+    "tipo": "Nicchia",
+    "anno": 2014,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Talcata Legnosa Violetta",
+    "descrizione": "Dall'apertura di sapotiglia e semi di ambretta (Malva muschiata) al cuore di magnolia, violetta e sandalo, fino a ambra grigia, legno di cedro e muschio. Il cuore floreale è il vero protagonista. Una firma floreale delicata e luminosa, ideale quando vuoi farti notare senza alzare la voce: unisex, da condividere senza etichette.",
+    "testa": [
+      "Sapotiglia",
+      "Semi di ambretta (Malva muschiata)"
+    ],
+    "cuore": [
+      "Magnolia",
+      "Violetta",
+      "Sandalo"
+    ],
+    "fondo": [
+      "Ambra grigia",
+      "Legno di cedro",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Floreale",
+        95
+      ],
+      [
+        "Talcato",
+        78
+      ],
+      [
+        "Legnoso",
+        77
+      ],
+      [
+        "Violetta",
+        67
+      ],
+      [
+        "Muschiato",
+        65
+      ],
+      [
+        "Fruttato",
+        55
+      ]
+    ],
+    "p100": 190,
+    "stag": [
+      83,
+      65,
+      73,
+      61
+    ],
+    "gn": [
+      76,
+      25
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.1,
+    "qp": 3.5,
+    "voto": 4,
+    "pop": 87,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa"
+    ]
+  },
+  {
+    "id": "byredo-blanche",
+    "nome": "Blanche",
+    "brand": "Byredo",
+    "tipo": "Nicchia",
+    "anno": 2009,
+    "naso": "Non dichiarato",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Fresca Aldeidica Muschiata",
+    "descrizione": "Si apre su aldeidi, rosa e pepe rosa, evolve su peonia, violetta e fiore d'arancio africano e si chiude su muschio, note boschive e sandalo. Una firma floreale raffinata e romantica. La freschezza accompagna ogni fase. Delicata ma difficile da dimenticare, dichiaratamente femminile.",
+    "testa": [
+      "Aldeidi",
+      "Rosa",
+      "Pepe rosa"
+    ],
+    "cuore": [
+      "Peonia",
+      "Violetta",
+      "Fiore d'arancio africano"
+    ],
+    "fondo": [
+      "Muschio",
+      "Note boschive",
+      "Sandalo"
+    ],
+    "accordi": [
+      [
+        "Fresco",
+        95
+      ],
+      [
+        "Aldeidico",
+        92
+      ],
+      [
+        "Muschiato",
+        73
+      ],
+      [
+        "Talcato",
+        73
+      ],
+      [
+        "Floreale",
+        72
+      ],
+      [
+        "Rosa",
+        63
+      ]
+    ],
+    "p100": 190,
+    "stag": [
+      98,
+      98,
+      58,
+      35
+    ],
+    "gn": [
+      87,
+      20
+    ],
+    "long": [
+      6,
+      8
+    ],
+    "scia": "Intima",
+    "vers": 3.9,
+    "qp": 3.3,
+    "voto": 3.7,
+    "pop": 84,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "caviglie"
+    ],
+    "flags": []
+  },
+  {
+    "id": "byredo-bibliotheque",
+    "nome": "Bibliothèque",
+    "brand": "Byredo",
+    "tipo": "Nicchia",
+    "anno": 2017,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Fruttata Cuoiata Talcata",
+    "descrizione": "Prugna e pesca: poi violetta e peonia, quindi cuoio, patchouli e vaniglia. Una firma floreale luminosa e raffinata, ideale quando vuoi farti notare senza alzare la voce: unisex, da condividere senza etichette.",
+    "testa": [
+      "Prugna",
+      "Pesca"
+    ],
+    "cuore": [
+      "Violetta",
+      "Peonia"
+    ],
+    "fondo": [
+      "Cuoio",
+      "Patchouli",
+      "Vaniglia",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Fruttato",
+        95
+      ],
+      [
+        "Cuoiato",
+        74
+      ],
+      [
+        "Talcato",
+        70
+      ],
+      [
+        "Dolce",
+        67
+      ],
+      [
+        "Violetta",
+        58
+      ],
+      [
+        "Animalico",
+        55
+      ]
+    ],
+    "p100": 190,
+    "stag": [
+      80,
+      56,
+      79,
+      70
+    ],
+    "gn": [
+      71,
+      33
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.1,
+    "qp": 3.3,
+    "voto": 3.7,
+    "pop": 81,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce"
+    ]
+  },
+  {
+    "id": "byredo-rose-of-no-mans-land",
+    "nome": "Rose Of No Man's Land",
+    "brand": "Byredo",
+    "tipo": "Nicchia",
+    "anno": 2015,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Rosa Floreale Speziata",
+    "descrizione": "Apre su rosa rossa di Turchia e pepe rosa, con rosa rossa di Turchia e fiore di lampone nel cuore e papiro e ambra nel fondo. Una firma ambrata sensuale e opulenta. La rosa è il cuore luminoso della composizione. Perfetta per le serate importanti, portabile da tutti.",
+    "testa": [
+      "Rosa rossa di Turchia",
+      "Pepe rosa"
+    ],
+    "cuore": [
+      "Rosa rossa di Turchia",
+      "Fiore di lampone"
+    ],
+    "fondo": [
+      "Papiro",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Rosa",
+        95
+      ],
+      [
+        "Floreale",
+        63
+      ],
+      [
+        "Speziato",
+        54
+      ],
+      [
+        "Legnoso",
+        52
+      ],
+      [
+        "Ambrato",
+        49
+      ]
+    ],
+    "p100": 190,
+    "stag": [
+      44,
+      10,
+      96,
+      98
+    ],
+    "gn": [
+      34,
+      71
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.5,
+    "voto": 4,
+    "pop": 83,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "byredo-black-saffron",
+    "nome": "Black Saffron",
+    "brand": "Byredo",
+    "tipo": "Nicchia",
+    "anno": 2012,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Cuoiata Fruttata Legnosa",
+    "descrizione": "Testa di zafferano, bacche di ginepro e pompelmo Cinese, cuore di cuoio e violetta nera, fondo di lampone, Cashmeran e vetiver. Il cuoio le dà un'anima decisa. Una firma ambrata magnetica e avvolgente, da riservare ai momenti speciali: senza confini di genere.",
+    "testa": [
+      "Zafferano",
+      "Bacche di ginepro",
+      "Pompelmo Cinese"
+    ],
+    "cuore": [
+      "Cuoio",
+      "Violetta nera"
+    ],
+    "fondo": [
+      "Lampone",
+      "Cashmeran",
+      "Vetiver"
+    ],
+    "accordi": [
+      [
+        "Cuoiato",
+        95
+      ],
+      [
+        "Fruttato",
+        76
+      ],
+      [
+        "Legnoso",
+        70
+      ],
+      [
+        "Aromatico",
+        66
+      ],
+      [
+        "Speziato",
+        65
+      ],
+      [
+        "Dolce",
+        63
+      ]
+    ],
+    "p100": 190,
+    "stag": [
+      38,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      30,
+      77
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.4,
+    "voto": 3.9,
+    "pop": 82,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "diptyque-philosykos",
+    "nome": "Philosykos",
+    "brand": "Diptyque",
+    "tipo": "Nicchia",
+    "anno": 1996,
+    "naso": "Olivia Giacobetti",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Verde Dolce Fresca",
+    "descrizione": "Foglia di fico e fico: poi note verdi e cocco, quindi albero di fico, note legnose e legno di cedro. Una firma legnosa strutturata e calda. Il legno dà struttura e profondità. Perfetta per l'autunno e l'inverno, portabile da tutti.",
+    "testa": [
+      "Foglia di fico",
+      "Fico"
+    ],
+    "cuore": [
+      "Note verdi",
+      "Cocco"
+    ],
+    "fondo": [
+      "Albero di fico",
+      "Note legnose",
+      "Legno di cedro"
+    ],
+    "accordi": [
+      [
+        "Verde",
+        95
+      ],
+      [
+        "Legnoso",
+        80
+      ],
+      [
+        "Dolce",
+        60
+      ],
+      [
+        "Fresco",
+        57
+      ],
+      [
+        "Fruttato",
+        54
+      ],
+      [
+        "Cremoso",
+        52
+      ]
+    ],
+    "p100": 160,
+    "stag": [
+      89,
+      77,
+      82,
+      73
+    ],
+    "gn": [
+      78,
+      32
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Marcata",
+    "vers": 3.8,
+    "qp": 4,
+    "voto": 4.1,
+    "pop": 88,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto"
+    ],
+    "flags": [
+      "dolce"
+    ]
+  },
+  {
+    "id": "diptyque-fleur-de-peau",
+    "nome": "Fleur de Peau",
+    "brand": "Diptyque",
+    "tipo": "Nicchia",
+    "anno": 2018,
+    "naso": "Olivier Pescheux",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Muschiata Talcata Iridata",
+    "descrizione": "Aldeidi, pepe rosa e angelica: poi iris e rosa Turca, quindi muschio, semi di ambretta (Malva muschiata) e carota. La carezza muschiata la avvicina alla pelle. Una firma floreale elegante e raffinata, ideale quando vuoi farti notare senza alzare la voce: unisex, da condividere senza etichette.",
+    "testa": [
+      "Aldeidi",
+      "Pepe rosa",
+      "Angelica",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Iris",
+      "Rosa Turca"
+    ],
+    "fondo": [
+      "Muschio",
+      "Semi di ambretta (Malva muschiata)",
+      "Carota",
+      "Ambra grigia",
+      "Sandalo",
+      "Cuoio"
+    ],
+    "accordi": [
+      [
+        "Muschiato",
+        95
+      ],
+      [
+        "Talcato",
+        88
+      ],
+      [
+        "Iridato",
+        64
+      ],
+      [
+        "Aldeidico",
+        57
+      ],
+      [
+        "Speziato",
+        54
+      ],
+      [
+        "Ambrato",
+        53
+      ]
+    ],
+    "p100": 160,
+    "stag": [
+      82,
+      61,
+      76,
+      65
+    ],
+    "gn": [
+      70,
+      36
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.1,
+    "qp": 4,
+    "voto": 4.1,
+    "pop": 85,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "diptyque-eau-des-sens",
+    "nome": "Eau des Sens",
+    "brand": "Diptyque",
+    "tipo": "Nicchia",
+    "anno": 2016,
+    "naso": "Olivier Pescheux",
+    "genere": "Unisex",
+    "conc": "EDT",
+    "famiglia": "Agrumata",
+    "sottofamiglia": "Agrumata Floreale Muschiata Legnosa",
+    "descrizione": "Si apre su fiore d'arancio e arancia amara, evolve su bacche di ginepro e si chiude su angelica e patchouli. Una firma agrumata fresca e luminosa. L'apertura sferzante mette subito di buon umore. Perfetta per la bella stagione, unisex, da condividere senza etichette.",
+    "testa": [
+      "Fiore d'arancio",
+      "Arancia amara"
+    ],
+    "cuore": [
+      "Bacche di ginepro"
+    ],
+    "fondo": [
+      "Angelica",
+      "Patchouli"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Floreale bianco",
+        82
+      ],
+      [
+        "Muschiato",
+        55
+      ],
+      [
+        "Legnoso",
+        53
+      ],
+      [
+        "Aromatico",
+        52
+      ],
+      [
+        "Ambrato",
+        50
+      ]
+    ],
+    "p100": 140,
+    "stag": [
+      98,
+      98,
+      59,
+      33
+    ],
+    "gn": [
+      94,
+      20
+    ],
+    "long": [
+      4,
+      6
+    ],
+    "scia": "Intima",
+    "vers": 4.1,
+    "qp": 3.9,
+    "voto": 4,
+    "pop": 82,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Sport/Palestra",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "diptyque-leau-papier",
+    "nome": "L'Eau Papier",
+    "brand": "Diptyque",
+    "tipo": "Nicchia",
+    "anno": 2023,
+    "naso": "Fabrice Pellegrin",
+    "genere": "Unisex",
+    "conc": "EDT",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Muschiata Talcata Floreale",
+    "descrizione": "Muschio e muschio bianco: poi sesamo e mimosa, quindi note legnose. Una firma legnosa calda e strutturata. La carezza muschiata la avvicina alla pelle. Da indossare quando vuoi lasciare il segno, senza confini di genere.",
+    "testa": [
+      "Muschio",
+      "Muschio bianco"
+    ],
+    "cuore": [
+      "Sesamo",
+      "Mimosa"
+    ],
+    "fondo": [
+      "Note legnose"
+    ],
+    "accordi": [
+      [
+        "Muschiato",
+        95
+      ],
+      [
+        "Talcato",
+        85
+      ],
+      [
+        "Floreale",
+        64
+      ],
+      [
+        "Legnoso",
+        58
+      ],
+      [
+        "Dolce",
+        49
+      ],
+      [
+        "Aromatico",
+        46
+      ]
+    ],
+    "p100": 140,
+    "stag": [
+      68,
+      47,
+      88,
+      89
+    ],
+    "gn": [
+      63,
+      40
+    ],
+    "long": [
+      6,
+      8
+    ],
+    "scia": "Marcata",
+    "vers": 3.7,
+    "qp": 4.1,
+    "voto": 4.2,
+    "pop": 87,
+    "occasioni": [
+      "Quotidiano",
+      "Viaggio",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": []
+  },
+  {
+    "id": "diptyque-tempo",
+    "nome": "Tempo",
+    "brand": "Diptyque",
+    "tipo": "Nicchia",
+    "anno": 2018,
+    "naso": "Olivier Pescheux",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Patchouli Legnosa Speziata",
+    "descrizione": "Testa di patchouli e erba mate, cuore di salvia sclarea e pepe rosa, fondo di foglia di violetta e bergamotto. Una firma aromatica dinamica e portabile, il jolly del guardaroba: senza confini di genere.",
+    "testa": [
+      "Patchouli",
+      "Erba mate"
+    ],
+    "cuore": [
+      "Salvia sclarea",
+      "Pepe rosa"
+    ],
+    "fondo": [
+      "Foglia di violetta",
+      "Bergamotto"
+    ],
+    "accordi": [
+      [
+        "Aromatico",
+        95
+      ],
+      [
+        "Patchouli",
+        92
+      ],
+      [
+        "Legnoso",
+        74
+      ],
+      [
+        "Speziato",
+        68
+      ],
+      [
+        "Terroso",
+        56
+      ],
+      [
+        "Ozonico",
+        53
+      ]
+    ],
+    "p100": 160,
+    "stag": [
+      88,
+      75,
+      81,
+      66
+    ],
+    "gn": [
+      79,
+      26
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.3,
+    "qp": 4.1,
+    "voto": 4.2,
+    "pop": 78,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "diptyque-orpheon",
+    "nome": "Orphéon",
+    "brand": "Diptyque",
+    "tipo": "Nicchia",
+    "anno": 2021,
+    "naso": "Olivier Pescheux",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Talcata Aromatica Speziata",
+    "descrizione": "Bacche di ginepro: poi gelsomino, quindi note talcate, legno di cedro e fava tonka. Una firma legnosa avvolgente e sofisticata, perfetta per l'autunno e l'inverno: unisex, da condividere senza etichette.",
+    "testa": [
+      "Bacche di ginepro"
+    ],
+    "cuore": [
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Note talcate",
+      "Legno di cedro",
+      "Fava tonka"
+    ],
+    "accordi": [
+      [
+        "Talcato",
+        95
+      ],
+      [
+        "Legnoso",
+        91
+      ],
+      [
+        "Aromatico",
+        89
+      ],
+      [
+        "Speziato",
+        65
+      ],
+      [
+        "Floreale bianco",
+        62
+      ]
+    ],
+    "p100": 160,
+    "stag": [
+      64,
+      38,
+      96,
+      98
+    ],
+    "gn": [
+      58,
+      47
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 3.1,
+    "qp": 4.2,
+    "voto": 4.3,
+    "pop": 87,
+    "occasioni": [
+      "Sera/Eventi",
+      "Cerimonia",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa"
+    ]
+  },
+  {
+    "id": "frederic-malle-carnal-flower",
+    "nome": "Carnal Flower",
+    "brand": "Frédéric Malle",
+    "tipo": "Nicchia",
+    "anno": 2005,
+    "naso": "Dominique Ropion",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Legnosa Coccosa Aromatica",
+    "descrizione": "Eucalipto, melone e bergamotto: poi cocco, tuberosa e gelsomino, quindi muschio bianco, note animali e ambra. Una firma floreale romantica e delicata, delicata ma difficile da dimenticare: senza confini di genere.",
+    "testa": [
+      "Eucalipto",
+      "Melone",
+      "Bergamotto",
+      "Galbano"
+    ],
+    "cuore": [
+      "Cocco",
+      "Tuberosa",
+      "Gelsomino",
+      "Ylang ylang",
+      "Fiore d'arancio"
+    ],
+    "fondo": [
+      "Muschio bianco",
+      "Note animali",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Cocco",
+        84
+      ],
+      [
+        "Floreale bianco",
+        83
+      ],
+      [
+        "Aromatico",
+        82
+      ],
+      [
+        "Dolce",
+        70
+      ],
+      [
+        "Muschiato",
+        69
+      ]
+    ],
+    "p100": 260,
+    "stag": [
+      79,
+      53,
+      81,
+      73
+    ],
+    "gn": [
+      75,
+      26
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.1,
+    "qp": 3.4,
+    "voto": 4.1,
+    "pop": 86,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "frederic-malle-musc-ravageur",
+    "nome": "Musc Ravageur",
+    "brand": "Frédéric Malle",
+    "tipo": "Nicchia",
+    "anno": 2000,
+    "naso": "Maurice Roucel",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Speziata Vanigliata Talcata",
+    "descrizione": "Testa di lavanda, tangerino e bergamotto, cuore di cannella, chiodi di garofano e rizoma di iris, fondo di muschio, vaniglia e fava tonka. Le spezie accendono il carattere. Una firma ambrata calda e avvolgente, un abbraccio che resta sulla pelle: portabile da tutti.",
+    "testa": [
+      "Lavanda",
+      "Tangerino",
+      "Bergamotto",
+      "Coriandolo",
+      "Neroli"
+    ],
+    "cuore": [
+      "Cannella",
+      "Chiodi di garofano",
+      "Rizoma di iris",
+      "Rosa",
+      "Osmanto"
+    ],
+    "fondo": [
+      "Muschio",
+      "Vaniglia",
+      "Fava tonka",
+      "Ambra",
+      "Sandalo",
+      "Legno di guaiaco"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Vanigliato",
+        78
+      ],
+      [
+        "Talcato",
+        73
+      ],
+      [
+        "Muschiato",
+        68
+      ],
+      [
+        "Legnoso",
+        64
+      ],
+      [
+        "Cannella",
+        62
+      ]
+    ],
+    "p100": 260,
+    "stag": [
+      38,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      26,
+      84
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 88,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  }
+]

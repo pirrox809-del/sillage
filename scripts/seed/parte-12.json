@@ -1,0 +1,4960 @@
+[
+  {
+    "id": "frederic-malle-promise",
+    "nome": "Promise",
+    "brand": "Frédéric Malle",
+    "tipo": "Nicchia",
+    "anno": 2017,
+    "naso": "Dominique Ropion",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Legnosa Terrosa Rosa",
+    "descrizione": "Dall'apertura di mela, pepe rosa e rosmarino al cuore di rosa bulgara e rosa Turca, fino a olio di cypriol o nagarmotha, patchouli e castoreo. Una firma ambrata avvolgente e magnetica, perfetta per le serate importanti: portabile da tutti.",
+    "testa": [
+      "Mela",
+      "Pepe rosa",
+      "Rosmarino",
+      "Zafferano",
+      "Chiodi di garofano"
+    ],
+    "cuore": [
+      "Rosa bulgara",
+      "Rosa Turca"
+    ],
+    "fondo": [
+      "Olio di cypriol o nagarmotha",
+      "Patchouli",
+      "Castoreo",
+      "Labdano",
+      "Ambroxan"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Terroso",
+        65
+      ],
+      [
+        "Rosa",
+        64
+      ],
+      [
+        "Fruttato",
+        60
+      ],
+      [
+        "Ambrato",
+        59
+      ],
+      [
+        "Muschiato",
+        58
+      ]
+    ],
+    "p100": 260,
+    "stag": [
+      44,
+      10,
+      96,
+      98
+    ],
+    "gn": [
+      36,
+      67
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 84,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "frederic-malle-french-lover",
+    "nome": "French Lover",
+    "brand": "Frédéric Malle",
+    "tipo": "Nicchia",
+    "anno": 2007,
+    "naso": "Pierre Bourdon",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Legnosa Muschiata Ambrata",
+    "descrizione": "Si apre su galbano, ginepro e foglia di violetta, evolve su angelica, legno di cedro e incenso e si chiude su vetiver, muschio di quercia e muschio bianco. Il legno dà struttura e profondità. Una firma aromatica dinamica e portabile, il jolly del guardaroba: declinata al maschile con carattere.",
+    "testa": [
+      "Galbano",
+      "Ginepro",
+      "Foglia di violetta",
+      "Pepe",
+      "Pepe rosa"
+    ],
+    "cuore": [
+      "Angelica",
+      "Legno di cedro",
+      "Incenso",
+      "Iris"
+    ],
+    "fondo": [
+      "Vetiver",
+      "Muschio di quercia",
+      "Muschio bianco",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Muschiato",
+        82
+      ],
+      [
+        "Aromatico",
+        79
+      ],
+      [
+        "Ambrato",
+        79
+      ],
+      [
+        "Verde",
+        71
+      ],
+      [
+        "Terroso",
+        70
+      ]
+    ],
+    "p100": 260,
+    "stag": [
+      89,
+      75,
+      82,
+      68
+    ],
+    "gn": [
+      84,
+      25
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.3,
+    "qp": 3.4,
+    "voto": 4.1,
+    "pop": 83,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "penhaligons-sartorial",
+    "nome": "Sartorial",
+    "brand": "Penhaligon's",
+    "tipo": "Nicchia",
+    "anno": 2010,
+    "naso": "Bertrand Duchaufour",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Lavandata Mielata Legnosa",
+    "descrizione": "Testa di note metalliche, aldeidi e cardamomo, cuore di lavanda, cera d'api e cuoio, fondo di muschio di quercia, miele e note legnose. La lavanda aggiunge un tocco classico e rassicurante. Una firma aromatica fresca e pulita, da tenere a portata di mano: pensata per lui.",
+    "testa": [
+      "Note metalliche",
+      "Aldeidi",
+      "Cardamomo",
+      "Note acquatiche",
+      "Pepe nero",
+      "Foglia di violetta"
+    ],
+    "cuore": [
+      "Lavanda",
+      "Cera d'api",
+      "Cuoio",
+      "Fiore di tiglio",
+      "Ciclamino"
+    ],
+    "fondo": [
+      "Muschio di quercia",
+      "Miele",
+      "Note legnose",
+      "Patchouli",
+      "Fava tonka",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Lavanda",
+        95
+      ],
+      [
+        "Miele",
+        90
+      ],
+      [
+        "Legnoso",
+        87
+      ],
+      [
+        "Metallico",
+        75
+      ],
+      [
+        "Aromatico",
+        74
+      ],
+      [
+        "Speziato",
+        74
+      ]
+    ],
+    "p100": 190,
+    "stag": [
+      78,
+      49,
+      91,
+      87
+    ],
+    "gn": [
+      77,
+      29
+    ],
+    "long": [
+      6,
+      8
+    ],
+    "scia": "Marcata",
+    "vers": 4.1,
+    "qp": 3.8,
+    "voto": 4.3,
+    "pop": 79,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": []
+  },
+  {
+    "id": "penhaligons-the-tragedy-of-lord-george",
+    "nome": "The Tragedy of Lord George",
+    "brand": "Penhaligon's",
+    "tipo": "Nicchia",
+    "anno": 2016,
+    "naso": "Alberto Morillas",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Legnosa Vanigliata Speziata",
+    "descrizione": "Note boschive e brandy su ambra, con fava tonka. Una firma ambrata calda e sensuale. Il legno dà struttura e profondità. Ideale quando vuoi farti ricordare, dal carattere deciso.",
+    "testa": [
+      "Note boschive",
+      "Brandy"
+    ],
+    "cuore": [
+      "Ambra"
+    ],
+    "fondo": [
+      "Fava tonka"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Ambrato",
+        77
+      ],
+      [
+        "Vanigliato",
+        53
+      ],
+      [
+        "Speziato",
+        48
+      ],
+      [
+        "Dolce",
+        46
+      ]
+    ],
+    "p100": 220,
+    "stag": [
+      37,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      29,
+      79
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.6,
+    "voto": 4.1,
+    "pop": 82,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "penhaligons-blenheim-bouquet",
+    "nome": "Blenheim Bouquet",
+    "brand": "Penhaligon's",
+    "tipo": "Nicchia",
+    "anno": 1902,
+    "naso": "Walter Penhaligon",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Agrumata",
+    "sottofamiglia": "Agrumata Aromatica Speziata Legnosa",
+    "descrizione": "Testa di limone di Amalfi e lime, cuore di pino e lavanda, fondo di pepe nero e muschio. L'apertura sferzante mette subito di buon umore. Una firma agrumata solare e nitida, da spruzzare quando serve una boccata d'aria: pensata per lui.",
+    "testa": [
+      "Limone di Amalfi",
+      "Lime"
+    ],
+    "cuore": [
+      "Pino",
+      "Lavanda"
+    ],
+    "fondo": [
+      "Pepe nero",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Aromatico",
+        73
+      ],
+      [
+        "Speziato",
+        61
+      ],
+      [
+        "Legnoso",
+        60
+      ],
+      [
+        "Verde",
+        53
+      ],
+      [
+        "Lavanda",
+        51
+      ]
+    ],
+    "p100": 190,
+    "stag": [
+      98,
+      98,
+      57,
+      27
+    ],
+    "gn": [
+      95,
+      20
+    ],
+    "long": [
+      3,
+      5
+    ],
+    "scia": "Intima",
+    "vers": 4.2,
+    "qp": 3.4,
+    "voto": 3.9,
+    "pop": 74,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Sport/Palestra",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "serge-lutens-feminite-du-bois",
+    "nome": "Feminité du Bois",
+    "brand": "Serge Lutens",
+    "tipo": "Nicchia",
+    "anno": 2009,
+    "naso": "Christopher Sheldrake",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Speziata Fruttata Talcata",
+    "descrizione": "Prugna, cedro della Virginia e cannella: poi chiodi di garofano, zenzero e violetta, quindi sandalo, benzoino e muschio. Una firma legnosa sofisticata e calda, ideale in ufficio e fuori: unisex, da condividere senza etichette.",
+    "testa": [
+      "Prugna",
+      "Cedro della Virginia",
+      "Cannella",
+      "Pesca"
+    ],
+    "cuore": [
+      "Chiodi di garofano",
+      "Zenzero",
+      "Violetta",
+      "Ylang ylang",
+      "Rosa",
+      "Fiore d'arancio africano"
+    ],
+    "fondo": [
+      "Sandalo",
+      "Benzoino",
+      "Muschio",
+      "Vaniglia"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Legnoso",
+        91
+      ],
+      [
+        "Fruttato",
+        82
+      ],
+      [
+        "Talcato",
+        67
+      ],
+      [
+        "Dolce",
+        64
+      ],
+      [
+        "Cannella",
+        62
+      ]
+    ],
+    "p100": 170,
+    "stag": [
+      58,
+      16,
+      98,
+      98
+    ],
+    "gn": [
+      51,
+      57
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 3,
+    "qp": 4,
+    "voto": 4.1,
+    "pop": 85,
+    "occasioni": [
+      "Sera/Eventi",
+      "Cerimonia",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "serge-lutens-la-fille-de-berlin",
+    "nome": "La Fille de Berlin",
+    "brand": "Serge Lutens",
+    "tipo": "Nicchia",
+    "anno": 2013,
+    "naso": "Christopher Sheldrake",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Rosa Speziata Aromatica",
+    "descrizione": "Dall'apertura di rosa e geranio al cuore di palmarosa, fino a miele, muschio vegetale e patchouli. La rosa è il cuore luminoso della composizione. Una firma floreale raffinata e luminosa, delicata ma difficile da dimenticare: portabile da tutti.",
+    "testa": [
+      "Rosa",
+      "Geranio"
+    ],
+    "cuore": [
+      "Palmarosa"
+    ],
+    "fondo": [
+      "Miele",
+      "Muschio vegetale",
+      "Patchouli"
+    ],
+    "accordi": [
+      [
+        "Rosa",
+        95
+      ],
+      [
+        "Speziato",
+        53
+      ],
+      [
+        "Floreale",
+        52
+      ],
+      [
+        "Aromatico",
+        49
+      ],
+      [
+        "Miele",
+        46
+      ]
+    ],
+    "p100": 170,
+    "stag": [
+      82,
+      62,
+      75,
+      64
+    ],
+    "gn": [
+      73,
+      31
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.1,
+    "qp": 3.9,
+    "voto": 4,
+    "pop": 84,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa"
+    ]
+  },
+  {
+    "id": "serge-lutens-chergui",
+    "nome": "Chergui",
+    "brand": "Serge Lutens",
+    "tipo": "Nicchia",
+    "anno": 2001,
+    "naso": "Christopher Sheldrake",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Dolce Tabaccata Mielata",
+    "descrizione": "Foglia di tabacco, miele e ambra su fieno, incenso e sandalo, con iris, muschio e rosa. L'ambra avvolge la pelle con calore. Una firma ambrata sensuale e magnetica, da riservare ai momenti speciali: portabile da tutti.",
+    "testa": [
+      "Foglia di tabacco",
+      "Miele",
+      "Ambra"
+    ],
+    "cuore": [
+      "Fieno",
+      "Incenso",
+      "Sandalo"
+    ],
+    "fondo": [
+      "Iris",
+      "Muschio",
+      "Rosa"
+    ],
+    "accordi": [
+      [
+        "Ambrato",
+        95
+      ],
+      [
+        "Dolce",
+        85
+      ],
+      [
+        "Tabacco",
+        82
+      ],
+      [
+        "Miele",
+        81
+      ],
+      [
+        "Talcato",
+        70
+      ],
+      [
+        "Legnoso",
+        62
+      ]
+    ],
+    "p100": 170,
+    "stag": [
+      34,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      29,
+      79
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.1,
+    "voto": 4.2,
+    "pop": 89,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "santa-maria-novella-rosa-gardenia",
+    "nome": "Rosa Gardenia",
+    "brand": "Santa Maria Novella",
+    "tipo": "Storico",
+    "anno": 2021,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDC",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Rosa Dolce Verde",
+    "descrizione": "Fiore di mandorlo, fiore d'arancio e bergamotto su rosa di maggio, gardenia e foglia di fico, con muschio, vaniglia e sandalo. Il cuore di fiori bianchi è il vero protagonista. Una firma floreale romantica e elegante, delicata ma difficile da dimenticare: portabile da tutti.",
+    "testa": [
+      "Fiore di mandorlo",
+      "Fiore d'arancio",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Rosa di maggio",
+      "Gardenia",
+      "Foglia di fico",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Muschio",
+      "Vaniglia",
+      "Sandalo"
+    ],
+    "accordi": [
+      [
+        "Floreale bianco",
+        95
+      ],
+      [
+        "Floreale",
+        72
+      ],
+      [
+        "Rosa",
+        69
+      ],
+      [
+        "Dolce",
+        53
+      ],
+      [
+        "Verde",
+        52
+      ],
+      [
+        "Agrumato",
+        51
+      ]
+    ],
+    "p100": 100,
+    "stag": [
+      98,
+      98,
+      58,
+      38
+    ],
+    "gn": [
+      87,
+      20
+    ],
+    "long": [
+      2,
+      4
+    ],
+    "scia": "Intima",
+    "vers": 4,
+    "qp": 3.7,
+    "voto": 3.5,
+    "pop": 68,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "santa-maria-novella-liris",
+    "nome": "L'Iris",
+    "brand": "Santa Maria Novella",
+    "tipo": "Storico",
+    "anno": 2022,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDC",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Iridata Talcata Agrumata",
+    "descrizione": "Testa di neroli e pepe di Sichuan, cuore di magnolia, gelsomino e geranio, fondo di iris, muschio e ambra grigia. Una firma floreale luminosa e romantica, un classico che non stanca mai: senza confini di genere.",
+    "testa": [
+      "Neroli",
+      "Pepe di Sichuan"
+    ],
+    "cuore": [
+      "Magnolia",
+      "Gelsomino",
+      "Geranio"
+    ],
+    "fondo": [
+      "Iris",
+      "Muschio",
+      "Ambra grigia"
+    ],
+    "accordi": [
+      [
+        "Iridato",
+        95
+      ],
+      [
+        "Talcato",
+        89
+      ],
+      [
+        "Floreale",
+        86
+      ],
+      [
+        "Floreale bianco",
+        82
+      ],
+      [
+        "Agrumato",
+        73
+      ],
+      [
+        "Speziato",
+        72
+      ]
+    ],
+    "p100": 100,
+    "stag": [
+      98,
+      90,
+      61,
+      45
+    ],
+    "gn": [
+      80,
+      28
+    ],
+    "long": [
+      3,
+      5
+    ],
+    "scia": "Intima",
+    "vers": 4.3,
+    "qp": 4.2,
+    "voto": 4.2,
+    "pop": 75,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "mancera-red-tobacco",
+    "nome": "Red Tobacco",
+    "brand": "Mancera",
+    "tipo": "Nicchia",
+    "anno": 2017,
+    "naso": "Pierre Montale",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Speziata",
+    "sottofamiglia": "Speziata Tabaccata Legnosa Dolce",
+    "descrizione": "Testa di cannella, legno di agar (Oud) e incenso, cuore di patchouli e gelsomino, fondo di tabacco, vaniglia del Madagascar e ambra. Le spezie accendono il carattere. Una firma speziata calda e speziata, ideale quando scende la temperatura: portabile da tutti.",
+    "testa": [
+      "Cannella",
+      "Legno di agar (Oud)",
+      "Incenso",
+      "Zafferano",
+      "Noce moscata",
+      "Mela verde"
+    ],
+    "cuore": [
+      "Patchouli",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Tabacco",
+      "Vaniglia del Madagascar",
+      "Ambra",
+      "Sandalo",
+      "Legno di guaiaco",
+      "Muschio bianco"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Tabacco",
+        91
+      ],
+      [
+        "Legnoso",
+        74
+      ],
+      [
+        "Dolce",
+        71
+      ],
+      [
+        "Ambrato",
+        70
+      ],
+      [
+        "Vanigliato",
+        65
+      ]
+    ],
+    "p100": 150,
+    "stag": [
+      39,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      29,
+      85
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.9,
+    "voto": 4,
+    "pop": 87,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "mancera-instant-crush",
+    "nome": "Instant Crush",
+    "brand": "Mancera",
+    "tipo": "Nicchia",
+    "anno": 2019,
+    "naso": "Pierre Montale",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Legnosa Speziata Vanigliata",
+    "descrizione": "Dall'apertura di zafferano, zenzero e mandarino di Sicilia al cuore di amberwood, rosa del Marocco e gelsomino Egiziano, fino a vaniglia del Madagascar, muschio bianco e sandalo. Una firma ambrata sensuale e calda. Il legno dà struttura e profondità. Ideale quando vuoi farti ricordare, portabile da tutti.",
+    "testa": [
+      "Zafferano",
+      "Zenzero",
+      "Mandarino di Sicilia",
+      "Bergamotto di Sicilia"
+    ],
+    "cuore": [
+      "Amberwood",
+      "Rosa del Marocco",
+      "Gelsomino Egiziano",
+      "Foglia di patchouli Indonesiano"
+    ],
+    "fondo": [
+      "Vaniglia del Madagascar",
+      "Muschio bianco",
+      "Sandalo",
+      "Muschio di quercia"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Vanigliato",
+        72
+      ],
+      [
+        "Ambrato",
+        70
+      ],
+      [
+        "Talcato",
+        67
+      ],
+      [
+        "Agrumato",
+        60
+      ]
+    ],
+    "p100": 150,
+    "stag": [
+      46,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      31,
+      82
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4,
+    "voto": 4.1,
+    "pop": 87,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "mancera-cedrat-boise",
+    "nome": "Cedrat Boise",
+    "brand": "Mancera",
+    "tipo": "Nicchia",
+    "anno": 2011,
+    "naso": "Pierre Montale",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Agrumata",
+    "sottofamiglia": "Agrumata Legnosa Fruttata Aromatica",
+    "descrizione": "Limone di Sicilia, bergamotto e ribes nero su note fruttate, foglia di patchouli e gelsomino acquatico, con legno di cedro, cuoio e sandalo. Il legno dà struttura e profondità. Una firma agrumata luminosa e fresca, il jolly per le giornate piene: senza confini di genere.",
+    "testa": [
+      "Limone di Sicilia",
+      "Bergamotto",
+      "Ribes nero",
+      "Note speziate"
+    ],
+    "cuore": [
+      "Note fruttate",
+      "Foglia di patchouli",
+      "Gelsomino acquatico"
+    ],
+    "fondo": [
+      "Legno di cedro",
+      "Cuoio",
+      "Sandalo",
+      "Vaniglia",
+      "Muschio bianco",
+      "Muschio vegetale"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Agrumato",
+        88
+      ],
+      [
+        "Fruttato",
+        84
+      ],
+      [
+        "Aromatico",
+        57
+      ],
+      [
+        "Talcato",
+        57
+      ],
+      [
+        "Cuoiato",
+        55
+      ]
+    ],
+    "p100": 150,
+    "stag": [
+      98,
+      92,
+      66,
+      42
+    ],
+    "gn": [
+      92,
+      20
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.2,
+    "qp": 4,
+    "voto": 4.1,
+    "pop": 89,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "mancera-coco-vanille",
+    "nome": "Coco Vanille",
+    "brand": "Mancera",
+    "tipo": "Nicchia",
+    "anno": 2016,
+    "naso": "Pierre Montale",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Dolce Coccosa",
+    "descrizione": "Cocco e pesca bianca: poi tiarè, ylang ylang e gelsomino, quindi vaniglia del Madagascar, muschio bianco e note legnose. Una firma ambrata calda e magnetica. Il fondo goloso allunga la scia. Un abbraccio che resta sulla pelle, luminosa e femminile.",
+    "testa": [
+      "Cocco",
+      "Pesca bianca"
+    ],
+    "cuore": [
+      "Tiarè",
+      "Ylang ylang",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Vaniglia del Madagascar",
+      "Muschio bianco",
+      "Note legnose"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Dolce",
+        85
+      ],
+      [
+        "Cocco",
+        81
+      ],
+      [
+        "Floreale bianco",
+        78
+      ],
+      [
+        "Talcato",
+        55
+      ],
+      [
+        "Floreale",
+        55
+      ]
+    ],
+    "p100": 150,
+    "stag": [
+      43,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      34,
+      70
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.8,
+    "voto": 3.8,
+    "pop": 79,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "mancera-aoud-lemon-mint",
+    "nome": "Aoud Lemon Mint",
+    "brand": "Mancera",
+    "tipo": "Nicchia",
+    "anno": 2016,
+    "naso": "Pierre Montale",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Agrumata Oud Mandorlata",
+    "descrizione": "Limone, mandorla e pepe nero: poi legno di agar (Oud), patchouli e gelsomino Egiziano, quindi vaniglia, muschio bianco e ambra. Una firma aromatica pulita e fresca. L'apertura sferzante mette subito di buon umore. Ideale in ufficio, senza confini di genere.",
+    "testa": [
+      "Limone",
+      "Mandorla",
+      "Pepe nero",
+      "Coriandolo"
+    ],
+    "cuore": [
+      "Legno di agar (Oud)",
+      "Patchouli",
+      "Gelsomino Egiziano",
+      "Menta"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Muschio bianco",
+      "Ambra",
+      "Cuoio",
+      "Vetiver"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Aromatico",
+        84
+      ],
+      [
+        "Oud",
+        82
+      ],
+      [
+        "Mandorla",
+        80
+      ],
+      [
+        "Speziato",
+        65
+      ],
+      [
+        "Vanigliato",
+        64
+      ]
+    ],
+    "p100": 150,
+    "stag": [
+      92,
+      75,
+      83,
+      69
+    ],
+    "gn": [
+      78,
+      37
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.3,
+    "qp": 4,
+    "voto": 4.1,
+    "pop": 84,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "montale-arabians-tonka",
+    "nome": "Arabians Tonka",
+    "brand": "Montale",
+    "tipo": "Nicchia",
+    "anno": 2019,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Dolce Vanigliata Oud",
+    "descrizione": "Testa di zafferano e bergamotto, cuore di legno di agar (Oud) e rosa bulgara, fondo di fava tonka, canna da zucchero e ambra. Il tocco dolce la rende immediata. Una firma ambrata sensuale e magnetica, un abbraccio che resta sulla pelle: portabile da tutti.",
+    "testa": [
+      "Zafferano",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Legno di agar (Oud)",
+      "Rosa bulgara"
+    ],
+    "fondo": [
+      "Fava tonka",
+      "Canna da zucchero",
+      "Ambra",
+      "Muschio bianco",
+      "Muschio di quercia"
+    ],
+    "accordi": [
+      [
+        "Dolce",
+        95
+      ],
+      [
+        "Vanigliato",
+        85
+      ],
+      [
+        "Ambrato",
+        82
+      ],
+      [
+        "Oud",
+        71
+      ],
+      [
+        "Speziato",
+        70
+      ],
+      [
+        "Rosa",
+        64
+      ]
+    ],
+    "p100": 140,
+    "stag": [
+      34,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      22,
+      92
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.1,
+    "voto": 4.2,
+    "pop": 88,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "montale-intense-cafe",
+    "nome": "Intense Cafe",
+    "brand": "Montale",
+    "tipo": "Nicchia",
+    "anno": 2013,
+    "naso": "Pierre Montale",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Rosa Vanigliata Caffè",
+    "descrizione": "Note floreali su rosa e caffè, con vaniglia, muschio bianco e ambra. Una firma ambrata avvolgente e sensuale, un abbraccio che resta sulla pelle: unisex, da condividere senza etichette.",
+    "testa": [
+      "Note floreali"
+    ],
+    "cuore": [
+      "Rosa",
+      "Caffè"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Muschio bianco",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Rosa",
+        95
+      ],
+      [
+        "Vanigliato",
+        83
+      ],
+      [
+        "Caffè",
+        73
+      ],
+      [
+        "Floreale",
+        73
+      ],
+      [
+        "Talcato",
+        64
+      ],
+      [
+        "Muschiato",
+        57
+      ]
+    ],
+    "p100": 140,
+    "stag": [
+      47,
+      18,
+      89,
+      98
+    ],
+    "gn": [
+      31,
+      76
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.8,
+    "voto": 3.9,
+    "pop": 85,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "montale-black-aoud",
+    "nome": "Black Aoud",
+    "brand": "Montale",
+    "tipo": "Nicchia",
+    "anno": 2006,
+    "naso": "Pierre Montale",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Rosa Oud Patchouli",
+    "descrizione": "Rosa e legno di agar (Oud) su patchouli e muschio, con labdano Francese e mandarino. Una firma legnosa calda e strutturata, perfetta per l'autunno e l'inverno: declinata al maschile con carattere.",
+    "testa": [
+      "Rosa",
+      "Legno di agar (Oud)"
+    ],
+    "cuore": [
+      "Patchouli",
+      "Muschio"
+    ],
+    "fondo": [
+      "Labdano Francese",
+      "Mandarino"
+    ],
+    "accordi": [
+      [
+        "Rosa",
+        95
+      ],
+      [
+        "Oud",
+        83
+      ],
+      [
+        "Patchouli",
+        64
+      ],
+      [
+        "Muschiato",
+        57
+      ],
+      [
+        "Legnoso",
+        55
+      ],
+      [
+        "Floreale",
+        51
+      ]
+    ],
+    "p100": 140,
+    "stag": [
+      64,
+      41,
+      94,
+      97
+    ],
+    "gn": [
+      58,
+      49
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 3.4,
+    "qp": 3.8,
+    "voto": 3.9,
+    "pop": 81,
+    "occasioni": [
+      "Sera/Eventi",
+      "Cerimonia",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "montale-chocolate-greedy",
+    "nome": "Chocolate Greedy",
+    "brand": "Montale",
+    "tipo": "Nicchia",
+    "anno": 2007,
+    "naso": "Pierre Montale",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Cioccolatata Speziata",
+    "descrizione": "Dall'apertura di cacao e vaniglia al cuore di fava tonka e arancia amara, fino a frutti essiccati e caffè. Una firma ambrata magnetica e avvolgente. Il fondo goloso allunga la scia. Da riservare ai momenti speciali, senza confini di genere.",
+    "testa": [
+      "Cacao",
+      "Vaniglia"
+    ],
+    "cuore": [
+      "Fava tonka",
+      "Arancia amara"
+    ],
+    "fondo": [
+      "Frutti essiccati",
+      "Caffè"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Cioccolato",
+        90
+      ],
+      [
+        "Speziato",
+        81
+      ],
+      [
+        "Dolce",
+        69
+      ],
+      [
+        "Agrumato",
+        53
+      ],
+      [
+        "Caffè",
+        48
+      ]
+    ],
+    "p100": 140,
+    "stag": [
+      45,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      25,
+      90
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.8,
+    "voto": 3.9,
+    "pop": 85,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "nishane-hacivat",
+    "nome": "Hacivat",
+    "brand": "Nishane",
+    "tipo": "Nicchia",
+    "anno": 2017,
+    "naso": "Jorge Lee",
+    "genere": "Unisex",
+    "conc": "Extrait",
+    "famiglia": "Chypre",
+    "sottofamiglia": "Chypre Legnosa Agrumata Muschiata",
+    "descrizione": "Apre su ananas, pompelmo e bergamotto, con legno di cedro, patchouli e gelsomino nel cuore e muschio di quercia e note legnose nel fondo. Il legno dà struttura e profondità. Una firma chypre sofisticata e elegante, ideale in ufficio e nelle occasioni formali: unisex, da condividere senza etichette.",
+    "testa": [
+      "Ananas",
+      "Pompelmo",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Legno di cedro",
+      "Patchouli",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Muschio di quercia",
+      "Note legnose"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Agrumato",
+        80
+      ],
+      [
+        "Muschiato",
+        70
+      ],
+      [
+        "Terroso",
+        65
+      ],
+      [
+        "Fruttato",
+        64
+      ],
+      [
+        "Dolce",
+        61
+      ]
+    ],
+    "p100": 250,
+    "stag": [
+      76,
+      56,
+      96,
+      85
+    ],
+    "gn": [
+      72,
+      34
+    ],
+    "long": [
+      10,
+      13
+    ],
+    "scia": "Intensa",
+    "vers": 3.2,
+    "qp": 3.5,
+    "voto": 4.3,
+    "pop": 90,
+    "occasioni": [
+      "Cerimonia",
+      "Sera/Eventi",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "nishane-fan-your-flames",
+    "nome": "Fan Your Flames",
+    "brand": "Nishane",
+    "tipo": "Nicchia",
+    "anno": 2016,
+    "naso": "Jorge Lee",
+    "genere": "Unisex",
+    "conc": "Extrait",
+    "famiglia": "Gourmand",
+    "sottofamiglia": "Gourmand Dolce Coccosa Legnosa",
+    "descrizione": "Dall'apertura di cocco e rum al cuore di tabacco e fava tonka, fino a cedro Cinese e muschio di quercia. Una firma gourmand irresistibile e avvolgente. Il tocco dolce la rende immediata. Ideale per un appuntamento, portabile da tutti.",
+    "testa": [
+      "Cocco",
+      "Rum"
+    ],
+    "cuore": [
+      "Tabacco",
+      "Fava tonka"
+    ],
+    "fondo": [
+      "Cedro Cinese",
+      "Muschio di quercia"
+    ],
+    "accordi": [
+      [
+        "Dolce",
+        95
+      ],
+      [
+        "Cocco",
+        85
+      ],
+      [
+        "Legnoso",
+        82
+      ],
+      [
+        "Tabacco",
+        82
+      ],
+      [
+        "Alcolico",
+        72
+      ],
+      [
+        "Vanigliato",
+        70
+      ]
+    ],
+    "p100": 250,
+    "stag": [
+      38,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      29,
+      78
+    ],
+    "long": [
+      11,
+      14
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.3,
+    "voto": 4,
+    "pop": 82,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "nishane-ani",
+    "nome": "Ani",
+    "brand": "Nishane",
+    "tipo": "Nicchia",
+    "anno": 2019,
+    "naso": "Cécile Zarokian",
+    "genere": "Unisex",
+    "conc": "Extrait",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Speziata Legnosa",
+    "descrizione": "Si apre su zenzero, bergamotto e pepe rosa, evolve su cardamomo, ribes nero e rosa Turca e si chiude su vaniglia, benzoino e sandalo. Il fondo goloso allunga la scia. Una firma ambrata calda e magnetica, un abbraccio che resta sulla pelle: portabile da tutti.",
+    "testa": [
+      "Zenzero",
+      "Bergamotto",
+      "Pepe rosa",
+      "Note verdi"
+    ],
+    "cuore": [
+      "Cardamomo",
+      "Ribes nero",
+      "Rosa Turca"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Benzoino",
+      "Sandalo",
+      "Legno di cedro",
+      "Patchouli",
+      "Ambra grigia"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Speziato",
+        88
+      ],
+      [
+        "Legnoso",
+        83
+      ],
+      [
+        "Agrumato",
+        73
+      ],
+      [
+        "Talcato",
+        70
+      ],
+      [
+        "Ambrato",
+        66
+      ]
+    ],
+    "p100": 250,
+    "stag": [
+      44,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      31,
+      83
+    ],
+    "long": [
+      11,
+      14
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.5,
+    "voto": 4.3,
+    "pop": 89,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "nishane-wulong-cha",
+    "nome": "Wulóng Chá",
+    "brand": "Nishane",
+    "tipo": "Nicchia",
+    "anno": 2015,
+    "naso": "Jorge Lee",
+    "genere": "Unisex",
+    "conc": "Extrait",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Agrumata Speziata Dolce",
+    "descrizione": "Testa di bergamotto, arancia e mandarino, cuore di tè oolong e noce moscata, fondo di fico e muschio. L'apertura sferzante mette subito di buon umore. Una firma aromatica pulita e dinamica, perfetta tutti i giorni: senza confini di genere.",
+    "testa": [
+      "Bergamotto",
+      "Arancia",
+      "Mandarino",
+      "Litsea cubeba"
+    ],
+    "cuore": [
+      "Tè oolong",
+      "Noce moscata"
+    ],
+    "fondo": [
+      "Fico",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Speziato",
+        55
+      ],
+      [
+        "Aromatico",
+        54
+      ],
+      [
+        "Dolce",
+        47
+      ],
+      [
+        "Fruttato",
+        45
+      ]
+    ],
+    "p100": 250,
+    "stag": [
+      87,
+      81,
+      81,
+      59
+    ],
+    "gn": [
+      88,
+      21
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Marcata",
+    "vers": 4.1,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 87,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "initio-parfums-prives-oud-for-greatness",
+    "nome": "Oud for Greatness",
+    "brand": "Initio Parfums Privés",
+    "tipo": "Nicchia",
+    "anno": 2018,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Speziata",
+    "sottofamiglia": "Speziata Oud Lavandata Patchouli",
+    "descrizione": "Zafferano, noce moscata e lavanda su legno di agar (Oud), con patchouli e muschio. Le spezie accendono il carattere. Una firma speziata sicura e avvolgente, ideale quando scende la temperatura: unisex, da condividere senza etichette.",
+    "testa": [
+      "Zafferano",
+      "Noce moscata",
+      "Lavanda"
+    ],
+    "cuore": [
+      "Legno di agar (Oud)"
+    ],
+    "fondo": [
+      "Patchouli",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Oud",
+        91
+      ],
+      [
+        "Lavanda",
+        64
+      ],
+      [
+        "Patchouli",
+        62
+      ],
+      [
+        "Metallico",
+        61
+      ],
+      [
+        "Muschiato",
+        57
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      51,
+      19,
+      98,
+      98
+    ],
+    "gn": [
+      38,
+      71
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.8,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 87,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "initio-parfums-prives-musk-therapy",
+    "nome": "Musk Therapy",
+    "brand": "Initio Parfums Privés",
+    "tipo": "Nicchia",
+    "anno": 2021,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Agrumata Muschiata Talcata",
+    "descrizione": "Apre su muschio bianco, muschio e ribes nero, con bergamotto, mandarino e magnolia nel cuore e sandalo bianco e Hedione nel fondo. L'apertura sferzante mette subito di buon umore. Una firma floreale elegante e romantica, ideale quando vuoi farti notare senza alzare la voce: unisex, da condividere senza etichette.",
+    "testa": [
+      "Muschio bianco",
+      "Muschio",
+      "Ribes nero"
+    ],
+    "cuore": [
+      "Bergamotto",
+      "Mandarino",
+      "Magnolia"
+    ],
+    "fondo": [
+      "Sandalo bianco",
+      "Hedione"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Muschiato",
+        87
+      ],
+      [
+        "Floreale",
+        82
+      ],
+      [
+        "Talcato",
+        73
+      ],
+      [
+        "Fruttato",
+        68
+      ],
+      [
+        "Legnoso",
+        65
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      98,
+      90,
+      64,
+      44
+    ],
+    "gn": [
+      86,
+      20
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.1,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 87,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "nuca",
+      "dietro_orecchie"
+    ],
+    "flags": [
+      "agrumi"
+    ]
+  },
+  {
+    "id": "initio-parfums-prives-absolute-aphrodisiac",
+    "nome": "Absolute Aphrodisiac",
+    "brand": "Initio Parfums Privés",
+    "tipo": "Nicchia",
+    "anno": 2015,
+    "naso": "Alexandra Kosinski",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Cuoiata Talcata",
+    "descrizione": "Testa di vaniglia e ambra, cuore di castoreo e cuoio, fondo di muschio e fiori bianchi. Il fondo goloso allunga la scia. Una firma ambrata avvolgente e sensuale, da riservare ai momenti speciali: portabile da tutti.",
+    "testa": [
+      "Vaniglia",
+      "Ambra"
+    ],
+    "cuore": [
+      "Castoreo",
+      "Cuoio"
+    ],
+    "fondo": [
+      "Muschio",
+      "Fiori bianchi"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Cuoiato",
+        83
+      ],
+      [
+        "Ambrato",
+        72
+      ],
+      [
+        "Talcato",
+        68
+      ],
+      [
+        "Animalico",
+        66
+      ],
+      [
+        "Muschiato",
+        66
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      40,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      25,
+      86
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.5,
+    "voto": 4.3,
+    "pop": 86,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "initio-parfums-prives-side-effect",
+    "nome": "Side Effect",
+    "brand": "Initio Parfums Privés",
+    "tipo": "Nicchia",
+    "anno": 2016,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Speziata Tabaccata Alcolica",
+    "descrizione": "Apre su rum e tabacco, con cannella e zafferano nel cuore e sandalo e Hedione nel fondo. Una firma ambrata magnetica e avvolgente. Le spezie accendono il carattere. Da riservare ai momenti speciali, senza confini di genere.",
+    "testa": [
+      "Rum",
+      "Tabacco"
+    ],
+    "cuore": [
+      "Cannella",
+      "Zafferano"
+    ],
+    "fondo": [
+      "Sandalo",
+      "Hedione"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Tabacco",
+        82
+      ],
+      [
+        "Alcolico",
+        78
+      ],
+      [
+        "Cannella",
+        70
+      ],
+      [
+        "Legnoso",
+        65
+      ],
+      [
+        "Dolce",
+        60
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      35,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      25,
+      86
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.5,
+    "voto": 4.3,
+    "pop": 89,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "ex-nihilo-blue-talisman",
+    "nome": "Blue Talisman",
+    "brand": "Ex Nihilo",
+    "tipo": "Nicchia",
+    "anno": 2023,
+    "naso": "Jordi Fernández",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Agrumata",
+    "sottofamiglia": "Agrumata Fruttata Dolce Legnosa",
+    "descrizione": "Pera, bergamotto e mandarino su fiore d'arancio e Georgywood, con muschio, Ambrofix e Akigalawood. L'apertura sferzante mette subito di buon umore. Una firma agrumata nitida e rivitalizzante, da spruzzare quando serve una boccata d'aria: unisex, da condividere senza etichette.",
+    "testa": [
+      "Pera",
+      "Bergamotto",
+      "Mandarino",
+      "Zenzero"
+    ],
+    "cuore": [
+      "Fiore d'arancio",
+      "Georgywood"
+    ],
+    "fondo": [
+      "Muschio",
+      "Ambrofix",
+      "Akigalawood",
+      "Legno di cedro"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Fruttato",
+        70
+      ],
+      [
+        "Dolce",
+        64
+      ],
+      [
+        "Legnoso",
+        63
+      ],
+      [
+        "Muschiato",
+        62
+      ],
+      [
+        "Speziato",
+        59
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      98,
+      89,
+      69,
+      46
+    ],
+    "gn": [
+      92,
+      20
+    ],
+    "long": [
+      6,
+      8
+    ],
+    "scia": "Moderata",
+    "vers": 4.2,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 86,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Sport/Palestra",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "ex-nihilo-fleur-narcotique",
+    "nome": "Fleur Narcotique",
+    "brand": "Ex Nihilo",
+    "tipo": "Nicchia",
+    "anno": 2014,
+    "naso": "Quentin Bisch",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Fresca Fruttata Agrumata",
+    "descrizione": "Litchi, bergamotto e pesca: poi peonia, fiore d'arancio e gelsomino, quindi muschio, muschio vegetale e note legnose. Il cuore di fiori bianchi è il vero protagonista. Una firma floreale raffinata e luminosa, un classico che non stanca mai: senza confini di genere.",
+    "testa": [
+      "Litchi",
+      "Bergamotto",
+      "Pesca"
+    ],
+    "cuore": [
+      "Peonia",
+      "Fiore d'arancio",
+      "Gelsomino",
+      "Petalia"
+    ],
+    "fondo": [
+      "Muschio",
+      "Muschio vegetale",
+      "Note legnose"
+    ],
+    "accordi": [
+      [
+        "Floreale bianco",
+        95
+      ],
+      [
+        "Floreale",
+        94
+      ],
+      [
+        "Fresco",
+        92
+      ],
+      [
+        "Fruttato",
+        85
+      ],
+      [
+        "Agrumato",
+        80
+      ],
+      [
+        "Muschiato",
+        64
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      98,
+      98,
+      52,
+      22
+    ],
+    "gn": [
+      93,
+      20
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Intima",
+    "vers": 4,
+    "qp": 3,
+    "voto": 3.7,
+    "pop": 83,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "ex-nihilo-iris-porcelana",
+    "nome": "Iris Porcelana",
+    "brand": "Ex Nihilo",
+    "tipo": "Nicchia",
+    "anno": 2022,
+    "naso": "Dalia Izem",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Talcata Iridata Legnosa",
+    "descrizione": "Foglia di violetta su iris e rosa, con muschio, sandalo e legno di cedro. Il velo talcato la rende elegante e confortevole. Una firma floreale raffinata e delicata, delicata ma difficile da dimenticare: senza confini di genere.",
+    "testa": [
+      "Foglia di violetta"
+    ],
+    "cuore": [
+      "Iris",
+      "Rosa"
+    ],
+    "fondo": [
+      "Muschio",
+      "Sandalo",
+      "Legno di cedro"
+    ],
+    "accordi": [
+      [
+        "Talcato",
+        95
+      ],
+      [
+        "Iridato",
+        79
+      ],
+      [
+        "Legnoso",
+        78
+      ],
+      [
+        "Muschiato",
+        71
+      ],
+      [
+        "Ozonico",
+        64
+      ],
+      [
+        "Acquatico",
+        56
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      98,
+      94,
+      63,
+      42
+    ],
+    "gn": [
+      83,
+      21
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.1,
+    "qp": 3.2,
+    "voto": 3.9,
+    "pop": 71,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "nuca",
+      "dietro_orecchie"
+    ],
+    "flags": []
+  },
+  {
+    "id": "ex-nihilo-santal-calling",
+    "nome": "Santal Calling",
+    "brand": "Ex Nihilo",
+    "tipo": "Nicchia",
+    "anno": 2022,
+    "naso": "Antoine Maisondieu",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Talcata Iridata Muschiata",
+    "descrizione": "Si apre su noce moscata, evolve su iris e latte e si chiude su sandalo, muschio e vaniglia. Una firma legnosa strutturata e sofisticata, da indossare quando vuoi lasciare il segno: portabile da tutti.",
+    "testa": [
+      "Noce moscata"
+    ],
+    "cuore": [
+      "Iris",
+      "Latte"
+    ],
+    "fondo": [
+      "Sandalo",
+      "Muschio",
+      "Vaniglia"
+    ],
+    "accordi": [
+      [
+        "Talcato",
+        95
+      ],
+      [
+        "Legnoso",
+        87
+      ],
+      [
+        "Iridato",
+        62
+      ],
+      [
+        "Muschiato",
+        62
+      ],
+      [
+        "Cremoso",
+        55
+      ],
+      [
+        "Speziato",
+        52
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      64,
+      41,
+      95,
+      97
+    ],
+    "gn": [
+      59,
+      46
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 3.4,
+    "qp": 3.4,
+    "voto": 4.1,
+    "pop": 75,
+    "occasioni": [
+      "Sera/Eventi",
+      "Cerimonia",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa"
+    ]
+  },
+  {
+    "id": "lattafa-khamrah-qahwa",
+    "nome": "Khamrah Qahwa EDP",
+    "brand": "Lattafa",
+    "tipo": "Economico",
+    "anno": 2023,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Speziata Dolce Vanigliata",
+    "descrizione": "Si apre su cannella, cardamomo e zenzero, evolve su pralina, frutta candita e fiori bianchi e si chiude su vaniglia, caffè e fava tonka. Una firma ambrata calda e sensuale, un abbraccio che resta sulla pelle: portabile da tutti.",
+    "testa": [
+      "Cannella",
+      "Cardamomo",
+      "Zenzero"
+    ],
+    "cuore": [
+      "Pralina",
+      "Frutta candita",
+      "Fiori bianchi"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Caffè",
+      "Fava tonka",
+      "Benzoino",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Dolce",
+        83
+      ],
+      [
+        "Vanigliato",
+        79
+      ],
+      [
+        "Cannella",
+        63
+      ],
+      [
+        "Caffè",
+        59
+      ],
+      [
+        "Ambrato",
+        52
+      ]
+    ],
+    "p100": 36,
+    "stag": [
+      35,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      20,
+      95
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.6,
+    "voto": 4.3,
+    "pop": 94,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "lattafa-yara",
+    "nome": "Yara EDP",
+    "brand": "Lattafa",
+    "tipo": "Economico",
+    "anno": 2020,
+    "naso": "Non dichiarato",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Dolce Vanigliata Talcata",
+    "descrizione": "Orchidea, eliotropio e tangerino su accordo gourmand e frutti tropicali, con vaniglia, muschio e sandalo. Il tocco dolce la rende immediata. Una firma ambrata avvolgente e calda, ideale quando vuoi farti ricordare: luminosa e femminile.",
+    "testa": [
+      "Orchidea",
+      "Eliotropio",
+      "Tangerino"
+    ],
+    "cuore": [
+      "Accordo gourmand",
+      "Frutti tropicali"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Muschio",
+      "Sandalo"
+    ],
+    "accordi": [
+      [
+        "Dolce",
+        95
+      ],
+      [
+        "Vanigliato",
+        93
+      ],
+      [
+        "Talcato",
+        91
+      ],
+      [
+        "Tropicale",
+        62
+      ],
+      [
+        "Muschiato",
+        61
+      ],
+      [
+        "Fruttato",
+        60
+      ]
+    ],
+    "p100": 36,
+    "stag": [
+      52,
+      19,
+      94,
+      98
+    ],
+    "gn": [
+      35,
+      70
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.1,
+    "voto": 3.9,
+    "pop": 89,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "lattafa-asad",
+    "nome": "Asad EDP",
+    "brand": "Lattafa",
+    "tipo": "Economico",
+    "anno": 2021,
+    "naso": "Non dichiarato",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Speziata Legnosa Vanigliata",
+    "descrizione": "Pepe nero, tabacco e ananas: poi patchouli, caffè e iris, quindi vaniglia, ambra e legno secco. L'ambra avvolge la pelle con calore. Una firma ambrata avvolgente e opulenta, ideale quando vuoi farti ricordare: pensata per lui.",
+    "testa": [
+      "Pepe nero",
+      "Tabacco",
+      "Ananas"
+    ],
+    "cuore": [
+      "Patchouli",
+      "Caffè",
+      "Iris"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Ambra",
+      "Legno secco",
+      "Benzoino",
+      "Labdano"
+    ],
+    "accordi": [
+      [
+        "Ambrato",
+        95
+      ],
+      [
+        "Speziato",
+        88
+      ],
+      [
+        "Legnoso",
+        83
+      ],
+      [
+        "Vanigliato",
+        78
+      ],
+      [
+        "Dolce",
+        71
+      ],
+      [
+        "Tabacco",
+        68
+      ]
+    ],
+    "p100": 36,
+    "stag": [
+      31,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      20,
+      94
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.2,
+    "voto": 4,
+    "pop": 91,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "lattafa-eclaire",
+    "nome": "Eclaire EDP",
+    "brand": "Lattafa",
+    "tipo": "Economico",
+    "anno": 2024,
+    "naso": "Non dichiarato",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Gourmand",
+    "sottofamiglia": "Gourmand Dolce Vanigliata Caramellata",
+    "descrizione": "Caramello, latte e zucchero su miele e fiori bianchi, con vaniglia, pralina e muschio. Il tocco dolce la rende immediata. Una firma gourmand avvolgente e cremosa, ideale per un appuntamento: pensata per lei.",
+    "testa": [
+      "Caramello",
+      "Latte",
+      "Zucchero"
+    ],
+    "cuore": [
+      "Miele",
+      "Fiori bianchi"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Pralina",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Dolce",
+        95
+      ],
+      [
+        "Vanigliato",
+        69
+      ],
+      [
+        "Caramello",
+        63
+      ],
+      [
+        "Cremoso",
+        59
+      ],
+      [
+        "Talcato",
+        46
+      ],
+      [
+        "Miele",
+        45
+      ]
+    ],
+    "p100": 36,
+    "stag": [
+      44,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      30,
+      76
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.2,
+    "voto": 4,
+    "pop": 89,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "lattafa-badee-al-oud-oud-for-glory",
+    "nome": "Bade'e Al Oud Oud for Glory EDP",
+    "brand": "Lattafa",
+    "tipo": "Economico",
+    "anno": 2020,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Oud Speziata Patchouli",
+    "descrizione": "Testa di zafferano, noce moscata e lavanda, cuore di legno di agar (Oud) e patchouli, fondo di legno di agar (Oud), patchouli e muschio. Una firma ambrata opulenta e calda. L'oud firma un fondo ricco e persistente. Un abbraccio che resta sulla pelle, senza confini di genere.",
+    "testa": [
+      "Zafferano",
+      "Noce moscata",
+      "Lavanda"
+    ],
+    "cuore": [
+      "Legno di agar (Oud)",
+      "Patchouli"
+    ],
+    "fondo": [
+      "Legno di agar (Oud)",
+      "Patchouli",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Oud",
+        95
+      ],
+      [
+        "Speziato",
+        89
+      ],
+      [
+        "Patchouli",
+        67
+      ],
+      [
+        "Metallico",
+        55
+      ],
+      [
+        "Muschiato",
+        55
+      ],
+      [
+        "Legnoso",
+        53
+      ]
+    ],
+    "p100": 36,
+    "stag": [
+      41,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      29,
+      79
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.2,
+    "voto": 4,
+    "pop": 89,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "lattafa-nebras",
+    "nome": "Nebras EDP",
+    "brand": "Lattafa",
+    "tipo": "Economico",
+    "anno": 2022,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Dolce Cioccolatata",
+    "descrizione": "Bacche rosse e mandarino: poi vaniglia, cacao e rosa, quindi zucchero, fava tonka e ambra. Una firma ambrata opulenta e avvolgente, un abbraccio che resta sulla pelle: portabile da tutti.",
+    "testa": [
+      "Bacche rosse",
+      "Mandarino"
+    ],
+    "cuore": [
+      "Vaniglia",
+      "Cacao",
+      "Rosa"
+    ],
+    "fondo": [
+      "Zucchero",
+      "Fava tonka",
+      "Ambra",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Dolce",
+        91
+      ],
+      [
+        "Cioccolato",
+        63
+      ],
+      [
+        "Speziato",
+        55
+      ],
+      [
+        "Ambrato",
+        54
+      ],
+      [
+        "Fruttato",
+        54
+      ]
+    ],
+    "p100": 36,
+    "stag": [
+      36,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      24,
+      88
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.4,
+    "voto": 4.1,
+    "pop": 88,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "lattafa-angham",
+    "nome": "Angham EDP",
+    "brand": "Lattafa",
+    "tipo": "Economico",
+    "anno": 2024,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Dolce Lavandata",
+    "descrizione": "Zenzero, mandarino e pepe rosa su lavanda, pralina e cacao, con vaniglia, ambra e muschio. Una firma ambrata opulenta e sensuale. Il fondo goloso allunga la scia. Perfetta per le serate importanti, unisex, da condividere senza etichette.",
+    "testa": [
+      "Zenzero",
+      "Mandarino",
+      "Pepe rosa"
+    ],
+    "cuore": [
+      "Lavanda",
+      "Pralina",
+      "Cacao",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Ambra",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Dolce",
+        86
+      ],
+      [
+        "Lavanda",
+        81
+      ],
+      [
+        "Speziato",
+        68
+      ],
+      [
+        "Talcato",
+        64
+      ],
+      [
+        "Ambrato",
+        57
+      ]
+    ],
+    "p100": 36,
+    "stag": [
+      38,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      27,
+      83
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.6,
+    "voto": 4.4,
+    "pop": 91,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "lattafa-badee-al-oud-honor-glory",
+    "nome": "Bade'e Al Oud Honor & Glory EDP",
+    "brand": "Lattafa",
+    "tipo": "Economico",
+    "anno": 2023,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Gourmand",
+    "sottofamiglia": "Gourmand Dolce Speziata Fruttata",
+    "descrizione": "Testa di ananas e crème brulée, cuore di cannella, curcuma e pepe nero, fondo di vaniglia, sandalo e Cashmeran. Una firma gourmand cremosa e avvolgente. Il tocco dolce la rende immediata. Ideale per un appuntamento, senza confini di genere.",
+    "testa": [
+      "Ananas",
+      "Crème brulée"
+    ],
+    "cuore": [
+      "Cannella",
+      "Curcuma",
+      "Pepe nero",
+      "Benzoino"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Sandalo",
+      "Cashmeran",
+      "Muschio vegetale"
+    ],
+    "accordi": [
+      [
+        "Dolce",
+        95
+      ],
+      [
+        "Speziato",
+        73
+      ],
+      [
+        "Fruttato",
+        64
+      ],
+      [
+        "Vanigliato",
+        61
+      ],
+      [
+        "Legnoso",
+        54
+      ],
+      [
+        "Talcato",
+        51
+      ]
+    ],
+    "p100": 36,
+    "stag": [
+      44,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      30,
+      76
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.4,
+    "voto": 4.1,
+    "pop": 89,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "armaf-club-de-nuit-intense-man",
+    "nome": "Club de Nuit Intense Man EDP",
+    "brand": "Armaf",
+    "tipo": "Economico",
+    "anno": 2015,
+    "naso": "Non dichiarato",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Agrumata Fruttata Cuoiata",
+    "descrizione": "Apre su limone, ananas e bergamotto, con betulla, gelsomino e rosa nel cuore e muschio, ambra grigia e patchouli nel fondo. Una firma legnosa sofisticata e strutturata, da indossare quando vuoi lasciare il segno: dal carattere deciso.",
+    "testa": [
+      "Limone",
+      "Ananas",
+      "Bergamotto",
+      "Ribes nero",
+      "Mela"
+    ],
+    "cuore": [
+      "Betulla",
+      "Gelsomino",
+      "Rosa"
+    ],
+    "fondo": [
+      "Muschio",
+      "Ambra grigia",
+      "Patchouli",
+      "Vaniglia"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Fruttato",
+        68
+      ],
+      [
+        "Cuoiato",
+        60
+      ],
+      [
+        "Affumicato",
+        55
+      ],
+      [
+        "Legnoso",
+        55
+      ],
+      [
+        "Aromatico",
+        54
+      ]
+    ],
+    "p100": 46,
+    "stag": [
+      78,
+      59,
+      90,
+      87
+    ],
+    "gn": [
+      65,
+      47
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 3.9,
+    "qp": 4.4,
+    "voto": 4.1,
+    "pop": 95,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto",
+      "macchia",
+      "fumo"
+    ]
+  },
+  {
+    "id": "armaf-club-de-nuit-sillage",
+    "nome": "Club de Nuit Sillage EDP",
+    "brand": "Armaf",
+    "tipo": "Economico",
+    "anno": 2020,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Muschiata",
+    "sottofamiglia": "Muschiata Agrumata Legnosa Speziata",
+    "descrizione": "Testa di bergamotto, limone e lime, cuore di rosa, iris e gelsomino, fondo di Ambroxan, muschio e sandalo. L'apertura sferzante mette subito di buon umore. Una firma muschiata morbida e pelle-a-pelle, perfetta per un appuntamento: senza confini di genere.",
+    "testa": [
+      "Bergamotto",
+      "Limone",
+      "Lime",
+      "Ribes nero",
+      "Foglia di violetta",
+      "Zenzero"
+    ],
+    "cuore": [
+      "Rosa",
+      "Iris",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Ambroxan",
+      "Muschio",
+      "Sandalo",
+      "Legno di cedro"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Muschiato",
+        60
+      ],
+      [
+        "Legnoso",
+        58
+      ],
+      [
+        "Speziato",
+        55
+      ],
+      [
+        "Talcato",
+        55
+      ],
+      [
+        "Aromatico",
+        51
+      ]
+    ],
+    "p100": 46,
+    "stag": [
+      93,
+      83,
+      81,
+      71
+    ],
+    "gn": [
+      78,
+      32
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.2,
+    "qp": 4.1,
+    "voto": 3.9,
+    "pop": 86,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "nuca",
+      "dietro_orecchie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "armaf-club-de-nuit-milestone",
+    "nome": "Club de Nuit Milestone EDP",
+    "brand": "Armaf",
+    "tipo": "Economico",
+    "anno": 2019,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Acquatica Aromatica Talcata",
+    "descrizione": "Si apre su note marine, frutti rossi e bergamotto, evolve su violetta, legni bianchi e sandalo e si chiude su muschio, Ambroxan e vetiver. Una firma legnosa morbida e avvolgente. La scia fresca è perfetta anche con il caldo. Ideale in ufficio e fuori, unisex, da condividere senza etichette.",
+    "testa": [
+      "Note marine",
+      "Frutti rossi",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Violetta",
+      "Legni bianchi",
+      "Sandalo"
+    ],
+    "fondo": [
+      "Muschio",
+      "Ambroxan",
+      "Vetiver"
+    ],
+    "accordi": [
+      [
+        "Acquatico",
+        95
+      ],
+      [
+        "Aromatico",
+        90
+      ],
+      [
+        "Legnoso",
+        84
+      ],
+      [
+        "Talcato",
+        80
+      ],
+      [
+        "Muschiato",
+        78
+      ],
+      [
+        "Fruttato",
+        65
+      ]
+    ],
+    "p100": 46,
+    "stag": [
+      82,
+      71,
+      82,
+      75
+    ],
+    "gn": [
+      72,
+      35
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 3.8,
+    "qp": 4.1,
+    "voto": 3.9,
+    "pop": 85,
+    "occasioni": [
+      "Quotidiano",
+      "Cerimonia",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "armaf-club-de-nuit-blue-iconic",
+    "nome": "Club de Nuit Blue Iconic EDP",
+    "brand": "Armaf",
+    "tipo": "Economico",
+    "anno": 2022,
+    "naso": "Non dichiarato",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Agrumata Legnosa Speziata",
+    "descrizione": "Pompelmo, limone e menta: poi zenzero, melone e gelsomino, quindi note legnose, incenso e sandalo. Una firma ambrata sensuale e magnetica. L'apertura sferzante mette subito di buon umore. Un abbraccio che resta sulla pelle, declinata al maschile con carattere.",
+    "testa": [
+      "Pompelmo",
+      "Limone",
+      "Menta",
+      "Pepe rosa",
+      "Coriandolo"
+    ],
+    "cuore": [
+      "Zenzero",
+      "Melone",
+      "Gelsomino",
+      "Noce moscata"
+    ],
+    "fondo": [
+      "Note legnose",
+      "Incenso",
+      "Sandalo",
+      "Ambra",
+      "Legno di cedro",
+      "Patchouli"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Legnoso",
+        91
+      ],
+      [
+        "Speziato",
+        70
+      ],
+      [
+        "Ambrato",
+        65
+      ],
+      [
+        "Aromatico",
+        64
+      ],
+      [
+        "Fresco",
+        51
+      ]
+    ],
+    "p100": 46,
+    "stag": [
+      64,
+      33,
+      91,
+      98
+    ],
+    "gn": [
+      45,
+      68
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Intensa",
+    "vers": 2.9,
+    "qp": 4.5,
+    "voto": 4.2,
+    "pop": 88,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "armaf-club-de-nuit-untold",
+    "nome": "Club de Nuit Untold EDP",
+    "brand": "Armaf",
+    "tipo": "Economico",
+    "anno": 2022,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Legnosa Speziata Metallica",
+    "descrizione": "Apre su zafferano e gelsomino, con amberwood e ambra grigia nel cuore e resina di abete e legno di cedro nel fondo. Una firma ambrata calda e opulenta, ideale quando vuoi farti ricordare: senza confini di genere.",
+    "testa": [
+      "Zafferano",
+      "Gelsomino"
+    ],
+    "cuore": [
+      "Amberwood",
+      "Ambra grigia"
+    ],
+    "fondo": [
+      "Resina di abete",
+      "Legno di cedro"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Ambrato",
+        93
+      ],
+      [
+        "Speziato",
+        74
+      ],
+      [
+        "Metallico",
+        51
+      ],
+      [
+        "Floreale bianco",
+        48
+      ],
+      [
+        "Animalico",
+        48
+      ]
+    ],
+    "p100": 46,
+    "stag": [
+      40,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      30,
+      78
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.2,
+    "voto": 4,
+    "pop": 85,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "afnan-9pm",
+    "nome": "9pm EDP",
+    "brand": "Afnan",
+    "tipo": "Economico",
+    "anno": 2020,
+    "naso": "Non dichiarato",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Speziata Fruttata",
+    "descrizione": "Testa di mela, cannella e lavanda selvatica, cuore di fiore d'arancio e mughetto, fondo di vaniglia, fava tonka e ambra. Il fondo goloso allunga la scia. Una firma ambrata avvolgente e calda, un abbraccio che resta sulla pelle: pensata per lui.",
+    "testa": [
+      "Mela",
+      "Cannella",
+      "Lavanda selvatica",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Fiore d'arancio",
+      "Mughetto"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Fava tonka",
+      "Ambra",
+      "Patchouli"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Ambrato",
+        62
+      ],
+      [
+        "Speziato",
+        59
+      ],
+      [
+        "Fruttato",
+        56
+      ],
+      [
+        "Cannella",
+        55
+      ],
+      [
+        "Dolce",
+        55
+      ]
+    ],
+    "p100": 40,
+    "stag": [
+      37,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      24,
+      88
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.6,
+    "voto": 4.3,
+    "pop": 95,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "afnan-supremacy-collectors-edition-pour-homme",
+    "nome": "Supremacy Collector's Edition Pour Homme EDP",
+    "brand": "Afnan",
+    "tipo": "Economico",
+    "anno": 2024,
+    "naso": "Imran Fazlani",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Chypre",
+    "sottofamiglia": "Chypre Fruttata Dolce Floreale",
+    "descrizione": "Apre su ananas, bergamotto e fiori bianchi, con fiore d'arancio, betulla e ambra nel cuore e muschio di quercia, muschio e ambra grigia nel fondo. Una firma chypre sofisticata e retrò. Il tocco fruttato la rende immediata e solare. Ideale in ufficio e nelle occasioni formali, pensata per lui.",
+    "testa": [
+      "Ananas",
+      "Bergamotto",
+      "Fiori bianchi",
+      "Mela"
+    ],
+    "cuore": [
+      "Fiore d'arancio",
+      "Betulla",
+      "Ambra"
+    ],
+    "fondo": [
+      "Muschio di quercia",
+      "Muschio",
+      "Ambra grigia"
+    ],
+    "accordi": [
+      [
+        "Fruttato",
+        95
+      ],
+      [
+        "Dolce",
+        87
+      ],
+      [
+        "Floreale bianco",
+        81
+      ],
+      [
+        "Agrumato",
+        79
+      ],
+      [
+        "Ambrato",
+        69
+      ],
+      [
+        "Muschiato",
+        64
+      ]
+    ],
+    "p100": 40,
+    "stag": [
+      84,
+      62,
+      88,
+      77
+    ],
+    "gn": [
+      68,
+      40
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 3.9,
+    "qp": 4.7,
+    "voto": 4.5,
+    "pop": 95,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "afnan-turathi-blue",
+    "nome": "Turathi Blue EDP",
+    "brand": "Afnan",
+    "tipo": "Economico",
+    "anno": 2021,
+    "naso": "Imran Fazlani",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Acquatica",
+    "sottofamiglia": "Acquatica Agrumata Muschiata Legnosa",
+    "descrizione": "Si apre su agrumi, evolve su note boschive e ambra e si chiude su muschio, spezie e patchouli. L'apertura sferzante mette subito di buon umore. Una firma acquatica salata e leggera, da spruzzare dopo lo sport: dal carattere deciso.",
+    "testa": [
+      "Agrumi"
+    ],
+    "cuore": [
+      "Note boschive",
+      "Ambra"
+    ],
+    "fondo": [
+      "Muschio",
+      "Spezie",
+      "Patchouli"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Muschiato",
+        70
+      ],
+      [
+        "Legnoso",
+        64
+      ],
+      [
+        "Fresco",
+        64
+      ],
+      [
+        "Ambrato",
+        55
+      ],
+      [
+        "Talcato",
+        55
+      ]
+    ],
+    "p100": 40,
+    "stag": [
+      98,
+      98,
+      53,
+      16
+    ],
+    "gn": [
+      95,
+      20
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Intima",
+    "vers": 4.2,
+    "qp": 4.6,
+    "voto": 4.3,
+    "pop": 91,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Sport/Palestra",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi"
+    ]
+  },
+  {
+    "id": "afnan-supremacy-not-only-intense",
+    "nome": "Supremacy Not Only Intense EDP",
+    "brand": "Afnan",
+    "tipo": "Economico",
+    "anno": 2021,
+    "naso": "Imran Fazlani",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Fruttata Muschiata Legnosa",
+    "descrizione": "Si apre su ribes nero, bergamotto e mela, evolve su muschio di quercia, patchouli e lavanda e si chiude su ambra grigia, muschio e zafferano. Una firma ambrata sensuale e opulenta. Il tocco fruttato la rende immediata e solare. Ideale quando vuoi farti ricordare, pensata per lui.",
+    "testa": [
+      "Ribes nero",
+      "Bergamotto",
+      "Mela"
+    ],
+    "cuore": [
+      "Muschio di quercia",
+      "Patchouli",
+      "Lavanda"
+    ],
+    "fondo": [
+      "Ambra grigia",
+      "Muschio",
+      "Zafferano"
+    ],
+    "accordi": [
+      [
+        "Fruttato",
+        95
+      ],
+      [
+        "Muschiato",
+        83
+      ],
+      [
+        "Legnoso",
+        78
+      ],
+      [
+        "Terroso",
+        78
+      ],
+      [
+        "Agrumato",
+        70
+      ],
+      [
+        "Speziato",
+        62
+      ]
+    ],
+    "p100": 40,
+    "stag": [
+      56,
+      27,
+      89,
+      98
+    ],
+    "gn": [
+      43,
+      64
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.9,
+    "qp": 4.6,
+    "voto": 4.3,
+    "pop": 89,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "afnan-9-pm-rebel",
+    "nome": "9 PM Rebel EDP",
+    "brand": "Afnan",
+    "tipo": "Economico",
+    "anno": 2024,
+    "naso": "Gaël Montero",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Fruttata Dolce Legnosa",
+    "descrizione": "Dall'apertura di ananas, mela granny smith e mandarino al cuore di muschio di quercia, legno di cedro e vaniglia, fino a legno secco, ambra grigia e caramello. Il tocco fruttato la rende immediata e solare. Una firma aromatica dinamica e pulita, il jolly del guardaroba: unisex, da condividere senza etichette.",
+    "testa": [
+      "Ananas",
+      "Mela granny smith",
+      "Mandarino"
+    ],
+    "cuore": [
+      "Muschio di quercia",
+      "Legno di cedro",
+      "Vaniglia"
+    ],
+    "fondo": [
+      "Legno secco",
+      "Ambra grigia",
+      "Caramello",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Fruttato",
+        95
+      ],
+      [
+        "Dolce",
+        88
+      ],
+      [
+        "Legnoso",
+        77
+      ],
+      [
+        "Tropicale",
+        59
+      ],
+      [
+        "Fresco",
+        55
+      ],
+      [
+        "Muschiato",
+        52
+      ]
+    ],
+    "p100": 40,
+    "stag": [
+      97,
+      86,
+      78,
+      60
+    ],
+    "gn": [
+      88,
+      20
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Marcata",
+    "vers": 4.2,
+    "qp": 4.6,
+    "voto": 4.3,
+    "pop": 88,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "rasasi-hawas-ice",
+    "nome": "Hawas Ice EDP",
+    "brand": "Rasasi",
+    "tipo": "Economico",
+    "anno": 2023,
+    "naso": "Non dichiarato",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Fruttata Agrumata Dolce",
+    "descrizione": "Apre su mela, limone Italiano e bergamotto di Sicilia, con prugna, fiore d'arancio e cardamomo nel cuore e muschio, ambra e legno marino nel fondo. Una firma aromatica portabile e fresca. Il tocco fruttato la rende immediata e solare. Il jolly del guardaroba, dal carattere deciso.",
+    "testa": [
+      "Mela",
+      "Limone Italiano",
+      "Bergamotto di Sicilia",
+      "Anice stellato"
+    ],
+    "cuore": [
+      "Prugna",
+      "Fiore d'arancio",
+      "Cardamomo"
+    ],
+    "fondo": [
+      "Muschio",
+      "Ambra",
+      "Legno marino",
+      "Muschio vegetale"
+    ],
+    "accordi": [
+      [
+        "Fruttato",
+        95
+      ],
+      [
+        "Agrumato",
+        88
+      ],
+      [
+        "Dolce",
+        56
+      ],
+      [
+        "Fresco",
+        54
+      ],
+      [
+        "Aromatico",
+        52
+      ],
+      [
+        "Muschiato",
+        50
+      ]
+    ],
+    "p100": 56,
+    "stag": [
+      98,
+      98,
+      66,
+      40
+    ],
+    "gn": [
+      95,
+      20
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Intima",
+    "vers": 4.4,
+    "qp": 4.6,
+    "voto": 4.4,
+    "pop": 93,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Sport/Palestra",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "rasasi-hawas-black",
+    "nome": "Hawas Black EDP",
+    "brand": "Rasasi",
+    "tipo": "Economico",
+    "anno": 2024,
+    "naso": "Non dichiarato",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Legnosa Agrumata Muschiata",
+    "descrizione": "Dall'apertura di bergamotto, ananas e pompelmo al cuore di patchouli, legno di cedro e gelsomino, fino a muschio di quercia, note legnose e ambra. Una firma aromatica dinamica e brillante. Il legno dà struttura e profondità. Da tenere a portata di mano, declinata al maschile con carattere.",
+    "testa": [
+      "Bergamotto",
+      "Ananas",
+      "Pompelmo"
+    ],
+    "cuore": [
+      "Patchouli",
+      "Legno di cedro",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Muschio di quercia",
+      "Note legnose",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Agrumato",
+        78
+      ],
+      [
+        "Muschiato",
+        69
+      ],
+      [
+        "Terroso",
+        64
+      ],
+      [
+        "Speziato",
+        51
+      ],
+      [
+        "Fruttato",
+        51
+      ]
+    ],
+    "p100": 56,
+    "stag": [
+      92,
+      80,
+      79,
+      63
+    ],
+    "gn": [
+      87,
+      21
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.4,
+    "qp": 4.5,
+    "voto": 4.2,
+    "pop": 87,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "rasasi-la-yuqawam-homme",
+    "nome": "La Yuqawam Homme EDP",
+    "brand": "Rasasi",
+    "tipo": "Economico",
+    "anno": 2012,
+    "naso": "Non dichiarato",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Cuoiata Fruttata Dolce",
+    "descrizione": "Apre su lampone, zafferano e timo, con olibano, gelsomino e artemisia nel cuore e cuoio, pelle scamosciata e note legnose nel fondo. Il cuoio le dà un'anima decisa. Una firma ambrata sensuale e opulenta, ideale quando vuoi farti ricordare: declinata al maschile con carattere.",
+    "testa": [
+      "Lampone",
+      "Zafferano",
+      "Timo"
+    ],
+    "cuore": [
+      "Olibano",
+      "Gelsomino",
+      "Artemisia"
+    ],
+    "fondo": [
+      "Cuoio",
+      "Pelle scamosciata",
+      "Note legnose",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Cuoiato",
+        95
+      ],
+      [
+        "Fruttato",
+        66
+      ],
+      [
+        "Dolce",
+        56
+      ],
+      [
+        "Animalico",
+        54
+      ],
+      [
+        "Ambrato",
+        50
+      ],
+      [
+        "Legnoso",
+        48
+      ]
+    ],
+    "p100": 56,
+    "stag": [
+      40,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      31,
+      75
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.6,
+    "voto": 4.4,
+    "pop": 89,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "french-avenue-liquid-brun",
+    "nome": "Liquid Brun EDP",
+    "brand": "French Avenue",
+    "tipo": "Economico",
+    "anno": 2024,
+    "naso": "Non dichiarato",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Dolce Speziata Vanigliata",
+    "descrizione": "Testa di cannella, fiore d'arancio e cardamomo, cuore di vaniglia Bourbon e elemi, fondo di pralina, Ambroxan e muschio. Una firma legnosa morbida e strutturata. Il tocco dolce la rende immediata. Un passepartout dalle grandi occasioni, declinata al maschile con carattere.",
+    "testa": [
+      "Cannella",
+      "Fiore d'arancio",
+      "Cardamomo",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Vaniglia Bourbon",
+      "Elemi"
+    ],
+    "fondo": [
+      "Pralina",
+      "Ambroxan",
+      "Muschio",
+      "Legno di guaiaco"
+    ],
+    "accordi": [
+      [
+        "Dolce",
+        95
+      ],
+      [
+        "Speziato",
+        94
+      ],
+      [
+        "Vanigliato",
+        92
+      ],
+      [
+        "Cannella",
+        77
+      ],
+      [
+        "Floreale bianco",
+        60
+      ],
+      [
+        "Talcato",
+        60
+      ]
+    ],
+    "p100": 46,
+    "stag": [
+      56,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      44,
+      67
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 3,
+    "qp": 4.6,
+    "voto": 4.4,
+    "pop": 95,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "french-avenue-vulcan-feu",
+    "nome": "Vulcan Feu EDP",
+    "brand": "French Avenue",
+    "tipo": "Economico",
+    "anno": 2025,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Tropicale Fruttata Dolce",
+    "descrizione": "Dall'apertura di mango, limone e zenzero al cuore di pepe rosa, gelsomino e violetta, fino a fava tonka, legno di cedro e ambra grigia. Una firma floreale elegante e luminosa. Il tocco tropicale sa di vacanza. Perfetta per un appuntamento, unisex, da condividere senza etichette.",
+    "testa": [
+      "Mango",
+      "Limone",
+      "Zenzero",
+      "Rabarbaro"
+    ],
+    "cuore": [
+      "Pepe rosa",
+      "Gelsomino",
+      "Violetta",
+      "Pralina"
+    ],
+    "fondo": [
+      "Fava tonka",
+      "Legno di cedro",
+      "Ambra grigia",
+      "Muschio vegetale"
+    ],
+    "accordi": [
+      [
+        "Tropicale",
+        95
+      ],
+      [
+        "Fruttato",
+        93
+      ],
+      [
+        "Dolce",
+        88
+      ],
+      [
+        "Agrumato",
+        71
+      ],
+      [
+        "Fresco",
+        55
+      ],
+      [
+        "Legnoso",
+        55
+      ]
+    ],
+    "p100": 46,
+    "stag": [
+      98,
+      98,
+      61,
+      35
+    ],
+    "gn": [
+      89,
+      20
+    ],
+    "long": [
+      6,
+      8
+    ],
+    "scia": "Moderata",
+    "vers": 3.8,
+    "qp": 4.6,
+    "voto": 4.3,
+    "pop": 91,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "nuca",
+      "dietro_orecchie"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "french-avenue-azzure-oud",
+    "nome": "Azzure Oud EDP",
+    "brand": "French Avenue",
+    "tipo": "Economico",
+    "anno": 2024,
+    "naso": "Non dichiarato",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Fruttata Oud Cuoiata",
+    "descrizione": "Frutto della passione, note fruttate e rosa su legno di agar (Oud), benzoino e patchouli, con cuoio, legno di guaiaco e ambra. Una firma ambrata sensuale e opulenta. Il tocco fruttato la rende immediata e solare. Da riservare ai momenti speciali, pensata per lui.",
+    "testa": [
+      "Frutto della passione",
+      "Note fruttate",
+      "Rosa",
+      "Zafferano"
+    ],
+    "cuore": [
+      "Legno di agar (Oud)",
+      "Benzoino",
+      "Patchouli"
+    ],
+    "fondo": [
+      "Cuoio",
+      "Legno di guaiaco",
+      "Ambra",
+      "Legno di cedro",
+      "Sandalo",
+      "Vaniglia"
+    ],
+    "accordi": [
+      [
+        "Fruttato",
+        95
+      ],
+      [
+        "Oud",
+        83
+      ],
+      [
+        "Cuoiato",
+        80
+      ],
+      [
+        "Dolce",
+        76
+      ],
+      [
+        "Legnoso",
+        74
+      ],
+      [
+        "Tropicale",
+        69
+      ]
+    ],
+    "p100": 46,
+    "stag": [
+      49,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      30,
+      77
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4,
+    "voto": 3.7,
+    "pop": 79,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  }
+]

@@ -1,0 +1,2977 @@
+{
+  "acqua-di-parma-colonia": {
+    "file": "profumi/acqua-di-parma-colonia.webp",
+    "alt": "Flacone Colonia di Acqua di Parma",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.1681.jpg",
+    "idFragrantica": 1681
+  },
+  "al-rehab-choco-musk-olip": {
+    "file": "profumi/al-rehab-choco-musk-olip.webp",
+    "alt": "Flacone Choco Musk Attar di Al Rehab",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.20139.jpg",
+    "idFragrantica": 20139
+  },
+  "amouage-interlude-man": {
+    "file": "profumi/amouage-interlude-man.webp",
+    "alt": "Flacone Interlude Man di Amouage",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.15294.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Amouage/Interlude-Man-15294.html",
+    "idFragrantica": 15294
+  },
+  "bulgari-man-in-black-edp": {
+    "file": "profumi/bulgari-man-in-black-edp.webp",
+    "alt": "Flacone Man in Black EDP di Bulgari",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.26358.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Bvlgari/Bvlgari-Man-In-Black-26358.html",
+    "idFragrantica": 26358
+  },
+  "byredo-gypsy-water": {
+    "file": "profumi/byredo-gypsy-water.webp",
+    "alt": "Flacone Gypsy Water di Byredo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.3575.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Byredo/Gypsy-Water-3575.html",
+    "idFragrantica": 3575
+  },
+  "calvin-klein-ck-one-edt": {
+    "file": "profumi/calvin-klein-ck-one-edt.webp",
+    "alt": "Flacone CK One EDT di Calvin Klein",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.276.jpg",
+    "idFragrantica": 276
+  },
+  "carthusia-fiori-di-capri": {
+    "file": "profumi/carthusia-fiori-di-capri.webp",
+    "alt": "Flacone Fiori di Capri di Carthusia",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.4025.jpg",
+    "idFragrantica": 4025
+  },
+  "chanel-bleu-de-chanel-edp": {
+    "file": "profumi/chanel-bleu-de-chanel-edp.webp",
+    "alt": "Flacone Bleu de Chanel EDP di Chanel",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.25967.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Chanel/Bleu-de-Chanel-Eau-de-Parfum-25967.html",
+    "idFragrantica": 25967
+  },
+  "chanel-coco-mademoiselle-edp": {
+    "file": "profumi/chanel-coco-mademoiselle-edp.webp",
+    "alt": "Flacone Coco Mademoiselle EDP di Chanel",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.611.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Chanel/Coco-Mademoiselle-611.html",
+    "idFragrantica": 611
+  },
+  "chanel-n5": {
+    "file": "profumi/chanel-n5.webp",
+    "alt": "Flacone N°5 di Chanel",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.40069.jpg",
+    "idFragrantica": 40069
+  },
+  "creed-aventus": {
+    "file": "profumi/creed-aventus.webp",
+    "alt": "Flacone Aventus di Creed",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.9828.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Creed/Aventus-9828.html",
+    "idFragrantica": 9828
+  },
+  "creed-silver-mountain-water": {
+    "file": "profumi/creed-silver-mountain-water.webp",
+    "alt": "Flacone Silver Mountain Water di Creed",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.472.jpg",
+    "idFragrantica": 472
+  },
+  "davidoff-cool-water-edt": {
+    "file": "profumi/davidoff-cool-water-edt.webp",
+    "alt": "Flacone Cool Water EDT di Davidoff",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.507.jpg",
+    "idFragrantica": 507
+  },
+  "dior-homme-intense": {
+    "file": "profumi/dior-homme-intense.webp",
+    "alt": "Flacone Dior Homme Intense di Dior",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.13016.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Dior/Dior-Homme-Intense-2011-13016.html",
+    "idFragrantica": 13016
+  },
+  "dior-fahrenheit-edt": {
+    "file": "profumi/dior-fahrenheit-edt.webp",
+    "alt": "Flacone Fahrenheit EDT di Dior",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.228.jpg",
+    "idFragrantica": 228
+  },
+  "dior-jadore-edp": {
+    "file": "profumi/dior-jadore-edp.webp",
+    "alt": "Flacone J'adore EDP di Dior",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.210.jpg",
+    "idFragrantica": 210
+  },
+  "dior-miss-dior-blooming-bouquet": {
+    "file": "profumi/dior-miss-dior-blooming-bouquet.webp",
+    "alt": "Flacone Miss Dior Blooming Bouquet di Dior",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.23280.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Dior/Miss-Dior-Blooming-Bouquet-23280.html",
+    "idFragrantica": 23280
+  },
+  "dior-sauvage-edp": {
+    "file": "profumi/dior-sauvage-edp.webp",
+    "alt": "Flacone Sauvage EDP di Dior",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.48100.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Dior/Sauvage-Eau-de-Parfum-48100.html",
+    "idFragrantica": 48100
+  },
+  "dior-sauvage-parfum": {
+    "file": "profumi/dior-sauvage-parfum.webp",
+    "alt": "Flacone Sauvage Parfum di Dior",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.56324.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Dior/Sauvage-Parfum-56324.html",
+    "idFragrantica": 56324
+  },
+  "diptyque-tam-dao": {
+    "file": "profumi/diptyque-tam-dao.webp",
+    "alt": "Flacone Tam Dao di Diptyque",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.3956.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Diptyque/Tam-Dao-Eau-de-Toilette-3956.html",
+    "idFragrantica": 3956
+  },
+  "dolce-gabbana-light-blue-edt": {
+    "file": "profumi/dolce-gabbana-light-blue-edt.webp",
+    "alt": "Flacone Light Blue EDT di Dolce & Gabbana",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.485.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Dolce-Gabbana/Light-Blue-485.html",
+    "idFragrantica": 485
+  },
+  "escentric-molecules-molecule-01": {
+    "file": "profumi/escentric-molecules-molecule-01.webp",
+    "alt": "Flacone Molecule 01 di Escentric Molecules",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.845.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Escentric-Molecules/Molecule-01-845.html",
+    "idFragrantica": 845
+  },
+  "frederic-malle-portrait-of-a-lady": {
+    "file": "profumi/frederic-malle-portrait-of-a-lady.webp",
+    "alt": "Flacone Portrait of a Lady di Frédéric Malle",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.10464.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Frederic-Malle-Editions-de-Parfums/Portrait-of-a-Lady-10464.html",
+    "idFragrantica": 10464
+  },
+  "frederic-malle-the-moon": {
+    "file": "profumi/frederic-malle-the-moon.webp",
+    "alt": "Flacone The Moon di Frédéric Malle",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.56095.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Frederic-Malle-Editions-de-Parfums/The-Moon-56095.html",
+    "idFragrantica": 56095
+  },
+  "giorgio-armani-acqua-di-gio-edt": {
+    "file": "profumi/giorgio-armani-acqua-di-gio-edt.webp",
+    "alt": "Flacone Acqua di Giò EDT di Giorgio Armani",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.410.jpg",
+    "idFragrantica": 410
+  },
+  "giorgio-armani-acqua-di-gio-profondo": {
+    "file": "profumi/giorgio-armani-acqua-di-gio-profondo.webp",
+    "alt": "Flacone Acqua di Giò Profondo EDP di Giorgio Armani",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.59532.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Giorgio-Armani/Acqua-di-Gio-Profondo-59532.html",
+    "idFragrantica": 59532
+  },
+  "giorgio-armani-si-edp": {
+    "file": "profumi/giorgio-armani-si-edp.webp",
+    "alt": "Flacone Sì EDP di Giorgio Armani",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.18453.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Giorgio-Armani/Si-18453.html",
+    "idFragrantica": 18453
+  },
+  "gucci-bloom-edp": {
+    "file": "profumi/gucci-bloom-edp.webp",
+    "alt": "Flacone Bloom EDP di Gucci",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.44894.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Gucci/Gucci-Bloom-44894.html",
+    "idFragrantica": 44894
+  },
+  "guerlain-bergamote-calabria": {
+    "file": "profumi/guerlain-bergamote-calabria.webp",
+    "alt": "Flacone Aqua Allegoria Bergamote Calabria di Guerlain",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.43596.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Guerlain/Aqua-Allegoria-Bergamote-Calabria-43596.html",
+    "idFragrantica": 43596
+  },
+  "guerlain-shalimar": {
+    "file": "profumi/guerlain-shalimar.webp",
+    "alt": "Flacone Shalimar di Guerlain",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.53.jpg",
+    "idFragrantica": 53
+  },
+  "hermes-terre-dhermes-edt": {
+    "file": "profumi/hermes-terre-dhermes-edt.webp",
+    "alt": "Flacone Terre d'Hermès EDT di Hermès",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.17.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Hermes/Terre-d-Hermes-17.html",
+    "idFragrantica": 17
+  },
+  "hermes-un-jardin-sur-le-nil": {
+    "file": "profumi/hermes-un-jardin-sur-le-nil.webp",
+    "alt": "Flacone Un Jardin sur le Nil di Hermès",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.18.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Hermes/Un-Jardin-Sur-Le-Nil-18.html",
+    "idFragrantica": 18
+  },
+  "jean-paul-gaultier-le-male-edt": {
+    "file": "profumi/jean-paul-gaultier-le-male-edt.webp",
+    "alt": "Flacone Le Male EDT di Jean Paul Gaultier",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.430.jpg",
+    "idFragrantica": 430
+  },
+  "juliette-has-a-gun-not-a-perfume": {
+    "file": "profumi/juliette-has-a-gun-not-a-perfume.webp",
+    "alt": "Flacone Not a Perfume di Juliette Has a Gun",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.10296.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Juliette-Has-A-Gun/Not-A-Perfume-10296.html",
+    "idFragrantica": 10296
+  },
+  "kilian-angels-share": {
+    "file": "profumi/kilian-angels-share.webp",
+    "alt": "Flacone Angels' Share di Kilian",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.62615.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/By-Kilian/Angels-Share-62615.html",
+    "idFragrantica": 62615
+  },
+  "lerbolario-ambraliquida-edp": {
+    "file": "profumi/lerbolario-ambraliquida-edp.webp",
+    "alt": "Flacone Ambraliquida EDP di L'Erbolario",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.7065.jpg",
+    "idFragrantica": 7065
+  },
+  "lancome-la-vie-est-belle-edp": {
+    "file": "profumi/lancome-la-vie-est-belle-edp.webp",
+    "alt": "Flacone La Vie Est Belle EDP di Lancôme",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.14982.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Lancome/La-Vie-Est-Belle-14982.html",
+    "idFragrantica": 14982
+  },
+  "lattafa-khamrah-edp": {
+    "file": "profumi/lattafa-khamrah-edp.webp",
+    "alt": "Flacone Khamrah EDP di Lattafa",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.75805.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Khamrah-75805.html",
+    "idFragrantica": 75805
+  },
+  "le-labo-santal-33": {
+    "file": "profumi/le-labo-santal-33.webp",
+    "alt": "Flacone Santal 33 di Le Labo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.12201.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Le-Labo/Santal-33-12201.html",
+    "idFragrantica": 12201
+  },
+  "mfk-baccarat-rouge-540": {
+    "file": "profumi/mfk-baccarat-rouge-540.webp",
+    "alt": "Flacone Baccarat Rouge 540 di Maison Francis Kurkdjian",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.33519.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Maison-Francis-Kurkdjian/Baccarat-Rouge-540-33519.html",
+    "idFragrantica": 33519
+  },
+  "memo-irish-leather": {
+    "file": "profumi/memo-irish-leather.webp",
+    "alt": "Flacone Irish Leather di Memo Paris",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.18393.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Memo-Paris/Irish-Leather-18393.html",
+    "idFragrantica": 18393
+  },
+  "montblanc-explorer-edp": {
+    "file": "profumi/montblanc-explorer-edp.webp",
+    "alt": "Flacone Explorer EDP di Montblanc",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.52002.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Montblanc/Explorer-52002.html",
+    "idFragrantica": 52002
+  },
+  "mugler-alien-edp": {
+    "file": "profumi/mugler-alien-edp.webp",
+    "alt": "Flacone Alien EDP di Mugler",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.707.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Mugler/Alien-707.html",
+    "idFragrantica": 707
+  },
+  "mugler-angel-edp": {
+    "file": "profumi/mugler-angel-edp.webp",
+    "alt": "Flacone Angel EDP di Mugler",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.704.jpg",
+    "idFragrantica": 704
+  },
+  "nautica-voyage-edt": {
+    "file": "profumi/nautica-voyage-edt.webp",
+    "alt": "Flacone Voyage EDT di Nautica",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.913.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Nautica/Nautica-Voyage-913.html",
+    "idFragrantica": 913
+  },
+  "nobile-1942-la-danza-delle-libellule": {
+    "file": "profumi/nobile-1942-la-danza-delle-libellule.webp",
+    "alt": "Flacone La Danza delle Libellule di Nobile 1942",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.14845.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Nobile-1942/La-Danza-delle-Libellule-14845.html",
+    "idFragrantica": 14845
+  },
+  "paco-rabanne-one-million-edt": {
+    "file": "profumi/paco-rabanne-one-million-edt.webp",
+    "alt": "Flacone 1 Million EDT di Paco Rabanne",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.3747.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Rabanne/1-Million-3747.html",
+    "idFragrantica": 3747
+  },
+  "parfums-de-marly-layton": {
+    "file": "profumi/parfums-de-marly-layton.webp",
+    "alt": "Flacone Layton di Parfums de Marly",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.39314.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Parfums-de-Marly/Layton-39314.html",
+    "idFragrantica": 39314
+  },
+  "penhaligons-halfeti": {
+    "file": "profumi/penhaligons-halfeti.webp",
+    "alt": "Flacone Halfeti di Penhaligon's",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.31396.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Penhaligon-s/Halfeti-31396.html",
+    "idFragrantica": 31396
+  },
+  "prada-infusion-diris": {
+    "file": "profumi/prada-infusion-diris.webp",
+    "alt": "Flacone Infusion d'Iris EDP di Prada",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.1795.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Prada/Infusion-d-Iris-1795.html",
+    "idFragrantica": 1795
+  },
+  "prada-luna-rossa-edt": {
+    "file": "profumi/prada-luna-rossa-edt.webp",
+    "alt": "Flacone Luna Rossa EDT di Prada",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.15754.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Prada/Luna-Rossa-15754.html",
+    "idFragrantica": 15754
+  },
+  "rasasi-hawas-edp": {
+    "file": "profumi/rasasi-hawas-edp.webp",
+    "alt": "Flacone Hawas EDP di Rasasi",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.46890.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Rasasi/Hawas-for-Him-46890.html",
+    "idFragrantica": 46890
+  },
+  "roger-gallet-jean-marie-farina": {
+    "file": "profumi/roger-gallet-jean-marie-farina.webp",
+    "alt": "Flacone Jean-Marie Farina Eau Fraîche di Roger & Gallet",
+    "fonte": "Mesoigner (cdn.pim.mesoigner.fr)",
+    "fonteUrl": "https://cdn.pim.mesoigner.fr/mesoigner/f811756218b05fdac2aea9e0de257cdb/mesoigner-thumbnail-1000-1000-inset/767/910/roger-gallet-eau-de-cologne-jean-marie-farina.jpg.webp",
+    "scheda": "https://www.rocade.fr/medicament-produit-parapharmacie/72822-roger-gallet-eau-de-cologne-jean-marie-farina"
+  },
+  "smn-melograno": {
+    "file": "profumi/smn-melograno.webp",
+    "alt": "Flacone Melograno di Santa Maria Novella",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.125052.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Santa-Maria-Novella/Melograno-125052.html",
+    "idFragrantica": 125052
+  },
+  "smn-tabacco-toscano": {
+    "file": "profumi/smn-tabacco-toscano.webp",
+    "alt": "Flacone Tabacco Toscano di Santa Maria Novella",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.16067.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Santa-Maria-Novella/Tabacco-Toscano-16067.html",
+    "idFragrantica": 16067
+  },
+  "serge-lutens-ambre-sultan": {
+    "file": "profumi/serge-lutens-ambre-sultan.webp",
+    "alt": "Flacone Ambre Sultan di Serge Lutens",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.2760.jpg",
+    "idFragrantica": 2760
+  },
+  "sol-de-janeiro-cheirosa-62": {
+    "file": "profumi/sol-de-janeiro-cheirosa-62.webp",
+    "alt": "Flacone Cheirosa 62 Perfume Mist di Sol de Janeiro",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.56062.jpg",
+    "idFragrantica": 56062
+  },
+  "tom-ford-neroli-portofino": {
+    "file": "profumi/tom-ford-neroli-portofino.webp",
+    "alt": "Flacone Neroli Portofino di Tom Ford",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.12192.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Tom-Ford/Neroli-Portofino-12192.html",
+    "idFragrantica": 12192
+  },
+  "tom-ford-oud-wood": {
+    "file": "profumi/tom-ford-oud-wood.webp",
+    "alt": "Flacone Oud Wood di Tom Ford",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.1826.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Tom-Ford/Oud-Wood-1826.html",
+    "idFragrantica": 1826
+  },
+  "tom-ford-tobacco-vanille": {
+    "file": "profumi/tom-ford-tobacco-vanille.webp",
+    "alt": "Flacone Tobacco Vanille di Tom Ford",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.1825.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Tom-Ford/Tobacco-Vanille-1825.html",
+    "idFragrantica": 1825
+  },
+  "versace-eros-edt": {
+    "file": "profumi/versace-eros-edt.webp",
+    "alt": "Flacone Eros EDT di Versace",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.16657.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Versace/Eros-16657.html",
+    "idFragrantica": 16657
+  },
+  "xerjoff-naxos": {
+    "file": "profumi/xerjoff-naxos.webp",
+    "alt": "Flacone Naxos di Xerjoff",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.30529.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Xerjoff/XJ-1861-Naxos-30529.html",
+    "idFragrantica": 30529
+  },
+  "ysl-black-opium-edp": {
+    "file": "profumi/ysl-black-opium-edp.webp",
+    "alt": "Flacone Black Opium EDP di Yves Saint Laurent",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.25324.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Yves-Saint-Laurent/Black-Opium-25324.html",
+    "idFragrantica": 25324
+  },
+  "ysl-libre-edp": {
+    "file": "profumi/ysl-libre-edp.webp",
+    "alt": "Flacone Libre EDP di Yves Saint Laurent",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.56077.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Yves-Saint-Laurent/Libre-56077.html",
+    "idFragrantica": 56077
+  },
+  "zara-red-vanilla-edp": {
+    "file": "profumi/zara-red-vanilla-edp.webp",
+    "alt": "Flacone Red Vanilla EDP di Zara",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.35806.jpg",
+    "scheda": "https://www.fragrantica.com/perfume/Zara/Red-Vanilla-35806.html",
+    "idFragrantica": 35806
+  },
+  "dior-sauvage": {
+    "file": "profumi/dior-sauvage.webp",
+    "alt": "Flacone Sauvage EDT di Dior",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.31861.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Dior/Sauvage-31861.html",
+    "idFragrantica": 31861
+  },
+  "dior-sauvage-elixir": {
+    "file": "profumi/dior-sauvage-elixir.webp",
+    "alt": "Flacone Sauvage Elixir di Dior",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.68415.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Dior/Sauvage-Elixir-68415.html",
+    "idFragrantica": 68415
+  },
+  "dior-hypnotic-poison": {
+    "file": "profumi/dior-hypnotic-poison.webp",
+    "alt": "Flacone Hypnotic Poison EDT di Dior",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.219.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Dior/Hypnotic-Poison-219.html",
+    "idFragrantica": 219
+  },
+  "dior-homme-parfum": {
+    "file": "profumi/dior-homme-parfum.webp",
+    "alt": "Flacone Homme Parfum di Dior",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.27417.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Dior/Dior-Homme-Parfum-27417.html",
+    "idFragrantica": 27417
+  },
+  "dior-homme": {
+    "file": "profumi/dior-homme.webp",
+    "alt": "Flacone Homme EDT di Dior",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.58714.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Dior/Dior-Homme-2020-58714.html",
+    "idFragrantica": 58714
+  },
+  "dior-poison": {
+    "file": "profumi/dior-poison.webp",
+    "alt": "Flacone Poison EDT di Dior",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.218.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Dior/Poison-218.html",
+    "idFragrantica": 218
+  },
+  "chanel-bleu-de-chanel": {
+    "file": "profumi/chanel-bleu-de-chanel.webp",
+    "alt": "Flacone Bleu de Chanel EDT di Chanel",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.9099.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Chanel/Bleu-de-Chanel-9099.html",
+    "idFragrantica": 9099
+  },
+  "chanel-bleu-de-chanel-parfum": {
+    "file": "profumi/chanel-bleu-de-chanel-parfum.webp",
+    "alt": "Flacone Bleu de Chanel Parfum di Chanel",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.49912.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Chanel/Bleu-de-Chanel-Parfum-49912.html",
+    "idFragrantica": 49912
+  },
+  "chanel-allure-homme-sport-eau-extreme": {
+    "file": "profumi/chanel-allure-homme-sport-eau-extreme.webp",
+    "alt": "Flacone Allure Homme Sport Eau Extreme EDP di Chanel",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.14669.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Chanel/Allure-Homme-Sport-Eau-Extreme-14669.html",
+    "idFragrantica": 14669
+  },
+  "chanel-egoiste-platinum": {
+    "file": "profumi/chanel-egoiste-platinum.webp",
+    "alt": "Flacone Égoïste Platinum EDT di Chanel",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.614.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Chanel/Egoiste-Platinum-614.html",
+    "idFragrantica": 614
+  },
+  "chanel-coco": {
+    "file": "profumi/chanel-coco.webp",
+    "alt": "Flacone Coco EDP di Chanel",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.609.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Chanel/Coco-Eau-de-Parfum-609.html",
+    "idFragrantica": 609
+  },
+  "chanel-chance-eau-tendre": {
+    "file": "profumi/chanel-chance-eau-tendre.webp",
+    "alt": "Flacone Chance Eau Tendre EDT di Chanel",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.8069.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Chanel/Chance-Eau-Tendre-8069.html",
+    "idFragrantica": 8069
+  },
+  "yves-saint-laurent-la-nuit-de-lhomme": {
+    "file": "profumi/yves-saint-laurent-la-nuit-de-lhomme.webp",
+    "alt": "Flacone La Nuit de l'Homme EDT di Yves Saint Laurent",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.5521.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Yves-Saint-Laurent/La-Nuit-de-l-Homme-5521.html",
+    "idFragrantica": 5521
+  },
+  "yves-saint-laurent-y": {
+    "file": "profumi/yves-saint-laurent-y.webp",
+    "alt": "Flacone Y EDP di Yves Saint Laurent",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.50757.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Yves-Saint-Laurent/Y-Eau-de-Parfum-50757.html",
+    "idFragrantica": 50757
+  },
+  "yves-saint-laurent-kouros": {
+    "file": "profumi/yves-saint-laurent-kouros.webp",
+    "alt": "Flacone Kouros EDT di Yves Saint Laurent",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.735.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Yves-Saint-Laurent/Kouros-735.html",
+    "idFragrantica": 735
+  },
+  "yves-saint-laurent-myslf": {
+    "file": "profumi/yves-saint-laurent-myslf.webp",
+    "alt": "Flacone MYSLF EDP di Yves Saint Laurent",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.84094.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Yves-Saint-Laurent/MYSLF-Eau-de-Parfum-84094.html",
+    "idFragrantica": 84094
+  },
+  "yves-saint-laurent-lhomme": {
+    "file": "profumi/yves-saint-laurent-lhomme.webp",
+    "alt": "Flacone L'Homme EDT di Yves Saint Laurent",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.734.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Yves-Saint-Laurent/L-Homme-734.html",
+    "idFragrantica": 734
+  },
+  "yves-saint-laurent-mon-paris": {
+    "file": "profumi/yves-saint-laurent-mon-paris.webp",
+    "alt": "Flacone Mon Paris EDP di Yves Saint Laurent",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.38914.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Yves-Saint-Laurent/Mon-Paris-38914.html",
+    "idFragrantica": 38914
+  },
+  "yves-saint-laurent-babycat": {
+    "file": "profumi/yves-saint-laurent-babycat.webp",
+    "alt": "Flacone Babycat EDP di Yves Saint Laurent",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.73149.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Yves-Saint-Laurent/Babycat-73149.html",
+    "idFragrantica": 73149
+  },
+  "giorgio-armani-acqua-di-gio-profumo": {
+    "file": "profumi/giorgio-armani-acqua-di-gio-profumo.webp",
+    "alt": "Flacone Acqua di Giò Profumo EDP di Giorgio Armani",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.29727.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Giorgio-Armani/Acqua-di-Gio-Profumo-29727.html",
+    "idFragrantica": 29727
+  },
+  "giorgio-armani-emporio-armani-stronger-with-you-intensely": {
+    "file": "profumi/giorgio-armani-emporio-armani-stronger-with-you-intensely.webp",
+    "alt": "Flacone Emporio Armani Stronger With You Intensely EDP di Giorgio Armani",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.52802.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Giorgio-Armani/Emporio-Armani-Stronger-With-You-Intensely-52802.html",
+    "idFragrantica": 52802
+  },
+  "giorgio-armani-my-way": {
+    "file": "profumi/giorgio-armani-my-way.webp",
+    "alt": "Flacone My Way EDP di Giorgio Armani",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.62036.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Giorgio-Armani/My-Way-62036.html",
+    "idFragrantica": 62036
+  },
+  "giorgio-armani-acqua-di-gioia": {
+    "file": "profumi/giorgio-armani-acqua-di-gioia.webp",
+    "alt": "Flacone Acqua di Gioia EDT di Giorgio Armani",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.8442.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Giorgio-Armani/Acqua-di-Gioia-8442.html",
+    "idFragrantica": 8442
+  },
+  "giorgio-armani-armani-code": {
+    "file": "profumi/giorgio-armani-armani-code.webp",
+    "alt": "Flacone Armani Code EDT di Giorgio Armani",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.412.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Giorgio-Armani/Armani-Code-412.html",
+    "idFragrantica": 412
+  },
+  "giorgio-armani-emporio-armani-stronger-with-you": {
+    "file": "profumi/giorgio-armani-emporio-armani-stronger-with-you.webp",
+    "alt": "Flacone Emporio Armani Stronger With You EDT di Giorgio Armani",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.45258.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Giorgio-Armani/Emporio-Armani-Stronger-With-You-45258.html",
+    "idFragrantica": 45258
+  },
+  "guerlain-mon-guerlain": {
+    "file": "profumi/guerlain-mon-guerlain.webp",
+    "alt": "Flacone Mon Guerlain EDT di Guerlain",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.43297.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Guerlain/Mon-Guerlain-43297.html",
+    "idFragrantica": 43297
+  },
+  "guerlain-lhomme-ideal": {
+    "file": "profumi/guerlain-lhomme-ideal.webp",
+    "alt": "Flacone L'Homme Idéal EDP di Guerlain",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.37735.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Guerlain/L-Homme-Ideal-Eau-de-Parfum-37735.html",
+    "idFragrantica": 37735
+  },
+  "guerlain-vetiver": {
+    "file": "profumi/guerlain-vetiver.webp",
+    "alt": "Flacone Vetiver EDT di Guerlain",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.69.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Guerlain/Vetiver-69.html",
+    "idFragrantica": 69
+  },
+  "guerlain-la-petite-robe-noire": {
+    "file": "profumi/guerlain-la-petite-robe-noire.webp",
+    "alt": "Flacone La Petite Robe Noire EDT di Guerlain",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.14681.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Guerlain/La-Petite-Robe-Noire-14681.html",
+    "idFragrantica": 14681
+  },
+  "guerlain-lheure-bleue": {
+    "file": "profumi/guerlain-lheure-bleue.webp",
+    "alt": "Flacone L'Heure Bleue EDP di Guerlain",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.208.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Guerlain/L-Heure-Bleue-Eau-de-Parfum-208.html",
+    "idFragrantica": 208
+  },
+  "guerlain-habit-rouge": {
+    "file": "profumi/guerlain-habit-rouge.webp",
+    "alt": "Flacone Habit Rouge EDT di Guerlain",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.16.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Guerlain/Habit-Rouge-Eau-de-Toilette-16.html",
+    "idFragrantica": 16
+  },
+  "tom-ford-black-orchid": {
+    "file": "profumi/tom-ford-black-orchid.webp",
+    "alt": "Flacone Black Orchid di Tom Ford",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.1018.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Tom-Ford/Black-Orchid-1018.html",
+    "idFragrantica": 1018
+  },
+  "tom-ford-ombre-leather": {
+    "file": "profumi/tom-ford-ombre-leather.webp",
+    "alt": "Flacone Ombré Leather di Tom Ford",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.50239.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Tom-Ford/Ombre-Leather-2018-50239.html",
+    "idFragrantica": 50239
+  },
+  "tom-ford-lost-cherry": {
+    "file": "profumi/tom-ford-lost-cherry.webp",
+    "alt": "Flacone Lost Cherry di Tom Ford",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.51411.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Tom-Ford/Lost-Cherry-51411.html",
+    "idFragrantica": 51411
+  },
+  "tom-ford-beau-de-jour": {
+    "file": "profumi/tom-ford-beau-de-jour.webp",
+    "alt": "Flacone Beau de Jour di Tom Ford",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.59064.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Tom-Ford/Beau-De-Jour-Eau-de-Parfum-59064.html",
+    "idFragrantica": 59064
+  },
+  "tom-ford-noir-extreme": {
+    "file": "profumi/tom-ford-noir-extreme.webp",
+    "alt": "Flacone Noir Extreme di Tom Ford",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.29675.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Tom-Ford/Noir-Extreme-29675.html",
+    "idFragrantica": 29675
+  },
+  "tom-ford-fabulous": {
+    "file": "profumi/tom-ford-fabulous.webp",
+    "alt": "Flacone Fabulous di Tom Ford",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.46513.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Tom-Ford/Fabulous-46513.html",
+    "idFragrantica": 46513
+  },
+  "tom-ford-soleil-blanc": {
+    "file": "profumi/tom-ford-soleil-blanc.webp",
+    "alt": "Flacone Soleil Blanc di Tom Ford",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.34893.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Tom-Ford/Soleil-Blanc-34893.html",
+    "idFragrantica": 34893
+  },
+  "tom-ford-bitter-peach": {
+    "file": "profumi/tom-ford-bitter-peach.webp",
+    "alt": "Flacone Bitter Peach di Tom Ford",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.62707.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Tom-Ford/Bitter-Peach-62707.html",
+    "idFragrantica": 62707
+  },
+  "jean-paul-gaultier-le-male-elixir": {
+    "file": "profumi/jean-paul-gaultier-le-male-elixir.webp",
+    "alt": "Flacone Le Male Elixir di Jean Paul Gaultier",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.81642.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Jean-Paul-Gaultier/Le-Male-Elixir-81642.html",
+    "idFragrantica": 81642
+  },
+  "jean-paul-gaultier-le-male-le-parfum": {
+    "file": "profumi/jean-paul-gaultier-le-male-le-parfum.webp",
+    "alt": "Flacone Le Male Le Parfum di Jean Paul Gaultier",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.61856.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Jean-Paul-Gaultier/Le-Male-Le-Parfum-61856.html",
+    "idFragrantica": 61856
+  },
+  "jean-paul-gaultier-scandal": {
+    "file": "profumi/jean-paul-gaultier-scandal.webp",
+    "alt": "Flacone Scandal EDP di Jean Paul Gaultier",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.45651.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Jean-Paul-Gaultier/Scandal-45651.html",
+    "idFragrantica": 45651
+  },
+  "jean-paul-gaultier-classique": {
+    "file": "profumi/jean-paul-gaultier-classique.webp",
+    "alt": "Flacone Classique EDT di Jean Paul Gaultier",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.427.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Jean-Paul-Gaultier/Classique-427.html",
+    "idFragrantica": 427
+  },
+  "jean-paul-gaultier-la-belle": {
+    "file": "profumi/jean-paul-gaultier-la-belle.webp",
+    "alt": "Flacone La Belle EDP di Jean Paul Gaultier",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.55786.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Jean-Paul-Gaultier/La-Belle-55786.html",
+    "idFragrantica": 55786
+  },
+  "jean-paul-gaultier-ultra-male": {
+    "file": "profumi/jean-paul-gaultier-ultra-male.webp",
+    "alt": "Flacone Ultra Male EDT di Jean Paul Gaultier",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.30947.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Jean-Paul-Gaultier/Ultra-Male-30947.html",
+    "idFragrantica": 30947
+  },
+  "jean-paul-gaultier-le-beau": {
+    "file": "profumi/jean-paul-gaultier-le-beau.webp",
+    "alt": "Flacone Le Beau EDT di Jean Paul Gaultier",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.55785.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Jean-Paul-Gaultier/Le-Beau-55785.html",
+    "idFragrantica": 55785
+  },
+  "paco-rabanne-invictus": {
+    "file": "profumi/paco-rabanne-invictus.webp",
+    "alt": "Flacone Invictus EDT di Paco Rabanne",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.18471.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Rabanne/Invictus-18471.html",
+    "idFragrantica": 18471
+  },
+  "paco-rabanne-phantom": {
+    "file": "profumi/paco-rabanne-phantom.webp",
+    "alt": "Flacone Phantom EDT di Paco Rabanne",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.68226.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Rabanne/Phantom-68226.html",
+    "idFragrantica": 68226
+  },
+  "paco-rabanne-olympea": {
+    "file": "profumi/paco-rabanne-olympea.webp",
+    "alt": "Flacone Olympéa EDP di Paco Rabanne",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.31666.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Rabanne/Olympea-31666.html",
+    "idFragrantica": 31666
+  },
+  "paco-rabanne-fame": {
+    "file": "profumi/paco-rabanne-fame.webp",
+    "alt": "Flacone Fame EDP di Paco Rabanne",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.74962.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Rabanne/Fame-74962.html",
+    "idFragrantica": 74962
+  },
+  "paco-rabanne-1-million-parfum": {
+    "file": "profumi/paco-rabanne-1-million-parfum.webp",
+    "alt": "Flacone 1 Million Parfum di Paco Rabanne",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.60035.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Rabanne/1-Million-Parfum-60035.html",
+    "idFragrantica": 60035
+  },
+  "paco-rabanne-pour-homme": {
+    "file": "profumi/paco-rabanne-pour-homme.webp",
+    "alt": "Flacone Pour Homme EDT di Paco Rabanne",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.526.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Rabanne/Paco-Rabanne-Pour-Homme-526.html",
+    "idFragrantica": 526
+  },
+  "dolce-gabbana-devotion": {
+    "file": "profumi/dolce-gabbana-devotion.webp",
+    "alt": "Flacone Devotion EDP di Dolce & Gabbana",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.84951.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Dolce-Gabbana/Devotion-84951.html",
+    "idFragrantica": 84951
+  },
+  "dolce-gabbana-the-one": {
+    "file": "profumi/dolce-gabbana-the-one.webp",
+    "alt": "Flacone The One EDT di Dolce & Gabbana",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.698.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Dolce-Gabbana/The-One-698.html",
+    "idFragrantica": 698
+  },
+  "dolce-gabbana-light-blue-pour-homme": {
+    "file": "profumi/dolce-gabbana-light-blue-pour-homme.webp",
+    "alt": "Flacone Light Blue pour Homme EDT di Dolce & Gabbana",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.1068.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Dolce-Gabbana/Light-Blue-pour-Homme-1068.html",
+    "idFragrantica": 1068
+  },
+  "dolce-gabbana-the-one-for-men": {
+    "file": "profumi/dolce-gabbana-the-one-for-men.webp",
+    "alt": "Flacone The One for Men EDP di Dolce & Gabbana",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.31909.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Dolce-Gabbana/The-One-for-Men-Eau-de-Parfum-31909.html",
+    "idFragrantica": 31909
+  },
+  "dolce-gabbana-k-by-dolce-gabbana": {
+    "file": "profumi/dolce-gabbana-k-by-dolce-gabbana.webp",
+    "alt": "Flacone K by Dolce & Gabbana EDT di Dolce & Gabbana",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.56358.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Dolce-Gabbana/K-by-Dolce-Gabbana-56358.html",
+    "idFragrantica": 56358
+  },
+  "dolce-gabbana-light-blue-eau-intense-pour-homme": {
+    "file": "profumi/dolce-gabbana-light-blue-eau-intense-pour-homme.webp",
+    "alt": "Flacone Light Blue Eau Intense Pour Homme EDP di Dolce & Gabbana",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.44035.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Dolce-Gabbana/Light-Blue-Eau-Intense-Pour-Homme-44035.html",
+    "idFragrantica": 44035
+  },
+  "versace-pour-homme-dylan-blue": {
+    "file": "profumi/versace-pour-homme-dylan-blue.webp",
+    "alt": "Flacone Pour Homme Dylan Blue EDT di Versace",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.40031.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Versace/Versace-Pour-Homme-Dylan-Blue-40031.html",
+    "idFragrantica": 40031
+  },
+  "versace-eros-flame": {
+    "file": "profumi/versace-eros-flame.webp",
+    "alt": "Flacone Eros Flame EDP di Versace",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.52180.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Versace/Eros-Flame-52180.html",
+    "idFragrantica": 52180
+  },
+  "versace-crystal-noir": {
+    "file": "profumi/versace-crystal-noir.webp",
+    "alt": "Flacone Crystal Noir EDT di Versace",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.631.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Versace/Crystal-Noir-631.html",
+    "idFragrantica": 631
+  },
+  "versace-man": {
+    "file": "profumi/versace-man.webp",
+    "alt": "Flacone Man Eau Fraîche di Versace",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.644.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Versace/Versace-Man-Eau-Fraiche-644.html",
+    "idFragrantica": 644
+  },
+  "versace-bright-crystal": {
+    "file": "profumi/versace-bright-crystal.webp",
+    "alt": "Flacone Bright Crystal EDT di Versace",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.632.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Versace/Bright-Crystal-632.html",
+    "idFragrantica": 632
+  },
+  "versace-eros": {
+    "file": "profumi/versace-eros.webp",
+    "alt": "Flacone Eros EDP di Versace",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.62762.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Versace/Eros-Eau-de-Parfum-62762.html",
+    "idFragrantica": 62762
+  },
+  "prada-lhomme": {
+    "file": "profumi/prada-lhomme.webp",
+    "alt": "Flacone L'Homme EDT di Prada",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.39029.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Prada/Prada-L-Homme-39029.html",
+    "idFragrantica": 39029
+  },
+  "prada-paradoxe": {
+    "file": "profumi/prada-paradoxe.webp",
+    "alt": "Flacone Paradoxe EDP di Prada",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.75668.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Prada/Prada-Paradoxe-75668.html",
+    "idFragrantica": 75668
+  },
+  "prada-lhomme-intense": {
+    "file": "profumi/prada-lhomme-intense.webp",
+    "alt": "Flacone L'Homme Intense EDP di Prada",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.45396.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Prada/Prada-L-Homme-Intense-45396.html",
+    "idFragrantica": 45396
+  },
+  "prada-luna-rossa-ocean": {
+    "file": "profumi/prada-luna-rossa-ocean.webp",
+    "alt": "Flacone Luna Rossa Ocean EDT di Prada",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.68753.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Prada/Luna-Rossa-Ocean-68753.html",
+    "idFragrantica": 68753
+  },
+  "prada-candy": {
+    "file": "profumi/prada-candy.webp",
+    "alt": "Flacone Candy EDP di Prada",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.12426.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Prada/Prada-Candy-12426.html",
+    "idFragrantica": 12426
+  },
+  "hermes-h24": {
+    "file": "profumi/hermes-h24.webp",
+    "alt": "Flacone H24 EDT di Hermès",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.65147.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Hermes/H24-65147.html",
+    "idFragrantica": 65147
+  },
+  "hermes-twilly-dhermes": {
+    "file": "profumi/hermes-twilly-dhermes.webp",
+    "alt": "Flacone Twilly d'Hermès EDT di Hermès",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.46145.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Hermes/Twilly-d-Hermes-46145.html",
+    "idFragrantica": 46145
+  },
+  "hermes-terre-dhermes-eau-givree": {
+    "file": "profumi/hermes-terre-dhermes-eau-givree.webp",
+    "alt": "Flacone Terre d'Hermès Eau Givrée EDP di Hermès",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.72439.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Hermes/Terre-d-Hermes-Eau-Givree-72439.html",
+    "idFragrantica": 72439
+  },
+  "hermes-eau-des-merveilles": {
+    "file": "profumi/hermes-eau-des-merveilles.webp",
+    "alt": "Flacone Eau des Merveilles EDT di Hermès",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.9.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Hermes/Eau-des-Merveilles-9.html",
+    "idFragrantica": 9
+  },
+  "hermes-le-jardin-de-monsieur-li": {
+    "file": "profumi/hermes-le-jardin-de-monsieur-li.webp",
+    "alt": "Flacone Le Jardin de Monsieur Li EDT di Hermès",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.29818.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Hermes/Le-Jardin-de-Monsieur-Li-29818.html",
+    "idFragrantica": 29818
+  },
+  "hermes-barenia": {
+    "file": "profumi/hermes-barenia.webp",
+    "alt": "Flacone Barénia EDP di Hermès",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.96428.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Hermes/Barenia-96428.html",
+    "idFragrantica": 96428
+  },
+  "gucci-flora-gorgeous-gardenia": {
+    "file": "profumi/gucci-flora-gorgeous-gardenia.webp",
+    "alt": "Flacone Flora Gorgeous Gardenia EDP di Gucci",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.68578.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Gucci/Flora-Gorgeous-Gardenia-68578.html",
+    "idFragrantica": 68578
+  },
+  "gucci-guilty-absolute": {
+    "file": "profumi/gucci-guilty-absolute.webp",
+    "alt": "Flacone Guilty Absolute EDP di Gucci",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.43040.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Gucci/Gucci-Guilty-Absolute-43040.html",
+    "idFragrantica": 43040
+  },
+  "gucci-memoire-dune-odeur": {
+    "file": "profumi/gucci-memoire-dune-odeur.webp",
+    "alt": "Flacone Mémoire d'une Odeur EDP di Gucci",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.56096.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Gucci/Memoire-d-une-Odeur-56096.html",
+    "idFragrantica": 56096
+  },
+  "gucci-guilty-pour-homme": {
+    "file": "profumi/gucci-guilty-pour-homme.webp",
+    "alt": "Flacone Guilty Pour Homme EDP di Gucci",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.59987.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Gucci/Guilty-Pour-Homme-Eau-de-Parfum-59987.html",
+    "idFragrantica": 59987
+  },
+  "gucci-guilty-pour-homme-2": {
+    "file": "profumi/gucci-guilty-pour-homme-2.webp",
+    "alt": "Flacone Guilty Pour Homme EDT di Gucci",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.11037.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Gucci/Guilty-Pour-Homme-11037.html",
+    "idFragrantica": 11037
+  },
+  "gucci-flora-gorgeous-orchid": {
+    "file": "profumi/gucci-flora-gorgeous-orchid.webp",
+    "alt": "Flacone Flora Gorgeous Orchid EDP di Gucci",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.94979.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Gucci/Flora-Gorgeous-Orchid-94979.html",
+    "idFragrantica": 94979
+  },
+  "burberry-goddess": {
+    "file": "profumi/burberry-goddess.webp",
+    "alt": "Flacone Goddess EDP di Burberry",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.83483.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Burberry/Goddess-83483.html",
+    "idFragrantica": 83483
+  },
+  "burberry-hero": {
+    "file": "profumi/burberry-hero.webp",
+    "alt": "Flacone Hero EDT di Burberry",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.68627.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Burberry/Hero-68627.html",
+    "idFragrantica": 68627
+  },
+  "burberry-her": {
+    "file": "profumi/burberry-her.webp",
+    "alt": "Flacone Her EDP di Burberry",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.51694.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Burberry/Burberry-Her-51694.html",
+    "idFragrantica": 51694
+  },
+  "burberry-london-for-men": {
+    "file": "profumi/burberry-london-for-men.webp",
+    "alt": "Flacone London for Men EDT di Burberry",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.804.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Burberry/London-for-Men-804.html",
+    "idFragrantica": 804
+  },
+  "burberry-hero-2": {
+    "file": "profumi/burberry-hero-2.webp",
+    "alt": "Flacone Hero EDP di Burberry",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.75182.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Burberry/Hero-Eau-de-Parfum-75182.html",
+    "idFragrantica": 75182
+  },
+  "givenchy-linterdit": {
+    "file": "profumi/givenchy-linterdit.webp",
+    "alt": "Flacone L'Interdit EDP di Givenchy",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.51488.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Givenchy/L-Interdit-Eau-de-Parfum-51488.html",
+    "idFragrantica": 51488
+  },
+  "givenchy-linterdit-eau-de-parfum-rouge": {
+    "file": "profumi/givenchy-linterdit-eau-de-parfum-rouge.webp",
+    "alt": "Flacone L'Interdit Eau de Parfum Rouge di Givenchy",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.68404.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Givenchy/L-Interdit-Eau-de-Parfum-Rouge-68404.html",
+    "idFragrantica": 68404
+  },
+  "givenchy-gentleman-eau-de-parfum-reserve-privee": {
+    "file": "profumi/givenchy-gentleman-eau-de-parfum-reserve-privee.webp",
+    "alt": "Flacone Gentleman Eau de Parfum Reserve Privée di Givenchy",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.71272.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Givenchy/Gentleman-Eau-de-Parfum-Reserve-Privee-71272.html",
+    "idFragrantica": 71272
+  },
+  "givenchy-pi": {
+    "file": "profumi/givenchy-pi.webp",
+    "alt": "Flacone Pi EDT di Givenchy",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.39.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Givenchy/Pi-39.html",
+    "idFragrantica": 39
+  },
+  "givenchy-gentleman-society": {
+    "file": "profumi/givenchy-gentleman-society.webp",
+    "alt": "Flacone Gentleman Society EDP di Givenchy",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.78639.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Givenchy/Gentleman-Society-78639.html",
+    "idFragrantica": 78639
+  },
+  "givenchy-irresistible-givenchy": {
+    "file": "profumi/givenchy-irresistible-givenchy.webp",
+    "alt": "Flacone Irresistible Givenchy EDP di Givenchy",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.60891.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Givenchy/Irresistible-Givenchy-60891.html",
+    "idFragrantica": 60891
+  },
+  "valentino-voce-viva": {
+    "file": "profumi/valentino-voce-viva.webp",
+    "alt": "Flacone Voce Viva EDP di Valentino",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.62754.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Valentino/Voce-Viva-62754.html",
+    "idFragrantica": 62754
+  },
+  "valentino-uomo-born-in-roma": {
+    "file": "profumi/valentino-uomo-born-in-roma.webp",
+    "alt": "Flacone Uomo Born in Roma EDP di Valentino",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.55963.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Valentino/Valentino-Uomo-Born-in-Roma-55963.html",
+    "idFragrantica": 55963
+  },
+  "valentino-uomo-intense": {
+    "file": "profumi/valentino-uomo-intense.webp",
+    "alt": "Flacone Uomo Intense EDP di Valentino",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.38254.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Valentino/Valentino-Uomo-Intense-38254.html",
+    "idFragrantica": 38254
+  },
+  "valentino-donna-born-in-roma": {
+    "file": "profumi/valentino-donna-born-in-roma.webp",
+    "alt": "Flacone Donna Born In Roma EDP di Valentino",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.55805.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Valentino/Valentino-Donna-Born-In-Roma-55805.html",
+    "idFragrantica": 55805
+  },
+  "valentino-uomo-born-in-roma-intense": {
+    "file": "profumi/valentino-uomo-born-in-roma-intense.webp",
+    "alt": "Flacone Uomo Born In Roma Intense EDP di Valentino",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.78740.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Valentino/Valentino-Uomo-Born-In-Roma-Intense-78740.html",
+    "idFragrantica": 78740
+  },
+  "valentino-uomo": {
+    "file": "profumi/valentino-uomo.webp",
+    "alt": "Flacone Uomo EDT di Valentino",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.19558.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Valentino/Valentino-Uomo-19558.html",
+    "idFragrantica": 19558
+  },
+  "lancome-idole": {
+    "file": "profumi/lancome-idole.webp",
+    "alt": "Flacone Idôle EDP di Lancôme",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.55795.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Lancome/Idole-55795.html",
+    "idFragrantica": 55795
+  },
+  "lancome-la-nuit-tresor": {
+    "file": "profumi/lancome-la-nuit-tresor.webp",
+    "alt": "Flacone La Nuit Trésor EDP di Lancôme",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.29157.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Lancome/La-Nuit-Tresor-29157.html",
+    "idFragrantica": 29157
+  },
+  "lancome-tresor": {
+    "file": "profumi/lancome-tresor.webp",
+    "alt": "Flacone Trésor EDP di Lancôme",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.172.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Lancome/Tresor-172.html",
+    "idFragrantica": 172
+  },
+  "lancome-hypnose": {
+    "file": "profumi/lancome-hypnose.webp",
+    "alt": "Flacone Hypnôse EDP di Lancôme",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.170.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Lancome/Hypnose-170.html",
+    "idFragrantica": 170
+  },
+  "lancome-la-vie-est-belle-lelixir": {
+    "file": "profumi/lancome-la-vie-est-belle-lelixir.webp",
+    "alt": "Flacone La Vie est Belle L'Elixir di Lancôme",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.95856.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Lancome/La-Vie-est-Belle-L-Elixir-95856.html",
+    "idFragrantica": 95856
+  },
+  "mugler-a-men": {
+    "file": "profumi/mugler-a-men.webp",
+    "alt": "Flacone A*Men EDT di Mugler",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.705.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Mugler/A-Men-705.html",
+    "idFragrantica": 705
+  },
+  "mugler-angel-nova": {
+    "file": "profumi/mugler-angel-nova.webp",
+    "alt": "Flacone Angel Nova EDP di Mugler",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.61519.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Mugler/Angel-Nova-61519.html",
+    "idFragrantica": 61519
+  },
+  "mugler-alien-goddess": {
+    "file": "profumi/mugler-alien-goddess.webp",
+    "alt": "Flacone Alien Goddess EDP di Mugler",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.68354.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Mugler/Alien-Goddess-68354.html",
+    "idFragrantica": 68354
+  },
+  "mugler-aura-mugler": {
+    "file": "profumi/mugler-aura-mugler.webp",
+    "alt": "Flacone Aura Mugler EDP di Mugler",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.45639.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Mugler/Aura-Mugler-45639.html",
+    "idFragrantica": 45639
+  },
+  "mugler-angel-muse": {
+    "file": "profumi/mugler-angel-muse.webp",
+    "alt": "Flacone Angel Muse EDP di Mugler",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.36416.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Mugler/Angel-Muse-36416.html",
+    "idFragrantica": 36416
+  },
+  "mugler-a-men-pure-havane": {
+    "file": "profumi/mugler-a-men-pure-havane.webp",
+    "alt": "Flacone A*Men Pure Havane EDT di Mugler",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.11444.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Mugler/A-Men-Pure-Havane-11444.html",
+    "idFragrantica": 11444
+  },
+  "hugo-boss-boss-bottled": {
+    "file": "profumi/hugo-boss-boss-bottled.webp",
+    "alt": "Flacone Boss Bottled EDT di Hugo Boss",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.383.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Hugo-Boss/Boss-Bottled-383.html",
+    "idFragrantica": 383
+  },
+  "hugo-boss-boss-bottled-absolu": {
+    "file": "profumi/hugo-boss-boss-bottled-absolu.webp",
+    "alt": "Flacone Boss Bottled Absolu EDP di Hugo Boss",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.96246.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Hugo-Boss/Bottled-Absolu-96246.html",
+    "idFragrantica": 96246
+  },
+  "hugo-boss-boss-bottled-elixir": {
+    "file": "profumi/hugo-boss-boss-bottled-elixir.webp",
+    "alt": "Flacone Boss Bottled Elixir di Hugo Boss",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.84074.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Hugo-Boss/Boss-Bottled-Elixir-84074.html",
+    "idFragrantica": 84074
+  },
+  "hugo-boss-boss-the-scent": {
+    "file": "profumi/hugo-boss-boss-the-scent.webp",
+    "alt": "Flacone Boss The Scent EDT di Hugo Boss",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.31445.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Hugo-Boss/Boss-The-Scent-31445.html",
+    "idFragrantica": 31445
+  },
+  "hugo-boss-deep-red": {
+    "file": "profumi/hugo-boss-deep-red.webp",
+    "alt": "Flacone Deep Red EDT di Hugo Boss",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.565.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Hugo-Boss/Deep-Red-565.html",
+    "idFragrantica": 565
+  },
+  "calvin-klein-euphoria": {
+    "file": "profumi/calvin-klein-euphoria.webp",
+    "alt": "Flacone Euphoria EDP di Calvin Klein",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.253.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Calvin-Klein/Euphoria-253.html",
+    "idFragrantica": 253
+  },
+  "calvin-klein-obsession": {
+    "file": "profumi/calvin-klein-obsession.webp",
+    "alt": "Flacone Obsession EDP di Calvin Klein",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.248.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Calvin-Klein/Obsession-248.html",
+    "idFragrantica": 248
+  },
+  "calvin-klein-ck-one-shock-for-him": {
+    "file": "profumi/calvin-klein-ck-one-shock-for-him.webp",
+    "alt": "Flacone CK One Shock For Him EDT di Calvin Klein",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.12520.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Calvin-Klein/CK-One-Shock-For-Him-12520.html",
+    "idFragrantica": 12520
+  },
+  "calvin-klein-eternity": {
+    "file": "profumi/calvin-klein-eternity.webp",
+    "alt": "Flacone Eternity EDP di Calvin Klein",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.257.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Calvin-Klein/Eternity-257.html",
+    "idFragrantica": 257
+  },
+  "calvin-klein-ck-be": {
+    "file": "profumi/calvin-klein-ck-be.webp",
+    "alt": "Flacone CK be EDT di Calvin Klein",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.275.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Calvin-Klein/CK-be-275.html",
+    "idFragrantica": 275
+  },
+  "carolina-herrera-good-girl": {
+    "file": "profumi/carolina-herrera-good-girl.webp",
+    "alt": "Flacone Good Girl EDP di Carolina Herrera",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.39681.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Carolina-Herrera/Good-Girl-39681.html",
+    "idFragrantica": 39681
+  },
+  "carolina-herrera-very-good-girl": {
+    "file": "profumi/carolina-herrera-very-good-girl.webp",
+    "alt": "Flacone Very Good Girl EDP di Carolina Herrera",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.65560.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Carolina-Herrera/Very-Good-Girl-65560.html",
+    "idFragrantica": 65560
+  },
+  "carolina-herrera-good-girl-blush": {
+    "file": "profumi/carolina-herrera-good-girl-blush.webp",
+    "alt": "Flacone Good Girl Blush EDP di Carolina Herrera",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.78576.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Carolina-Herrera/Good-Girl-Blush-78576.html",
+    "idFragrantica": 78576
+  },
+  "carolina-herrera-bad-boy": {
+    "file": "profumi/carolina-herrera-bad-boy.webp",
+    "alt": "Flacone Bad Boy EDT di Carolina Herrera",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.55449.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Carolina-Herrera/Bad-Boy-55449.html",
+    "idFragrantica": 55449
+  },
+  "carolina-herrera-ch-men": {
+    "file": "profumi/carolina-herrera-ch-men.webp",
+    "alt": "Flacone CH Men EDT di Carolina Herrera",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.6759.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Carolina-Herrera/CH-Men-6759.html",
+    "idFragrantica": 6759
+  },
+  "carolina-herrera-212-men": {
+    "file": "profumi/carolina-herrera-212-men.webp",
+    "alt": "Flacone 212 Men EDT di Carolina Herrera",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.297.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Carolina-Herrera/212-Men-297.html",
+    "idFragrantica": 297
+  },
+  "carolina-herrera-ch-men-prive": {
+    "file": "profumi/carolina-herrera-ch-men-prive.webp",
+    "alt": "Flacone CH Men Privé EDT di Carolina Herrera",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.31508.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Carolina-Herrera/CH-Men-Prive-31508.html",
+    "idFragrantica": 31508
+  },
+  "azzaro-the-most-wanted": {
+    "file": "profumi/azzaro-the-most-wanted.webp",
+    "alt": "Flacone The Most Wanted EDP di Azzaro",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.66826.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Azzaro/The-Most-Wanted-66826.html",
+    "idFragrantica": 66826
+  },
+  "azzaro-the-most-wanted-parfum": {
+    "file": "profumi/azzaro-the-most-wanted-parfum.webp",
+    "alt": "Flacone The Most Wanted Parfum di Azzaro",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.73664.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Azzaro/The-Most-Wanted-Parfum-73664.html",
+    "idFragrantica": 73664
+  },
+  "azzaro-wanted-by-night": {
+    "file": "profumi/azzaro-wanted-by-night.webp",
+    "alt": "Flacone Wanted by Night EDP di Azzaro",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.49144.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Azzaro/Wanted-by-Night-49144.html",
+    "idFragrantica": 49144
+  },
+  "azzaro-pour-homme": {
+    "file": "profumi/azzaro-pour-homme.webp",
+    "alt": "Flacone pour Homme EDT di Azzaro",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.829.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Azzaro/Azzaro-pour-Homme-829.html",
+    "idFragrantica": 829
+  },
+  "azzaro-chrome": {
+    "file": "profumi/azzaro-chrome.webp",
+    "alt": "Flacone Chrome EDT di Azzaro",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.788.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Azzaro/Chrome-788.html",
+    "idFragrantica": 788
+  },
+  "issey-miyake-leau-dissey-pour-homme": {
+    "file": "profumi/issey-miyake-leau-dissey-pour-homme.webp",
+    "alt": "Flacone L'Eau d'Issey Pour Homme EDT di Issey Miyake",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.721.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Issey-Miyake/L-Eau-d-Issey-Pour-Homme-721.html",
+    "idFragrantica": 721
+  },
+  "issey-miyake-leau-dissey": {
+    "file": "profumi/issey-miyake-leau-dissey.webp",
+    "alt": "Flacone L'Eau d'Issey EDT di Issey Miyake",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.720.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Issey-Miyake/L-eau-d-Issey-720.html",
+    "idFragrantica": 720
+  },
+  "issey-miyake-le-sel-dissey": {
+    "file": "profumi/issey-miyake-le-sel-dissey.webp",
+    "alt": "Flacone Le Sel d'Issey EDT di Issey Miyake",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.95642.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Issey-Miyake/Le-Sel-d-Issey-95642.html",
+    "idFragrantica": 95642
+  },
+  "bulgari-man-terrae-essence": {
+    "file": "profumi/bulgari-man-terrae-essence.webp",
+    "alt": "Flacone Man Terrae Essence EDP di Bulgari",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.68293.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Bvlgari/Bvlgari-Man-Terrae-Essence-68293.html",
+    "idFragrantica": 68293
+  },
+  "bulgari-omnia-crystalline": {
+    "file": "profumi/bulgari-omnia-crystalline.webp",
+    "alt": "Flacone Omnia Crystalline EDT di Bulgari",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.152.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Bvlgari/Omnia-Crystalline-Eau-de-Toilette-152.html",
+    "idFragrantica": 152
+  },
+  "bulgari-aqva-amara": {
+    "file": "profumi/bulgari-aqva-amara.webp",
+    "alt": "Flacone Aqva Amara EDT di Bulgari",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.22675.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Bvlgari/Aqva-Amara-22675.html",
+    "idFragrantica": 22675
+  },
+  "bulgari-aqva-pour-homme": {
+    "file": "profumi/bulgari-aqva-pour-homme.webp",
+    "alt": "Flacone Aqva Pour Homme EDT di Bulgari",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.153.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Bvlgari/Aqva-Pour-Homme-153.html",
+    "idFragrantica": 153
+  },
+  "bulgari-tygar": {
+    "file": "profumi/bulgari-tygar.webp",
+    "alt": "Flacone Tygar EDP di Bulgari",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.41222.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Bvlgari/Tygar-41222.html",
+    "idFragrantica": 41222
+  },
+  "montblanc-individuel": {
+    "file": "profumi/montblanc-individuel.webp",
+    "alt": "Flacone Individuel EDT di Montblanc",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.4193.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Montblanc/Individuel-4193.html",
+    "idFragrantica": 4193
+  },
+  "montblanc-legend-spirit": {
+    "file": "profumi/montblanc-legend-spirit.webp",
+    "alt": "Flacone Legend Spirit EDT di Montblanc",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.33443.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Montblanc/Legend-Spirit-33443.html",
+    "idFragrantica": 33443
+  },
+  "montblanc-legend": {
+    "file": "profumi/montblanc-legend.webp",
+    "alt": "Flacone Legend EDT di Montblanc",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.11784.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Montblanc/Legend-11784.html",
+    "idFragrantica": 11784
+  },
+  "montblanc-signature": {
+    "file": "profumi/montblanc-signature.webp",
+    "alt": "Flacone Signature EDP di Montblanc",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.60962.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Montblanc/Signature-60962.html",
+    "idFragrantica": 60962
+  },
+  "jo-malone-london-myrrh-tonka": {
+    "file": "profumi/jo-malone-london-myrrh-tonka.webp",
+    "alt": "Flacone Myrrh & Tonka EDC di Jo Malone London",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.42027.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Jo-Malone-London/Myrrh-Tonka-42027.html",
+    "idFragrantica": 42027
+  },
+  "jo-malone-london-english-pear-freesia": {
+    "file": "profumi/jo-malone-london-english-pear-freesia.webp",
+    "alt": "Flacone English Pear & Freesia EDC di Jo Malone London",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.10314.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Jo-Malone-London/English-Pear-Freesia-10314.html",
+    "idFragrantica": 10314
+  },
+  "jo-malone-london-wood-sage-sea-salt": {
+    "file": "profumi/jo-malone-london-wood-sage-sea-salt.webp",
+    "alt": "Flacone Wood Sage & Sea Salt EDC di Jo Malone London",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.25529.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Jo-Malone-London/Wood-Sage-Sea-Salt-25529.html",
+    "idFragrantica": 25529
+  },
+  "jo-malone-london-wild-bluebell": {
+    "file": "profumi/jo-malone-london-wild-bluebell.webp",
+    "alt": "Flacone Wild Bluebell EDC di Jo Malone London",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.12310.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Jo-Malone-London/Wild-Bluebell-12310.html",
+    "idFragrantica": 12310
+  },
+  "jo-malone-london-velvet-rose-oud": {
+    "file": "profumi/jo-malone-london-velvet-rose-oud.webp",
+    "alt": "Flacone Velvet Rose & Oud EDC di Jo Malone London",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.15286.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Jo-Malone-London/Velvet-Rose-Oud-15286.html",
+    "idFragrantica": 15286
+  },
+  "maison-margiela-by-the-fireplace": {
+    "file": "profumi/maison-margiela-by-the-fireplace.webp",
+    "alt": "Flacone By the Fireplace EDT di Maison Margiela",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.31623.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Maison-Martin-Margiela/By-the-Fireplace-31623.html",
+    "idFragrantica": 31623
+  },
+  "maison-margiela-jazz-club": {
+    "file": "profumi/maison-margiela-jazz-club.webp",
+    "alt": "Flacone Jazz Club EDT di Maison Margiela",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.20541.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Maison-Martin-Margiela/Jazz-Club-20541.html",
+    "idFragrantica": 20541
+  },
+  "maison-margiela-bubble-bath": {
+    "file": "profumi/maison-margiela-bubble-bath.webp",
+    "alt": "Flacone Bubble Bath EDT di Maison Margiela",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.60105.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Maison-Martin-Margiela/Bubble-Bath-60105.html",
+    "idFragrantica": 60105
+  },
+  "maison-margiela-lazy-sunday-morning": {
+    "file": "profumi/maison-margiela-lazy-sunday-morning.webp",
+    "alt": "Flacone Lazy Sunday Morning EDT di Maison Margiela",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.20542.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Maison-Martin-Margiela/Lazy-Sunday-Morning-20542.html",
+    "idFragrantica": 20542
+  },
+  "maison-margiela-beach-walk": {
+    "file": "profumi/maison-margiela-beach-walk.webp",
+    "alt": "Flacone Beach Walk EDT di Maison Margiela",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.15261.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Maison-Martin-Margiela/Beach-Walk-15261.html",
+    "idFragrantica": 15261
+  },
+  "maison-margiela-whispers-in-the-library": {
+    "file": "profumi/maison-margiela-whispers-in-the-library.webp",
+    "alt": "Flacone Whispers in the Library EDT di Maison Margiela",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.53537.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Maison-Martin-Margiela/Whispers-in-the-Library-53537.html",
+    "idFragrantica": 53537
+  },
+  "louis-vuitton-imagination": {
+    "file": "profumi/louis-vuitton-imagination.webp",
+    "alt": "Flacone Imagination di Louis Vuitton",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.67370.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Louis-Vuitton/Imagination-67370.html",
+    "idFragrantica": 67370
+  },
+  "louis-vuitton-ombre-nomade": {
+    "file": "profumi/louis-vuitton-ombre-nomade.webp",
+    "alt": "Flacone Ombre Nomade di Louis Vuitton",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.49755.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Louis-Vuitton/Ombre-Nomade-49755.html",
+    "idFragrantica": 49755
+  },
+  "louis-vuitton-afternoon-swim": {
+    "file": "profumi/louis-vuitton-afternoon-swim.webp",
+    "alt": "Flacone Afternoon Swim di Louis Vuitton",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.53947.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Louis-Vuitton/Afternoon-Swim-53947.html",
+    "idFragrantica": 53947
+  },
+  "louis-vuitton-limmensite": {
+    "file": "profumi/louis-vuitton-limmensite.webp",
+    "alt": "Flacone L'Immensité di Louis Vuitton",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.49751.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Louis-Vuitton/L-Immensite-49751.html",
+    "idFragrantica": 49751
+  },
+  "louis-vuitton-pacific-chill": {
+    "file": "profumi/louis-vuitton-pacific-chill.webp",
+    "alt": "Flacone Pacific Chill di Louis Vuitton",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.81423.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Louis-Vuitton/Pacific-Chill-81423.html",
+    "idFragrantica": 81423
+  },
+  "zara-ebony-wood": {
+    "file": "profumi/zara-ebony-wood.webp",
+    "alt": "Flacone Ebony Wood EDP di Zara",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.58157.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Zara/Ebony-Wood-58157.html",
+    "idFragrantica": 58157
+  },
+  "zara-rose-gourmand-for-her": {
+    "file": "profumi/zara-rose-gourmand-for-her.webp",
+    "alt": "Flacone Rose Gourmand For Her EDP di Zara",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.63268.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Zara/Rose-Gourmand-For-Her-63268.html",
+    "idFragrantica": 63268
+  },
+  "zara-vibrant-leather": {
+    "file": "profumi/zara-vibrant-leather.webp",
+    "alt": "Flacone Vibrant Leather EDP di Zara",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.50122.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Zara/Vibrant-Leather-Eau-de-Parfum-50122.html",
+    "idFragrantica": 50122
+  },
+  "creed-green-irish-tweed": {
+    "file": "profumi/creed-green-irish-tweed.webp",
+    "alt": "Flacone Green Irish Tweed di Creed",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.474.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Creed/Green-Irish-Tweed-474.html",
+    "idFragrantica": 474
+  },
+  "creed-virgin-island-water": {
+    "file": "profumi/creed-virgin-island-water.webp",
+    "alt": "Flacone Virgin Island Water di Creed",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.899.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Creed/Virgin-Island-Water-2007-899.html",
+    "idFragrantica": 899
+  },
+  "creed-millesime-imperial": {
+    "file": "profumi/creed-millesime-imperial.webp",
+    "alt": "Flacone Millésime Impérial di Creed",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.466.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Creed/Millesime-Imperial-466.html",
+    "idFragrantica": 466
+  },
+  "creed-royal-oud": {
+    "file": "profumi/creed-royal-oud.webp",
+    "alt": "Flacone Royal Oud di Creed",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.12317.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Creed/Royal-Oud-12317.html",
+    "idFragrantica": 12317
+  },
+  "creed-viking": {
+    "file": "profumi/creed-viking.webp",
+    "alt": "Flacone Viking di Creed",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.41698.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Creed/Viking-41698.html",
+    "idFragrantica": 41698
+  },
+  "creed-original-vetiver": {
+    "file": "profumi/creed-original-vetiver.webp",
+    "alt": "Flacone Original Vetiver di Creed",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.468.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Creed/Original-Vetiver-468.html",
+    "idFragrantica": 468
+  },
+  "amouage-guidance": {
+    "file": "profumi/amouage-guidance.webp",
+    "alt": "Flacone Guidance di Amouage",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.78656.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Amouage/Guidance-78656.html",
+    "idFragrantica": 78656
+  },
+  "amouage-reflection-man": {
+    "file": "profumi/amouage-reflection-man.webp",
+    "alt": "Flacone Reflection Man di Amouage",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.920.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Amouage/Reflection-Man-920.html",
+    "idFragrantica": 920
+  },
+  "amouage-jubilation-xxv-man": {
+    "file": "profumi/amouage-jubilation-xxv-man.webp",
+    "alt": "Flacone Jubilation XXV Man di Amouage",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.2366.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Amouage/Jubilation-XXV-Man-2366.html",
+    "idFragrantica": 2366
+  },
+  "amouage-beach-hut-man": {
+    "file": "profumi/amouage-beach-hut-man.webp",
+    "alt": "Flacone Beach Hut Man di Amouage",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.46336.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Amouage/Beach-Hut-Man-46336.html",
+    "idFragrantica": 46336
+  },
+  "amouage-epic-man": {
+    "file": "profumi/amouage-epic-man.webp",
+    "alt": "Flacone Epic Man di Amouage",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.6537.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Amouage/Epic-Man-6537.html",
+    "idFragrantica": 6537
+  },
+  "amouage-enclave": {
+    "file": "profumi/amouage-enclave.webp",
+    "alt": "Flacone Enclave di Amouage",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.62856.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Amouage/Enclave-62856.html",
+    "idFragrantica": 62856
+  },
+  "maison-francis-kurkdjian-grand-soir": {
+    "file": "profumi/maison-francis-kurkdjian-grand-soir.webp",
+    "alt": "Flacone Grand Soir di Maison Francis Kurkdjian",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.40816.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Maison-Francis-Kurkdjian/Grand-Soir-40816.html",
+    "idFragrantica": 40816
+  },
+  "maison-francis-kurkdjian-oud-satin-mood": {
+    "file": "profumi/maison-francis-kurkdjian-oud-satin-mood.webp",
+    "alt": "Flacone Oud Satin Mood di Maison Francis Kurkdjian",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.30352.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Maison-Francis-Kurkdjian/Oud-Satin-Mood-30352.html",
+    "idFragrantica": 30352
+  },
+  "maison-francis-kurkdjian-baccarat-rouge-540-extrait-de-parfum": {
+    "file": "profumi/maison-francis-kurkdjian-baccarat-rouge-540-extrait-de-parfum.webp",
+    "alt": "Flacone Baccarat Rouge 540 Extrait de Parfum di Maison Francis Kurkdjian",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.46066.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Maison-Francis-Kurkdjian/Baccarat-Rouge-540-Extrait-de-Parfum-46066.html",
+    "idFragrantica": 46066
+  },
+  "maison-francis-kurkdjian-gentle-fluidity-gold": {
+    "file": "profumi/maison-francis-kurkdjian-gentle-fluidity-gold.webp",
+    "alt": "Flacone Gentle Fluidity Gold di Maison Francis Kurkdjian",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.53401.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Maison-Francis-Kurkdjian/Gentle-Fluidity-Gold-53401.html",
+    "idFragrantica": 53401
+  },
+  "maison-francis-kurkdjian-724": {
+    "file": "profumi/maison-francis-kurkdjian-724.webp",
+    "alt": "Flacone 724 di Maison Francis Kurkdjian",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.75754.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Maison-Francis-Kurkdjian/724-75754.html",
+    "idFragrantica": 75754
+  },
+  "maison-francis-kurkdjian-amyris-homme": {
+    "file": "profumi/maison-francis-kurkdjian-amyris-homme.webp",
+    "alt": "Flacone Amyris Homme di Maison Francis Kurkdjian",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.15566.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Maison-Francis-Kurkdjian/Amyris-Homme-15566.html",
+    "idFragrantica": 15566
+  },
+  "parfums-de-marly-delina": {
+    "file": "profumi/parfums-de-marly-delina.webp",
+    "alt": "Flacone Delina di Parfums de Marly",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.43871.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Parfums-de-Marly/Delina-43871.html",
+    "idFragrantica": 43871
+  },
+  "parfums-de-marly-herod": {
+    "file": "profumi/parfums-de-marly-herod.webp",
+    "alt": "Flacone Herod di Parfums de Marly",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.16939.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Parfums-de-Marly/Herod-16939.html",
+    "idFragrantica": 16939
+  },
+  "parfums-de-marly-althair": {
+    "file": "profumi/parfums-de-marly-althair.webp",
+    "alt": "Flacone Althaïr di Parfums de Marly",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.84109.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Parfums-de-Marly/Althair-84109.html",
+    "idFragrantica": 84109
+  },
+  "parfums-de-marly-delina-exclusif": {
+    "file": "profumi/parfums-de-marly-delina-exclusif.webp",
+    "alt": "Flacone Delina Exclusif di Parfums de Marly",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.50370.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Parfums-de-Marly/Delina-Exclusif-50370.html",
+    "idFragrantica": 50370
+  },
+  "parfums-de-marly-percival": {
+    "file": "profumi/parfums-de-marly-percival.webp",
+    "alt": "Flacone Percival di Parfums de Marly",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.51037.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Parfums-de-Marly/Percival-51037.html",
+    "idFragrantica": 51037
+  },
+  "parfums-de-marly-valaya": {
+    "file": "profumi/parfums-de-marly-valaya.webp",
+    "alt": "Flacone Valaya di Parfums de Marly",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.78574.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Parfums-de-Marly/Valaya-78574.html",
+    "idFragrantica": 78574
+  },
+  "parfums-de-marly-oajan": {
+    "file": "profumi/parfums-de-marly-oajan.webp",
+    "alt": "Flacone Oajan di Parfums de Marly",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.21548.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Parfums-de-Marly/Oajan-21548.html",
+    "idFragrantica": 21548
+  },
+  "parfums-de-marly-carlisle": {
+    "file": "profumi/parfums-de-marly-carlisle.webp",
+    "alt": "Flacone Carlisle di Parfums de Marly",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.33514.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Parfums-de-Marly/Carlisle-33514.html",
+    "idFragrantica": 33514
+  },
+  "xerjoff-erba-pura": {
+    "file": "profumi/xerjoff-erba-pura.webp",
+    "alt": "Flacone Erba Pura di Xerjoff",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.55157.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Xerjoff/Erba-Pura-55157.html",
+    "idFragrantica": 55157
+  },
+  "xerjoff-alexandria-ii": {
+    "file": "profumi/xerjoff-alexandria-ii.webp",
+    "alt": "Flacone Alexandria II di Xerjoff",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.17786.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Xerjoff/Alexandria-II-17786.html",
+    "idFragrantica": 17786
+  },
+  "xerjoff-40-knots": {
+    "file": "profumi/xerjoff-40-knots.webp",
+    "alt": "Flacone 40 Knots di Xerjoff",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.16445.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Xerjoff/40-Knots-16445.html",
+    "idFragrantica": 16445
+  },
+  "xerjoff-torino21": {
+    "file": "profumi/xerjoff-torino21.webp",
+    "alt": "Flacone Torino21 di Xerjoff",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.70424.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Xerjoff/Torino21-70424.html",
+    "idFragrantica": 70424
+  },
+  "xerjoff-tony-iommi-monkey-special": {
+    "file": "profumi/xerjoff-tony-iommi-monkey-special.webp",
+    "alt": "Flacone Tony Iommi Monkey Special di Xerjoff",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.70789.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Xerjoff/Tony-Iommi-Monkey-Special-70789.html",
+    "idFragrantica": 70789
+  },
+  "xerjoff-xj-1861-renaissance": {
+    "file": "profumi/xerjoff-xj-1861-renaissance.webp",
+    "alt": "Flacone XJ 1861 Renaissance di Xerjoff",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.12126.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Xerjoff/XJ-1861-Renaissance-12126.html",
+    "idFragrantica": 12126
+  },
+  "kilian-love-dont-be-shy": {
+    "file": "profumi/kilian-love-dont-be-shy.webp",
+    "alt": "Flacone Love Don't Be Shy di Kilian",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.4322.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/By-Kilian/Love-Don-t-Be-Shy-4322.html",
+    "idFragrantica": 4322
+  },
+  "kilian-black-phantom": {
+    "file": "profumi/kilian-black-phantom.webp",
+    "alt": "Flacone Black Phantom di Kilian",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.43632.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/By-Kilian/Black-Phantom-43632.html",
+    "idFragrantica": 43632
+  },
+  "kilian-back-to-black": {
+    "file": "profumi/kilian-back-to-black.webp",
+    "alt": "Flacone Back to Black di Kilian",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.6457.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/By-Kilian/Back-to-Black-6457.html",
+    "idFragrantica": 6457
+  },
+  "kilian-straight-to-heaven": {
+    "file": "profumi/kilian-straight-to-heaven.webp",
+    "alt": "Flacone Straight to Heaven di Kilian",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.4323.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/By-Kilian/Straight-to-Heaven-4323.html",
+    "idFragrantica": 4323
+  },
+  "kilian-apple-brandy-on-the-rocks": {
+    "file": "profumi/kilian-apple-brandy-on-the-rocks.webp",
+    "alt": "Flacone Apple Brandy on the Rocks di Kilian",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.68326.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/By-Kilian/Apple-Brandy-on-the-Rocks-68326.html",
+    "idFragrantica": 68326
+  },
+  "kilian-intoxicated": {
+    "file": "profumi/kilian-intoxicated.webp",
+    "alt": "Flacone Intoxicated di Kilian",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.25991.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/By-Kilian/Intoxicated-25991.html",
+    "idFragrantica": 25991
+  },
+  "le-labo-another-13": {
+    "file": "profumi/le-labo-another-13.webp",
+    "alt": "Flacone Another 13 di Le Labo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.10131.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Le-Labo/Another-13-10131.html",
+    "idFragrantica": 10131
+  },
+  "le-labo-the-noir-29": {
+    "file": "profumi/le-labo-the-noir-29.webp",
+    "alt": "Flacone The Noir 29 di Le Labo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.31872.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Le-Labo/The-Noir-29-31872.html",
+    "idFragrantica": 31872
+  },
+  "le-labo-the-matcha-26": {
+    "file": "profumi/le-labo-the-matcha-26.webp",
+    "alt": "Flacone The Matcha 26 di Le Labo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.69731.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Le-Labo/The-Matcha-26-69731.html",
+    "idFragrantica": 69731
+  },
+  "le-labo-rose-31": {
+    "file": "profumi/le-labo-rose-31.webp",
+    "alt": "Flacone Rose 31 di Le Labo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.3678.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Le-Labo/Rose-31-3678.html",
+    "idFragrantica": 3678
+  },
+  "le-labo-bergamote-22": {
+    "file": "profumi/le-labo-bergamote-22.webp",
+    "alt": "Flacone Bergamote 22 di Le Labo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.6327.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Le-Labo/Bergamote-22-6327.html",
+    "idFragrantica": 6327
+  },
+  "byredo-bal-dafrique": {
+    "file": "profumi/byredo-bal-dafrique.webp",
+    "alt": "Flacone Bal d'Afrique di Byredo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.6458.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Byredo/Bal-d-Afrique-6458.html",
+    "idFragrantica": 6458
+  },
+  "byredo-mojave-ghost": {
+    "file": "profumi/byredo-mojave-ghost.webp",
+    "alt": "Flacone Mojave Ghost di Byredo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.27040.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Byredo/Mojave-Ghost-27040.html",
+    "idFragrantica": 27040
+  },
+  "byredo-blanche": {
+    "file": "profumi/byredo-blanche.webp",
+    "alt": "Flacone Blanche di Byredo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.6686.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Byredo/Blanche-6686.html",
+    "idFragrantica": 6686
+  },
+  "byredo-bibliotheque": {
+    "file": "profumi/byredo-bibliotheque.webp",
+    "alt": "Flacone Bibliothèque di Byredo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.43324.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Byredo/Bibliotheque-43324.html",
+    "idFragrantica": 43324
+  },
+  "byredo-rose-of-no-mans-land": {
+    "file": "profumi/byredo-rose-of-no-mans-land.webp",
+    "alt": "Flacone Rose Of No Man's Land di Byredo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.31931.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Byredo/Rose-Of-No-Man-s-Land-31931.html",
+    "idFragrantica": 31931
+  },
+  "byredo-black-saffron": {
+    "file": "profumi/byredo-black-saffron.webp",
+    "alt": "Flacone Black Saffron di Byredo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.16220.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Byredo/Black-Saffron-16220.html",
+    "idFragrantica": 16220
+  },
+  "diptyque-philosykos": {
+    "file": "profumi/diptyque-philosykos.webp",
+    "alt": "Flacone Philosykos di Diptyque",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.3865.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Diptyque/Philosykos-Eau-de-Parfum-3865.html",
+    "idFragrantica": 3865
+  },
+  "diptyque-fleur-de-peau": {
+    "file": "profumi/diptyque-fleur-de-peau.webp",
+    "alt": "Flacone Fleur de Peau di Diptyque",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.48681.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Diptyque/Fleur-de-Peau-Eau-de-Parfum-48681.html",
+    "idFragrantica": 48681
+  },
+  "diptyque-eau-des-sens": {
+    "file": "profumi/diptyque-eau-des-sens.webp",
+    "alt": "Flacone Eau des Sens di Diptyque",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.35678.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Diptyque/Eau-des-Sens-Eau-de-Toilette-35678.html",
+    "idFragrantica": 35678
+  },
+  "diptyque-leau-papier": {
+    "file": "profumi/diptyque-leau-papier.webp",
+    "alt": "Flacone L'Eau Papier di Diptyque",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.78658.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Diptyque/L-Eau-Papier-78658.html",
+    "idFragrantica": 78658
+  },
+  "diptyque-tempo": {
+    "file": "profumi/diptyque-tempo.webp",
+    "alt": "Flacone Tempo di Diptyque",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.48680.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Diptyque/Tempo-Eau-de-Parfum-48680.html",
+    "idFragrantica": 48680
+  },
+  "diptyque-orpheon": {
+    "file": "profumi/diptyque-orpheon.webp",
+    "alt": "Flacone Orphéon di Diptyque",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.65738.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Diptyque/Orpheon-Eau-de-Parfum-65738.html",
+    "idFragrantica": 65738
+  },
+  "frederic-malle-carnal-flower": {
+    "file": "profumi/frederic-malle-carnal-flower.webp",
+    "alt": "Flacone Carnal Flower di Frédéric Malle",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.1024.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Frederic-Malle-Editions-de-Parfums/Carnal-Flower-1024.html",
+    "idFragrantica": 1024
+  },
+  "frederic-malle-musc-ravageur": {
+    "file": "profumi/frederic-malle-musc-ravageur.webp",
+    "alt": "Flacone Musc Ravageur di Frédéric Malle",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.1801.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Frederic-Malle-Editions-de-Parfums/Musc-Ravageur-1801.html",
+    "idFragrantica": 1801
+  },
+  "frederic-malle-promise": {
+    "file": "profumi/frederic-malle-promise.webp",
+    "alt": "Flacone Promise di Frédéric Malle",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.47332.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Frederic-Malle-Editions-de-Parfums/Promise-47332.html",
+    "idFragrantica": 47332
+  },
+  "frederic-malle-french-lover": {
+    "file": "profumi/frederic-malle-french-lover.webp",
+    "alt": "Flacone French Lover di Frédéric Malle",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.1022.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Frederic-Malle-Editions-de-Parfums/French-Lover-1022.html",
+    "idFragrantica": 1022
+  },
+  "penhaligons-sartorial": {
+    "file": "profumi/penhaligons-sartorial.webp",
+    "alt": "Flacone Sartorial di Penhaligon's",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.10559.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Penhaligon-s/Sartorial-10559.html",
+    "idFragrantica": 10559
+  },
+  "penhaligons-the-tragedy-of-lord-george": {
+    "file": "profumi/penhaligons-the-tragedy-of-lord-george.webp",
+    "alt": "Flacone The Tragedy of Lord George di Penhaligon's",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.40716.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Penhaligon-s/The-Tragedy-of-Lord-George-40716.html",
+    "idFragrantica": 40716
+  },
+  "serge-lutens-feminite-du-bois": {
+    "file": "profumi/serge-lutens-feminite-du-bois.webp",
+    "alt": "Flacone Feminité du Bois di Serge Lutens",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.5749.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Serge-Lutens/Feminite-du-Bois-5749.html",
+    "idFragrantica": 5749
+  },
+  "serge-lutens-la-fille-de-berlin": {
+    "file": "profumi/serge-lutens-la-fille-de-berlin.webp",
+    "alt": "Flacone La Fille de Berlin di Serge Lutens",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.17162.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Serge-Lutens/La-Fille-de-Berlin-17162.html",
+    "idFragrantica": 17162
+  },
+  "serge-lutens-chergui": {
+    "file": "profumi/serge-lutens-chergui.webp",
+    "alt": "Flacone Chergui di Serge Lutens",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.2762.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Serge-Lutens/Chergui-2762.html",
+    "idFragrantica": 2762
+  },
+  "santa-maria-novella-rosa-gardenia": {
+    "file": "profumi/santa-maria-novella-rosa-gardenia.webp",
+    "alt": "Flacone Rosa Gardenia di Santa Maria Novella",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.70267.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Santa-Maria-Novella/Rosa-Gardenia-70267.html",
+    "idFragrantica": 70267
+  },
+  "santa-maria-novella-liris": {
+    "file": "profumi/santa-maria-novella-liris.webp",
+    "alt": "Flacone L'Iris di Santa Maria Novella",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.74288.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Santa-Maria-Novella/L-Iris-74288.html",
+    "idFragrantica": 74288
+  },
+  "mancera-red-tobacco": {
+    "file": "profumi/mancera-red-tobacco.webp",
+    "alt": "Flacone Red Tobacco di Mancera",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.46663.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Mancera/Red-Tobacco-46663.html",
+    "idFragrantica": 46663
+  },
+  "mancera-instant-crush": {
+    "file": "profumi/mancera-instant-crush.webp",
+    "alt": "Flacone Instant Crush di Mancera",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.54885.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Mancera/Instant-Crush-54885.html",
+    "idFragrantica": 54885
+  },
+  "mancera-cedrat-boise": {
+    "file": "profumi/mancera-cedrat-boise.webp",
+    "alt": "Flacone Cedrat Boise di Mancera",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.15211.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Mancera/Cedrat-Boise-15211.html",
+    "idFragrantica": 15211
+  },
+  "mancera-coco-vanille": {
+    "file": "profumi/mancera-coco-vanille.webp",
+    "alt": "Flacone Coco Vanille di Mancera",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.42782.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Mancera/Coco-Vanille-42782.html",
+    "idFragrantica": 42782
+  },
+  "mancera-aoud-lemon-mint": {
+    "file": "profumi/mancera-aoud-lemon-mint.webp",
+    "alt": "Flacone Aoud Lemon Mint di Mancera",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.39181.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Mancera/Aoud-Lemon-Mint-39181.html",
+    "idFragrantica": 39181
+  },
+  "montale-arabians-tonka": {
+    "file": "profumi/montale-arabians-tonka.webp",
+    "alt": "Flacone Arabians Tonka di Montale",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.57384.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Montale/Arabians-Tonka-57384.html",
+    "idFragrantica": 57384
+  },
+  "montale-intense-cafe": {
+    "file": "profumi/montale-intense-cafe.webp",
+    "alt": "Flacone Intense Cafe di Montale",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.18021.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Montale/Intense-Cafe-18021.html",
+    "idFragrantica": 18021
+  },
+  "montale-black-aoud": {
+    "file": "profumi/montale-black-aoud.webp",
+    "alt": "Flacone Black Aoud di Montale",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.1142.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Montale/Black-Aoud-1142.html",
+    "idFragrantica": 1142
+  },
+  "montale-chocolate-greedy": {
+    "file": "profumi/montale-chocolate-greedy.webp",
+    "alt": "Flacone Chocolate Greedy di Montale",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.2186.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Montale/Chocolate-Greedy-2186.html",
+    "idFragrantica": 2186
+  },
+  "nishane-hacivat": {
+    "file": "profumi/nishane-hacivat.webp",
+    "alt": "Flacone Hacivat di Nishane",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.44174.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Nishane/Hacivat-44174.html",
+    "idFragrantica": 44174
+  },
+  "nishane-fan-your-flames": {
+    "file": "profumi/nishane-fan-your-flames.webp",
+    "alt": "Flacone Fan Your Flames di Nishane",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.37603.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Nishane/Fan-Your-Flames-37603.html",
+    "idFragrantica": 37603
+  },
+  "nishane-ani": {
+    "file": "profumi/nishane-ani.webp",
+    "alt": "Flacone Ani di Nishane",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.54785.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Nishane/Ani-54785.html",
+    "idFragrantica": 54785
+  },
+  "nishane-wulong-cha": {
+    "file": "profumi/nishane-wulong-cha.webp",
+    "alt": "Flacone Wulóng Chá di Nishane",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.30567.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Nishane/Wulong-Cha-30567.html",
+    "idFragrantica": 30567
+  },
+  "initio-parfums-prives-oud-for-greatness": {
+    "file": "profumi/initio-parfums-prives-oud-for-greatness.webp",
+    "alt": "Flacone Oud for Greatness di Initio Parfums Privés",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.53641.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Initio-Parfums-Prives/Oud-for-Greatness-53641.html",
+    "idFragrantica": 53641
+  },
+  "initio-parfums-prives-musk-therapy": {
+    "file": "profumi/initio-parfums-prives-musk-therapy.webp",
+    "alt": "Flacone Musk Therapy di Initio Parfums Privés",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.66097.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Initio-Parfums-Prives/Musk-Therapy-66097.html",
+    "idFragrantica": 66097
+  },
+  "initio-parfums-prives-absolute-aphrodisiac": {
+    "file": "profumi/initio-parfums-prives-absolute-aphrodisiac.webp",
+    "alt": "Flacone Absolute Aphrodisiac di Initio Parfums Privés",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.30989.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Initio-Parfums-Prives/Absolute-Aphrodisiac-30989.html",
+    "idFragrantica": 30989
+  },
+  "initio-parfums-prives-side-effect": {
+    "file": "profumi/initio-parfums-prives-side-effect.webp",
+    "alt": "Flacone Side Effect di Initio Parfums Privés",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.42260.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Initio-Parfums-Prives/Side-Effect-42260.html",
+    "idFragrantica": 42260
+  },
+  "ex-nihilo-blue-talisman": {
+    "file": "profumi/ex-nihilo-blue-talisman.webp",
+    "alt": "Flacone Blue Talisman di Ex Nihilo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.84224.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Ex-Nihilo/Blue-Talisman-84224.html",
+    "idFragrantica": 84224
+  },
+  "ex-nihilo-fleur-narcotique": {
+    "file": "profumi/ex-nihilo-fleur-narcotique.webp",
+    "alt": "Flacone Fleur Narcotique di Ex Nihilo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.27571.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Ex-Nihilo/Fleur-Narcotique-27571.html",
+    "idFragrantica": 27571
+  },
+  "ex-nihilo-iris-porcelana": {
+    "file": "profumi/ex-nihilo-iris-porcelana.webp",
+    "alt": "Flacone Iris Porcelana di Ex Nihilo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.71577.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Ex-Nihilo/Iris-Porcelana-71577.html",
+    "idFragrantica": 71577
+  },
+  "ex-nihilo-santal-calling": {
+    "file": "profumi/ex-nihilo-santal-calling.webp",
+    "alt": "Flacone Santal Calling di Ex Nihilo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.75961.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Ex-Nihilo/Santal-Calling-75961.html",
+    "idFragrantica": 75961
+  },
+  "lattafa-khamrah-qahwa": {
+    "file": "profumi/lattafa-khamrah-qahwa.webp",
+    "alt": "Flacone Khamrah Qahwa EDP di Lattafa",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.88175.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Lattafa-Perfumes/Khamrah-Qahwa-88175.html",
+    "idFragrantica": 88175
+  },
+  "lattafa-yara": {
+    "file": "profumi/lattafa-yara.webp",
+    "alt": "Flacone Yara EDP di Lattafa",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.76880.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Lattafa-Perfumes/Yara-76880.html",
+    "idFragrantica": 76880
+  },
+  "lattafa-asad": {
+    "file": "profumi/lattafa-asad.webp",
+    "alt": "Flacone Asad EDP di Lattafa",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.72821.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Lattafa-Perfumes/Asad-72821.html",
+    "idFragrantica": 72821
+  },
+  "lattafa-eclaire": {
+    "file": "profumi/lattafa-eclaire.webp",
+    "alt": "Flacone Eclaire EDP di Lattafa",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.93628.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Lattafa-Perfumes/Eclaire-93628.html",
+    "idFragrantica": 93628
+  },
+  "lattafa-badee-al-oud-oud-for-glory": {
+    "file": "profumi/lattafa-badee-al-oud-oud-for-glory.webp",
+    "alt": "Flacone Bade'e Al Oud Oud for Glory EDP di Lattafa",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.64948.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Lattafa-Perfumes/Bade-e-Al-Oud-Oud-for-Glory-64948.html",
+    "idFragrantica": 64948
+  },
+  "lattafa-nebras": {
+    "file": "profumi/lattafa-nebras.webp",
+    "alt": "Flacone Nebras EDP di Lattafa",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.78560.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Lattafa-Perfumes/Nebras-78560.html",
+    "idFragrantica": 78560
+  },
+  "lattafa-angham": {
+    "file": "profumi/lattafa-angham.webp",
+    "alt": "Flacone Angham EDP di Lattafa",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.96768.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Lattafa-Perfumes/Angham-96768.html",
+    "idFragrantica": 96768
+  },
+  "lattafa-badee-al-oud-honor-glory": {
+    "file": "profumi/lattafa-badee-al-oud-honor-glory.webp",
+    "alt": "Flacone Bade'e Al Oud Honor & Glory EDP di Lattafa",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.84302.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Lattafa-Perfumes/Bade-e-Al-Oud-Honor-Glory-84302.html",
+    "idFragrantica": 84302
+  },
+  "armaf-club-de-nuit-intense-man": {
+    "file": "profumi/armaf-club-de-nuit-intense-man.webp",
+    "alt": "Flacone Club de Nuit Intense Man EDP di Armaf",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.34696.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Armaf/Club-de-Nuit-Intense-Man-34696.html",
+    "idFragrantica": 34696
+  },
+  "armaf-club-de-nuit-sillage": {
+    "file": "profumi/armaf-club-de-nuit-sillage.webp",
+    "alt": "Flacone Club de Nuit Sillage EDP di Armaf",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.64105.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Armaf/Club-de-Nuit-Sillage-64105.html",
+    "idFragrantica": 64105
+  },
+  "armaf-club-de-nuit-milestone": {
+    "file": "profumi/armaf-club-de-nuit-milestone.webp",
+    "alt": "Flacone Club de Nuit Milestone EDP di Armaf",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.64104.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Armaf/Club-de-Nuit-Milestone-64104.html",
+    "idFragrantica": 64104
+  },
+  "armaf-club-de-nuit-blue-iconic": {
+    "file": "profumi/armaf-club-de-nuit-blue-iconic.webp",
+    "alt": "Flacone Club de Nuit Blue Iconic EDP di Armaf",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.78475.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Armaf/Club-de-Nuit-Blue-Iconic-78475.html",
+    "idFragrantica": 78475
+  },
+  "armaf-club-de-nuit-untold": {
+    "file": "profumi/armaf-club-de-nuit-untold.webp",
+    "alt": "Flacone Club de Nuit Untold EDP di Armaf",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.78476.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Armaf/Club-de-Nuit-Untold-78476.html",
+    "idFragrantica": 78476
+  },
+  "afnan-9pm": {
+    "file": "profumi/afnan-9pm.webp",
+    "alt": "Flacone 9pm EDP di Afnan",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.65414.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Afnan/9pm-65414.html",
+    "idFragrantica": 65414
+  },
+  "afnan-supremacy-collectors-edition-pour-homme": {
+    "file": "profumi/afnan-supremacy-collectors-edition-pour-homme.webp",
+    "alt": "Flacone Supremacy Collector's Edition Pour Homme EDP di Afnan",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.98689.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Afnan/Supremacy-Collector-s-Edition-Pour-Homme-98689.html",
+    "idFragrantica": 98689
+  },
+  "afnan-turathi-blue": {
+    "file": "profumi/afnan-turathi-blue.webp",
+    "alt": "Flacone Turathi Blue EDP di Afnan",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.70839.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Afnan/Turathi-Blue-70839.html",
+    "idFragrantica": 70839
+  },
+  "afnan-supremacy-not-only-intense": {
+    "file": "profumi/afnan-supremacy-not-only-intense.webp",
+    "alt": "Flacone Supremacy Not Only Intense EDP di Afnan",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.68271.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Afnan/Supremacy-Not-Only-Intense-68271.html",
+    "idFragrantica": 68271
+  },
+  "afnan-9-pm-rebel": {
+    "file": "profumi/afnan-9-pm-rebel.webp",
+    "alt": "Flacone 9 PM Rebel EDP di Afnan",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.99238.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Afnan/9-PM-Rebel-99238.html",
+    "idFragrantica": 99238
+  },
+  "rasasi-hawas-ice": {
+    "file": "profumi/rasasi-hawas-ice.webp",
+    "alt": "Flacone Hawas Ice EDP di Rasasi",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.89050.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Rasasi/Hawas-Ice-89050.html",
+    "idFragrantica": 89050
+  },
+  "rasasi-hawas-black": {
+    "file": "profumi/rasasi-hawas-black.webp",
+    "alt": "Flacone Hawas Black EDP di Rasasi",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.96817.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Rasasi/Hawas-Black-96817.html",
+    "idFragrantica": 96817
+  },
+  "rasasi-la-yuqawam-homme": {
+    "file": "profumi/rasasi-la-yuqawam-homme.webp",
+    "alt": "Flacone La Yuqawam Homme EDP di Rasasi",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.19668.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Rasasi/La-Yuqawam-Homme-19668.html",
+    "idFragrantica": 19668
+  },
+  "french-avenue-liquid-brun": {
+    "file": "profumi/french-avenue-liquid-brun.webp",
+    "alt": "Flacone Liquid Brun EDP di French Avenue",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.94713.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/French-Avenue/Liquid-Brun-94713.html",
+    "idFragrantica": 94713
+  },
+  "french-avenue-vulcan-feu": {
+    "file": "profumi/french-avenue-vulcan-feu.webp",
+    "alt": "Flacone Vulcan Feu EDP di French Avenue",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.105520.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/French-Avenue/Vulcan-Feu-105520.html",
+    "idFragrantica": 105520
+  },
+  "french-avenue-azzure-oud": {
+    "file": "profumi/french-avenue-azzure-oud.webp",
+    "alt": "Flacone Azzure Oud EDP di French Avenue",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.94714.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/French-Avenue/Azzure-Oud-94714.html",
+    "idFragrantica": 94714
+  },
+  "french-avenue-royal-blend": {
+    "file": "profumi/french-avenue-royal-blend.webp",
+    "alt": "Flacone Royal Blend EDP di French Avenue",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.94022.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/French-Avenue/Royal-Blend-94022.html",
+    "idFragrantica": 94022
+  },
+  "maison-alhambra-the-chant": {
+    "file": "profumi/maison-alhambra-the-chant.webp",
+    "alt": "Flacone The Chant EDP di Maison Alhambra",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.96832.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Maison-Alhambra/The-Chant-96832.html",
+    "idFragrantica": 96832
+  },
+  "maison-alhambra-kismet-angel": {
+    "file": "profumi/maison-alhambra-kismet-angel.webp",
+    "alt": "Flacone Kismet Angel EDP di Maison Alhambra",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.79015.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Maison-Alhambra/Kismet-Angel-79015.html",
+    "idFragrantica": 79015
+  },
+  "maison-alhambra-tabac": {
+    "file": "profumi/maison-alhambra-tabac.webp",
+    "alt": "Flacone Tabac EDP di Maison Alhambra",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.95637.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Maison-Alhambra/Tabac-95637.html",
+    "idFragrantica": 95637
+  },
+  "kayali-vanilla-28": {
+    "file": "profumi/kayali-vanilla-28.webp",
+    "alt": "Flacone Vanilla | 28 EDP di Kayali",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.52616.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Kayali-Fragrances/Vanilla-28-52616.html",
+    "idFragrantica": 52616
+  },
+  "kayali-yum-pistachio-gelato-33": {
+    "file": "profumi/kayali-yum-pistachio-gelato-33.webp",
+    "alt": "Flacone Yum Pistachio Gelato | 33 EDP di Kayali",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.79846.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Kayali-Fragrances/Yum-Pistachio-Gelato-33-79846.html",
+    "idFragrantica": 79846
+  },
+  "kayali-yum-boujee-marshmallow-81": {
+    "file": "profumi/kayali-yum-boujee-marshmallow-81.webp",
+    "alt": "Flacone Yum Boujee Marshmallow | 81 EDP di Kayali",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.99254.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Kayali-Fragrances/Yum-Boujee-Marshmallow-81-99254.html",
+    "idFragrantica": 99254
+  },
+  "kayali-vanilla-candy-rock-sugar-42": {
+    "file": "profumi/kayali-vanilla-candy-rock-sugar-42.webp",
+    "alt": "Flacone Vanilla Candy Rock Sugar | 42 EDP di Kayali",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.92258.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Kayali-Fragrances/Vanilla-Candy-Rock-Sugar-42-92258.html",
+    "idFragrantica": 92258
+  },
+  "kayali-eden-juicy-apple-01": {
+    "file": "profumi/kayali-eden-juicy-apple-01.webp",
+    "alt": "Flacone Eden Juicy Apple | 01 EDP di Kayali",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.70875.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Kayali-Fragrances/Eden-Juicy-Apple-01-Eau-De-Parfum-70875.html",
+    "idFragrantica": 70875
+  },
+  "kayali-lovefest-burning-cherry-48": {
+    "file": "profumi/kayali-lovefest-burning-cherry-48.webp",
+    "alt": "Flacone Lovefest Burning Cherry | 48 EDP di Kayali",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.75661.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Kayali-Fragrances/Lovefest-Burning-Cherry-48-Eau-de-Parfum-75661.html",
+    "idFragrantica": 75661
+  },
+  "phlur-missing-person": {
+    "file": "profumi/phlur-missing-person.webp",
+    "alt": "Flacone Missing Person di Phlur",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.72665.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Phlur/Missing-Person-72665.html",
+    "idFragrantica": 72665
+  },
+  "phlur-father-figure": {
+    "file": "profumi/phlur-father-figure.webp",
+    "alt": "Flacone Father Figure di Phlur",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.83775.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Phlur/Father-Figure-83775.html",
+    "idFragrantica": 83775
+  },
+  "phlur-vanilla-skin": {
+    "file": "profumi/phlur-vanilla-skin.webp",
+    "alt": "Flacone Vanilla Skin di Phlur",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.95817.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Phlur/Vanilla-Skin-95817.html",
+    "idFragrantica": 95817
+  },
+  "glossier-you": {
+    "file": "profumi/glossier-you.webp",
+    "alt": "Flacone You di Glossier",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.46885.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Glossier/You-46885.html",
+    "idFragrantica": 46885
+  },
+  "glossier-you-doux": {
+    "file": "profumi/glossier-you-doux.webp",
+    "alt": "Flacone You Doux di Glossier",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.97605.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Glossier/You-Doux-97605.html",
+    "idFragrantica": 97605
+  },
+  "juliette-has-a-gun-vanilla-vibes": {
+    "file": "profumi/juliette-has-a-gun-vanilla-vibes.webp",
+    "alt": "Flacone Vanilla Vibes di Juliette Has a Gun",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.54878.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Juliette-Has-A-Gun/Vanilla-Vibes-54878.html",
+    "idFragrantica": 54878
+  },
+  "juliette-has-a-gun-pear-inc": {
+    "file": "profumi/juliette-has-a-gun-pear-inc.webp",
+    "alt": "Flacone Pear Inc di Juliette Has a Gun",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.66120.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Juliette-Has-A-Gun/Pear-Inc-66120.html",
+    "idFragrantica": 66120
+  },
+  "juliette-has-a-gun-lady-vengeance": {
+    "file": "profumi/juliette-has-a-gun-lady-vengeance.webp",
+    "alt": "Flacone Lady Vengeance di Juliette Has a Gun",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.1715.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Juliette-Has-A-Gun/Lady-Vengeance-1715.html",
+    "idFragrantica": 1715
+  },
+  "juliette-has-a-gun-mmmm": {
+    "file": "profumi/juliette-has-a-gun-mmmm.webp",
+    "alt": "Flacone Mmmm... di Juliette Has a Gun",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.40461.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Juliette-Has-A-Gun/Mmmm-40461.html",
+    "idFragrantica": 40461
+  },
+  "hanae-mori-butterfly": {
+    "file": "profumi/hanae-mori-butterfly.webp",
+    "alt": "Flacone Butterfly EDP di Hanae Mori",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.1577.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Hanae-Mori/Butterfly-Hanae-Mori-1577.html",
+    "idFragrantica": 1577
+  },
+  "kenzo-flower-by-kenzo": {
+    "file": "profumi/kenzo-flower-by-kenzo.webp",
+    "alt": "Flacone Flower by Kenzo EDT di Kenzo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.72.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Kenzo/Flower-by-Kenzo-72.html",
+    "idFragrantica": 72
+  },
+  "kenzo-jungle-lelephant": {
+    "file": "profumi/kenzo-jungle-lelephant.webp",
+    "alt": "Flacone Jungle L'Éléphant EDP di Kenzo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.70.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Kenzo/Kenzo-Jungle-L-Elephant-70.html",
+    "idFragrantica": 70
+  },
+  "kenzo-homme": {
+    "file": "profumi/kenzo-homme.webp",
+    "alt": "Flacone Homme EDP di Kenzo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.73225.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Kenzo/Kenzo-Homme-Eau-de-Parfum-73225.html",
+    "idFragrantica": 73225
+  },
+  "kenzo-amour": {
+    "file": "profumi/kenzo-amour.webp",
+    "alt": "Flacone Amour EDT di Kenzo",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.664.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Kenzo/Kenzo-Amour-664.html",
+    "idFragrantica": 664
+  },
+  "sol-de-janeiro-cheirosa-68": {
+    "file": "profumi/sol-de-janeiro-cheirosa-68.webp",
+    "alt": "Flacone Cheirosa '68 Body Mist di Sol de Janeiro",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.73990.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Sol-de-Janeiro/Cheirosa-68-73990.html",
+    "idFragrantica": 73990
+  },
+  "sol-de-janeiro-cheirosa-71": {
+    "file": "profumi/sol-de-janeiro-cheirosa-71.webp",
+    "alt": "Flacone Cheirosa '71 Body Mist di Sol de Janeiro",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.63079.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Sol-de-Janeiro/Cheirosa-71-63079.html",
+    "idFragrantica": 63079
+  },
+  "acqua-di-parma-blu-mediterraneo-fico-di-amalfi": {
+    "file": "profumi/acqua-di-parma-blu-mediterraneo-fico-di-amalfi.webp",
+    "alt": "Flacone Blu Mediterraneo Fico di Amalfi di Acqua di Parma",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.1687.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Acqua-di-Parma/Acqua-di-Parma-Blu-Mediterraneo-Fico-di-Amalfi-1687.html",
+    "idFragrantica": 1687
+  },
+  "acqua-di-parma-colonia-intensa": {
+    "file": "profumi/acqua-di-parma-colonia-intensa.webp",
+    "alt": "Flacone Colonia Intensa di Acqua di Parma",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.1684.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Acqua-di-Parma/Colonia-Intensa-1684.html",
+    "idFragrantica": 1684
+  },
+  "acqua-di-parma-blu-mediterraneo-arancia-di-capri": {
+    "file": "profumi/acqua-di-parma-blu-mediterraneo-arancia-di-capri.webp",
+    "alt": "Flacone Blu Mediterraneo Arancia di Capri di Acqua di Parma",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.1685.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Acqua-di-Parma/Acqua-di-Parma-Blu-Mediterraneo-Arancia-di-Capri-1685.html",
+    "idFragrantica": 1685
+  },
+  "acqua-di-parma-quercia": {
+    "file": "profumi/acqua-di-parma-quercia.webp",
+    "alt": "Flacone Quercia di Acqua di Parma",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.56001.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Acqua-di-Parma/Quercia-Eau-de-Parfum-56001.html",
+    "idFragrantica": 56001
+  },
+  "acqua-di-parma-essenza-di-colonia": {
+    "file": "profumi/acqua-di-parma-essenza-di-colonia.webp",
+    "alt": "Flacone Essenza di Colonia di Acqua di Parma",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.9829.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Acqua-di-Parma/Essenza-di-Colonia-9829.html",
+    "idFragrantica": 9829
+  },
+  "essential-parfums-bois-imperial": {
+    "file": "profumi/essential-parfums-bois-imperial.webp",
+    "alt": "Flacone Bois Impérial di Essential Parfums",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.64338.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Essential-Parfums/Bois-Imperial-64338.html",
+    "idFragrantica": 64338
+  },
+  "sospiro-vibrato": {
+    "file": "profumi/sospiro-vibrato.webp",
+    "alt": "Flacone Vibrato di Sospiro",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.75930.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Sospiro-Perfumes/Vibrato-75930.html",
+    "idFragrantica": 75930
+  },
+  "matiere-premiere-crystal-saffron": {
+    "file": "profumi/matiere-premiere-crystal-saffron.webp",
+    "alt": "Flacone Crystal Saffron di Matiere Premiere",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.76131.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Matiere-Premiere/Crystal-Saffron-76131.html",
+    "idFragrantica": 76131
+  },
+  "prada-luna-rossa-black": {
+    "file": "profumi/prada-luna-rossa-black.webp",
+    "alt": "Flacone Luna Rossa Black EDP di Prada",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.48682.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Prada/Luna-Rossa-Black-48682.html",
+    "idFragrantica": 48682
+  },
+  "penhaligons-blenheim-bouquet": {
+    "file": "profumi/penhaligons-blenheim-bouquet.webp",
+    "alt": "Flacone Blenheim Bouquet di Penhaligon's",
+    "fonte": "Fragrantica",
+    "fonteUrl": "https://fimgs.net/mdimg/perfume/o.3940.jpg",
+    "scheda": "https://www.fragrantica.it/perfume/Penhaligon-s/Blenheim-Bouquet-3940.html",
+    "idFragrantica": 3940
+  }
+}

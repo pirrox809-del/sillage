@@ -1,0 +1,4942 @@
+[
+  {
+    "id": "hugo-boss-boss-bottled",
+    "nome": "Boss Bottled EDT",
+    "brand": "Hugo Boss",
+    "tipo": "Designer",
+    "anno": 1998,
+    "naso": "Annick Menardo e Christian Dussoulier",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Speziata",
+    "sottofamiglia": "Speziata Legnosa Fruttata Vanigliata",
+    "descrizione": "Dall'apertura di mela, prugna e bergamotto al cuore di cannella, mogano e garofano, fino a vaniglia, sandalo e legno di cedro. Una firma speziata calda e avvolgente. Il legno dà struttura e profondità. Ideale quando scende la temperatura, pensata per lui.",
+    "testa": [
+      "Mela",
+      "Prugna",
+      "Bergamotto",
+      "Limone",
+      "Muschio di quercia",
+      "Geranio"
+    ],
+    "cuore": [
+      "Cannella",
+      "Mogano",
+      "Garofano"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Sandalo",
+      "Legno di cedro",
+      "Vetiver",
+      "Olivo"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Fruttato",
+        87
+      ],
+      [
+        "Vanigliato",
+        76
+      ],
+      [
+        "Speziato",
+        76
+      ],
+      [
+        "Cannella",
+        67
+      ],
+      [
+        "Aromatico",
+        63
+      ]
+    ],
+    "p100": 80,
+    "stag": [
+      47,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      35,
+      75
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Marcata",
+    "vers": 3,
+    "qp": 4.3,
+    "voto": 4.1,
+    "pop": 93,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "hugo-boss-boss-bottled-absolu",
+    "nome": "Boss Bottled Absolu EDP",
+    "brand": "Hugo Boss",
+    "tipo": "Designer",
+    "anno": 2024,
+    "naso": "Annick Menardo e Suzy Le Helley",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Ambrata Resinosa Speziata",
+    "descrizione": "Si apre su incenso e cuoio, evolve su patchouli e mirra e si chiude su legno di cedro e davana. L'ambra avvolge la pelle con calore. Una firma legnosa avvolgente e sofisticata, ideale in ufficio e fuori: declinata al maschile con carattere.",
+    "testa": [
+      "Incenso",
+      "Cuoio"
+    ],
+    "cuore": [
+      "Patchouli",
+      "Mirra"
+    ],
+    "fondo": [
+      "Legno di cedro",
+      "Davana"
+    ],
+    "accordi": [
+      [
+        "Ambrato",
+        95
+      ],
+      [
+        "Resinoso",
+        78
+      ],
+      [
+        "Legnoso",
+        78
+      ],
+      [
+        "Speziato",
+        78
+      ],
+      [
+        "Affumicato",
+        71
+      ],
+      [
+        "Patchouli",
+        67
+      ]
+    ],
+    "p100": 95,
+    "stag": [
+      54,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      41,
+      73
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.9,
+    "qp": 4.6,
+    "voto": 4.5,
+    "pop": 94,
+    "occasioni": [
+      "Sera/Eventi",
+      "Cerimonia",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia",
+      "fumo"
+    ]
+  },
+  {
+    "id": "hugo-boss-boss-bottled-elixir",
+    "nome": "Boss Bottled Elixir",
+    "brand": "Hugo Boss",
+    "tipo": "Designer",
+    "anno": 2023,
+    "naso": "Annick Menardo e Suzy Le Helley",
+    "genere": "Maschile",
+    "conc": "Parfum",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Legnosa Speziata Aromatica",
+    "descrizione": "Apre su incenso e cardamomo, con patchouli e vetiver nel cuore e labdano e legno di cedro nel fondo. Una firma ambrata avvolgente e magnetica, perfetta per le serate importanti: pensata per lui.",
+    "testa": [
+      "Incenso",
+      "Cardamomo"
+    ],
+    "cuore": [
+      "Patchouli",
+      "Vetiver"
+    ],
+    "fondo": [
+      "Labdano",
+      "Legno di cedro"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Ambrato",
+        91
+      ],
+      [
+        "Speziato",
+        79
+      ],
+      [
+        "Aromatico",
+        61
+      ],
+      [
+        "Patchouli",
+        59
+      ],
+      [
+        "Terroso",
+        52
+      ]
+    ],
+    "p100": 120,
+    "stag": [
+      37,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      30,
+      78
+    ],
+    "long": [
+      10,
+      13
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.2,
+    "voto": 4.3,
+    "pop": 90,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "hugo-boss-boss-the-scent",
+    "nome": "Boss The Scent EDT",
+    "brand": "Hugo Boss",
+    "tipo": "Designer",
+    "anno": 2015,
+    "naso": "Bruno Jovanovic e Pascal Gaurin",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Speziata",
+    "sottofamiglia": "Speziata Agrumata Cuoiata Lavandata",
+    "descrizione": "Testa di zenzero, mandarino e bergamotto, cuore di maninka e lavanda, fondo di cuoio e note legnose. Le spezie accendono il carattere. Una firma speziata avvolgente e decisa, ideale quando scende la temperatura: dal carattere deciso.",
+    "testa": [
+      "Zenzero",
+      "Mandarino",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Maninka",
+      "Lavanda"
+    ],
+    "fondo": [
+      "Cuoio",
+      "Note legnose"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Agrumato",
+        93
+      ],
+      [
+        "Cuoiato",
+        82
+      ],
+      [
+        "Lavanda",
+        74
+      ],
+      [
+        "Legnoso",
+        67
+      ],
+      [
+        "Fruttato",
+        65
+      ]
+    ],
+    "p100": 80,
+    "stag": [
+      66,
+      34,
+      96,
+      98
+    ],
+    "gn": [
+      47,
+      67
+    ],
+    "long": [
+      6,
+      8
+    ],
+    "scia": "Marcata",
+    "vers": 3.3,
+    "qp": 4.1,
+    "voto": 3.8,
+    "pop": 85,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "hugo-boss-deep-red",
+    "nome": "Deep Red EDT",
+    "brand": "Hugo Boss",
+    "tipo": "Designer",
+    "anno": 2001,
+    "naso": "Alain Astori e Beatrice Piquet",
+    "genere": "Femminile",
+    "conc": "EDT",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Agrumata Fruttata Legnosa",
+    "descrizione": "Si apre su arancia rossa, ribes nero e clementina, evolve su zenzero, fiore di zenzero e tuberosa e si chiude su vaniglia, sandalo e muschio. Una firma ambrata magnetica e sensuale, da riservare ai momenti speciali: pensata per lei.",
+    "testa": [
+      "Arancia rossa",
+      "Ribes nero",
+      "Clementina",
+      "Mandarino",
+      "Pera"
+    ],
+    "cuore": [
+      "Zenzero",
+      "Fiore di zenzero",
+      "Tuberosa",
+      "Fresia",
+      "Seme di ibisco"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Sandalo",
+      "Muschio",
+      "Cedro della California"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Fruttato",
+        83
+      ],
+      [
+        "Legnoso",
+        73
+      ],
+      [
+        "Vanigliato",
+        64
+      ],
+      [
+        "Talcato",
+        62
+      ],
+      [
+        "Speziato",
+        62
+      ]
+    ],
+    "p100": 80,
+    "stag": [
+      60,
+      26,
+      89,
+      98
+    ],
+    "gn": [
+      41,
+      70
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Marcata",
+    "vers": 3.2,
+    "qp": 4.2,
+    "voto": 4,
+    "pop": 89,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "calvin-klein-euphoria",
+    "nome": "Euphoria EDP",
+    "brand": "Calvin Klein",
+    "tipo": "Designer",
+    "anno": 2005,
+    "naso": "Dominique Ropion, Carlos Benaïm e Loc Dong",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Legnosa Dolce Talcata",
+    "descrizione": "Melograno, cachi e accordo verde: poi orchidea nera, loto e champaca, quindi mogano, ambra e violetta nera. Il legno dà struttura e profondità. Una firma floreale luminosa e elegante, perfetta per un appuntamento: pensata per lei.",
+    "testa": [
+      "Melograno",
+      "Cachi",
+      "Accordo verde"
+    ],
+    "cuore": [
+      "Orchidea nera",
+      "Loto",
+      "Champaca"
+    ],
+    "fondo": [
+      "Mogano",
+      "Ambra",
+      "Violetta nera",
+      "Panna montata"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Floreale",
+        78
+      ],
+      [
+        "Dolce",
+        61
+      ],
+      [
+        "Talcato",
+        58
+      ],
+      [
+        "Ambrato",
+        56
+      ],
+      [
+        "Fruttato",
+        55
+      ]
+    ],
+    "p100": 60,
+    "stag": [
+      78,
+      46,
+      85,
+      80
+    ],
+    "gn": [
+      72,
+      33
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 3.8,
+    "qp": 4.1,
+    "voto": 3.8,
+    "pop": 92,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce"
+    ]
+  },
+  {
+    "id": "calvin-klein-obsession",
+    "nome": "Obsession EDP",
+    "brand": "Calvin Klein",
+    "tipo": "Designer",
+    "anno": 1985,
+    "naso": "Jean Guichard",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Speziata Legnosa Talcata",
+    "descrizione": "Si apre su vaniglia, basilico e bergamotto, evolve su spezie, sandalo e coriandolo e si chiude su ambra, incenso e vaniglia. Una firma ambrata sensuale e calda. L'ambra avvolge la pelle con calore. Un abbraccio che resta sulla pelle, pensata per lei.",
+    "testa": [
+      "Vaniglia",
+      "Basilico",
+      "Bergamotto",
+      "Mandarino",
+      "Note verdi",
+      "Pesca"
+    ],
+    "cuore": [
+      "Spezie",
+      "Sandalo",
+      "Coriandolo",
+      "Muschio di quercia",
+      "Legno di cedro",
+      "Fiore d'arancio"
+    ],
+    "fondo": [
+      "Ambra",
+      "Incenso",
+      "Vaniglia",
+      "Zibetto",
+      "Muschio",
+      "Vetiver"
+    ],
+    "accordi": [
+      [
+        "Ambrato",
+        95
+      ],
+      [
+        "Speziato",
+        80
+      ],
+      [
+        "Legnoso",
+        78
+      ],
+      [
+        "Talcato",
+        73
+      ],
+      [
+        "Aromatico",
+        64
+      ],
+      [
+        "Muschiato",
+        62
+      ]
+    ],
+    "p100": 60,
+    "stag": [
+      40,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      30,
+      78
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4,
+    "voto": 3.7,
+    "pop": 88,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "calvin-klein-ck-one-shock-for-him",
+    "nome": "CK One Shock For Him EDT",
+    "brand": "Calvin Klein",
+    "tipo": "Designer",
+    "anno": 2011,
+    "naso": "Ann Gottlieb e IFF",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Tabaccata Speziata Dolce",
+    "descrizione": "Dall'apertura di lavanda, clementina e cetriolo al cuore di cardamomo, pepe e basilico, fino a tabacco, ambra e patchouli. Il tabacco scalda il fondo. Una firma ambrata opulenta e sensuale, perfetta per le serate importanti: declinata al maschile con carattere.",
+    "testa": [
+      "Lavanda",
+      "Clementina",
+      "Cetriolo"
+    ],
+    "cuore": [
+      "Cardamomo",
+      "Pepe",
+      "Basilico",
+      "Osmanto"
+    ],
+    "fondo": [
+      "Tabacco",
+      "Ambra",
+      "Patchouli",
+      "Note boschive",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Tabacco",
+        95
+      ],
+      [
+        "Speziato",
+        84
+      ],
+      [
+        "Ambrato",
+        78
+      ],
+      [
+        "Dolce",
+        75
+      ],
+      [
+        "Aromatico",
+        67
+      ],
+      [
+        "Legnoso",
+        67
+      ]
+    ],
+    "p100": 44,
+    "stag": [
+      35,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      25,
+      87
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.2,
+    "voto": 4,
+    "pop": 89,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "calvin-klein-eternity",
+    "nome": "Eternity EDP",
+    "brand": "Calvin Klein",
+    "tipo": "Designer",
+    "anno": 1988,
+    "naso": "Sophia Grojsman",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Verde Aromatica Speziata",
+    "descrizione": "Apre su note verdi, fresia e salvia, con garofano, giglio e mughetto nel cuore e muschio, eliotropio e sandalo nel fondo. Il cuore floreale è il vero protagonista. Una firma floreale romantica e luminosa, perfetta per un appuntamento: pensata per lei.",
+    "testa": [
+      "Note verdi",
+      "Fresia",
+      "Salvia",
+      "Agrumi",
+      "Mandarino"
+    ],
+    "cuore": [
+      "Garofano",
+      "Giglio",
+      "Mughetto",
+      "Narciso",
+      "Calendula",
+      "Violetta"
+    ],
+    "fondo": [
+      "Muschio",
+      "Eliotropio",
+      "Sandalo",
+      "Ambra",
+      "Patchouli"
+    ],
+    "accordi": [
+      [
+        "Floreale",
+        95
+      ],
+      [
+        "Floreale bianco",
+        80
+      ],
+      [
+        "Verde",
+        72
+      ],
+      [
+        "Aromatico",
+        65
+      ],
+      [
+        "Speziato",
+        62
+      ],
+      [
+        "Talcato",
+        58
+      ]
+    ],
+    "p100": 60,
+    "stag": [
+      95,
+      85,
+      66,
+      47
+    ],
+    "gn": [
+      80,
+      27
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.1,
+    "qp": 3.9,
+    "voto": 3.6,
+    "pop": 86,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "nuca",
+      "dietro_orecchie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "calvin-klein-ck-be",
+    "nome": "CK be EDT",
+    "brand": "Calvin Klein",
+    "tipo": "Designer",
+    "anno": 1996,
+    "naso": "René Morgenthaler",
+    "genere": "Unisex",
+    "conc": "EDT",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Verde Aromatica Talcata",
+    "descrizione": "Testa di lavanda, note verdi e bergamotto, cuore di erba verde, gelsomino e pesca, fondo di muschio, sandalo e legno di cedro. Una firma legnosa avvolgente e morbida. Il taglio aromatico la rende pulita e portabile. Un passepartout dalle grandi occasioni, senza confini di genere.",
+    "testa": [
+      "Lavanda",
+      "Note verdi",
+      "Bergamotto",
+      "Menta",
+      "Ginepro",
+      "Mandarino"
+    ],
+    "cuore": [
+      "Erba verde",
+      "Gelsomino",
+      "Pesca",
+      "Fresia",
+      "Magnolia",
+      "Orchidea"
+    ],
+    "fondo": [
+      "Muschio",
+      "Sandalo",
+      "Legno di cedro",
+      "Vaniglia",
+      "Ambra",
+      "Opoponax"
+    ],
+    "accordi": [
+      [
+        "Verde",
+        95
+      ],
+      [
+        "Aromatico",
+        77
+      ],
+      [
+        "Legnoso",
+        73
+      ],
+      [
+        "Talcato",
+        69
+      ],
+      [
+        "Speziato",
+        69
+      ],
+      [
+        "Lavanda",
+        68
+      ]
+    ],
+    "p100": 44,
+    "stag": [
+      83,
+      65,
+      84,
+      79
+    ],
+    "gn": [
+      68,
+      42
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Moderata",
+    "vers": 3.9,
+    "qp": 4.1,
+    "voto": 3.8,
+    "pop": 87,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "carolina-herrera-good-girl",
+    "nome": "Good Girl EDP",
+    "brand": "Carolina Herrera",
+    "tipo": "Designer",
+    "anno": 2016,
+    "naso": "Louise Turner e Quentin Bisch",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Dolce Floreale Vanigliata",
+    "descrizione": "Dall'apertura di mandorla, caffè e bergamotto al cuore di tuberosa, gelsomino sambac e fiore d'arancio, fino a fava tonka, cacao e vaniglia. Il tocco dolce la rende immediata. Una firma ambrata avvolgente e magnetica, ideale quando vuoi farti ricordare: luminosa e femminile.",
+    "testa": [
+      "Mandorla",
+      "Caffè",
+      "Bergamotto",
+      "Limone"
+    ],
+    "cuore": [
+      "Tuberosa",
+      "Gelsomino sambac",
+      "Fiore d'arancio",
+      "Rosa bulgara",
+      "Iris"
+    ],
+    "fondo": [
+      "Fava tonka",
+      "Cacao",
+      "Vaniglia",
+      "Pralina",
+      "Sandalo",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Dolce",
+        95
+      ],
+      [
+        "Floreale bianco",
+        94
+      ],
+      [
+        "Vanigliato",
+        88
+      ],
+      [
+        "Speziato",
+        88
+      ],
+      [
+        "Ambrato",
+        67
+      ],
+      [
+        "Cioccolato",
+        65
+      ]
+    ],
+    "p100": 115,
+    "stag": [
+      34,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      22,
+      92
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.9,
+    "voto": 4,
+    "pop": 94,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "carolina-herrera-very-good-girl",
+    "nome": "Very Good Girl EDP",
+    "brand": "Carolina Herrera",
+    "tipo": "Designer",
+    "anno": 2021,
+    "naso": "Quentin Bisch, Louise Turner e Shyamala Maisondieu",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Fruttata Rosa Fresca",
+    "descrizione": "Litchi e ribes rosso su rosa, con vaniglia e vetiver. Il tocco fruttato la rende immediata e solare. Una firma floreale romantica e luminosa, perfetta per un appuntamento: pensata per lei.",
+    "testa": [
+      "Litchi",
+      "Ribes rosso"
+    ],
+    "cuore": [
+      "Rosa"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Vetiver"
+    ],
+    "accordi": [
+      [
+        "Fruttato",
+        95
+      ],
+      [
+        "Rosa",
+        67
+      ],
+      [
+        "Fresco",
+        65
+      ],
+      [
+        "Vanigliato",
+        59
+      ],
+      [
+        "Tropicale",
+        58
+      ],
+      [
+        "Speziato",
+        55
+      ]
+    ],
+    "p100": 115,
+    "stag": [
+      98,
+      90,
+      66,
+      46
+    ],
+    "gn": [
+      77,
+      32
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.1,
+    "qp": 3.9,
+    "voto": 4,
+    "pop": 89,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "nuca",
+      "dietro_orecchie"
+    ],
+    "flags": [
+      "dolce"
+    ]
+  },
+  {
+    "id": "carolina-herrera-good-girl-blush",
+    "nome": "Good Girl Blush EDP",
+    "brand": "Carolina Herrera",
+    "tipo": "Designer",
+    "anno": 2023,
+    "naso": "Quentin Bisch, Shyamala Maisondieu e Christophe Raynaud",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Vanigliata Fresca Agrumata",
+    "descrizione": "Bergamotto e mandorla amara: poi peonia e ylang ylang, quindi vaniglia e cumarina. Una firma floreale raffinata e delicata, delicata ma difficile da dimenticare: dichiaratamente femminile.",
+    "testa": [
+      "Bergamotto",
+      "Mandorla amara"
+    ],
+    "cuore": [
+      "Peonia",
+      "Ylang ylang"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Cumarina"
+    ],
+    "accordi": [
+      [
+        "Floreale",
+        95
+      ],
+      [
+        "Vanigliato",
+        84
+      ],
+      [
+        "Fresco",
+        73
+      ],
+      [
+        "Agrumato",
+        70
+      ],
+      [
+        "Dolce",
+        68
+      ],
+      [
+        "Rosa",
+        57
+      ]
+    ],
+    "p100": 115,
+    "stag": [
+      98,
+      89,
+      68,
+      48
+    ],
+    "gn": [
+      85,
+      26
+    ],
+    "long": [
+      6,
+      8
+    ],
+    "scia": "Moderata",
+    "vers": 4.1,
+    "qp": 4,
+    "voto": 4.1,
+    "pop": 90,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "nuca",
+      "dietro_orecchie"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "carolina-herrera-bad-boy",
+    "nome": "Bad Boy EDT",
+    "brand": "Carolina Herrera",
+    "tipo": "Designer",
+    "anno": 2019,
+    "naso": "Quentin Bisch e Louise Turner",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Speziata Cioccolatata Aromatica",
+    "descrizione": "Pepe bianco, bergamotto e pepe rosa su legno di cedro e salvia sclarea, con fava tonka e cacao. Le spezie accendono il carattere. Una firma ambrata opulenta e magnetica, ideale quando vuoi farti ricordare: declinata al maschile con carattere.",
+    "testa": [
+      "Pepe bianco",
+      "Bergamotto",
+      "Pepe rosa"
+    ],
+    "cuore": [
+      "Legno di cedro",
+      "Salvia sclarea"
+    ],
+    "fondo": [
+      "Fava tonka",
+      "Cacao"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Cioccolato",
+        90
+      ],
+      [
+        "Aromatico",
+        77
+      ],
+      [
+        "Vanigliato",
+        73
+      ],
+      [
+        "Dolce",
+        71
+      ],
+      [
+        "Agrumato",
+        65
+      ]
+    ],
+    "p100": 100,
+    "stag": [
+      49,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      30,
+      84
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Marcata",
+    "vers": 3,
+    "qp": 3.7,
+    "voto": 3.7,
+    "pop": 85,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "carolina-herrera-ch-men",
+    "nome": "CH Men EDT",
+    "brand": "Carolina Herrera",
+    "tipo": "Designer",
+    "anno": 2009,
+    "naso": "Non dichiarato",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Cuoiata Vanigliata Dolce",
+    "descrizione": "Si apre su erba, bergamotto e pompelmo, evolve su note boschive, noce moscata e violetta e si chiude su zucchero, cuoio e vaniglia. Il cuoio le dà un'anima decisa. Una firma ambrata avvolgente e calda, un abbraccio che resta sulla pelle: pensata per lui.",
+    "testa": [
+      "Erba",
+      "Bergamotto",
+      "Pompelmo"
+    ],
+    "cuore": [
+      "Note boschive",
+      "Noce moscata",
+      "Violetta",
+      "Zafferano",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Zucchero",
+      "Cuoio",
+      "Vaniglia",
+      "Pelle scamosciata",
+      "Ambra",
+      "Legno di cashmir"
+    ],
+    "accordi": [
+      [
+        "Cuoiato",
+        95
+      ],
+      [
+        "Vanigliato",
+        82
+      ],
+      [
+        "Dolce",
+        82
+      ],
+      [
+        "Legnoso",
+        76
+      ],
+      [
+        "Talcato",
+        65
+      ],
+      [
+        "Verde",
+        59
+      ]
+    ],
+    "p100": 100,
+    "stag": [
+      48,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      34,
+      76
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Marcata",
+    "vers": 2.9,
+    "qp": 4.2,
+    "voto": 4.3,
+    "pop": 91,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "carolina-herrera-212-men",
+    "nome": "212 Men EDT",
+    "brand": "Carolina Herrera",
+    "tipo": "Designer",
+    "anno": 1999,
+    "naso": "Alberto Morillas, Rosendo Mateu e Ann Gottlieb",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Agrumata Verde Speziata",
+    "descrizione": "Apre su note verdi, pompelmo e spezie, con zenzero, violetta e gardenia nel cuore e muschio, sandalo e vetiver nel fondo. Una firma legnosa strutturata e calda, ideale in ufficio e fuori: declinata al maschile con carattere.",
+    "testa": [
+      "Note verdi",
+      "Pompelmo",
+      "Spezie",
+      "Bergamotto",
+      "Lavanda",
+      "Petitgrain"
+    ],
+    "cuore": [
+      "Zenzero",
+      "Violetta",
+      "Gardenia",
+      "Salvia",
+      "Pepe verde"
+    ],
+    "fondo": [
+      "Muschio",
+      "Sandalo",
+      "Vetiver",
+      "Incenso",
+      "Legno di guaiaco",
+      "Labdano"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Verde",
+        87
+      ],
+      [
+        "Speziato",
+        80
+      ],
+      [
+        "Aromatico",
+        74
+      ],
+      [
+        "Legnoso",
+        71
+      ],
+      [
+        "Talcato",
+        62
+      ]
+    ],
+    "p100": 100,
+    "stag": [
+      97,
+      86,
+      78,
+      67
+    ],
+    "gn": [
+      76,
+      38
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Moderata",
+    "vers": 4,
+    "qp": 4.1,
+    "voto": 4.2,
+    "pop": 92,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "carolina-herrera-ch-men-prive",
+    "nome": "CH Men Privé EDT",
+    "brand": "Carolina Herrera",
+    "tipo": "Designer",
+    "anno": 2015,
+    "naso": "Non dichiarato",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Cuoiata",
+    "sottofamiglia": "Cuoiata Speziata Aromatica Alcolica",
+    "descrizione": "Testa di whisky, pompelmo e pomelo, cuore di cardamomo, lavanda e salvia, fondo di cuoio, fava tonka e note legnose. Le spezie accendono il carattere. Una firma cuoiata avvolgente e audace, perfetta per l'autunno e l'inverno: dal carattere deciso.",
+    "testa": [
+      "Whisky",
+      "Pompelmo",
+      "Pomelo"
+    ],
+    "cuore": [
+      "Cardamomo",
+      "Lavanda",
+      "Salvia",
+      "Timo rosso"
+    ],
+    "fondo": [
+      "Cuoio",
+      "Fava tonka",
+      "Note legnose",
+      "Benzoino"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Aromatico",
+        87
+      ],
+      [
+        "Cuoiato",
+        86
+      ],
+      [
+        "Alcolico",
+        83
+      ],
+      [
+        "Legnoso",
+        82
+      ],
+      [
+        "Ambrato",
+        69
+      ]
+    ],
+    "p100": 100,
+    "stag": [
+      43,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      29,
+      82
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.2,
+    "voto": 4.3,
+    "pop": 90,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "azzaro-the-most-wanted",
+    "nome": "The Most Wanted EDP",
+    "brand": "Azzaro",
+    "tipo": "Designer",
+    "anno": 2021,
+    "naso": "Michel Girard, Nadège Le Garlantezec e Shyamala Maisondieu",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Speziata Dolce Legnosa",
+    "descrizione": "Testa di cardamomo, cuore di toffee, fondo di amberwood. Le spezie accendono il carattere. Una firma ambrata opulenta e avvolgente, da riservare ai momenti speciali: declinata al maschile con carattere.",
+    "testa": [
+      "Cardamomo"
+    ],
+    "cuore": [
+      "Toffee"
+    ],
+    "fondo": [
+      "Amberwood"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Dolce",
+        85
+      ],
+      [
+        "Ambrato",
+        78
+      ],
+      [
+        "Legnoso",
+        69
+      ],
+      [
+        "Caramello",
+        58
+      ],
+      [
+        "Aromatico",
+        56
+      ]
+    ],
+    "p100": 85,
+    "stag": [
+      35,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      26,
+      84
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.7,
+    "voto": 4.6,
+    "pop": 97,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "azzaro-the-most-wanted-parfum",
+    "nome": "The Most Wanted Parfum",
+    "brand": "Azzaro",
+    "tipo": "Designer",
+    "anno": 2022,
+    "naso": "Michel Girard, Nadège Le Garlantezec, Shyamala Maisondieu e Roxanne Kirkpatrick",
+    "genere": "Maschile",
+    "conc": "Parfum",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Vanigliata Speziata Talcata",
+    "descrizione": "Zenzero: poi note boschive, quindi vaniglia Bourbon. Una firma legnosa morbida e strutturata, ideale in ufficio e fuori: declinata al maschile con carattere.",
+    "testa": [
+      "Zenzero"
+    ],
+    "cuore": [
+      "Note boschive"
+    ],
+    "fondo": [
+      "Vaniglia Bourbon"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Legnoso",
+        75
+      ],
+      [
+        "Speziato",
+        62
+      ],
+      [
+        "Talcato",
+        51
+      ],
+      [
+        "Fresco",
+        51
+      ]
+    ],
+    "p100": 105,
+    "stag": [
+      65,
+      37,
+      98,
+      98
+    ],
+    "gn": [
+      57,
+      54
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 3,
+    "qp": 4.4,
+    "voto": 4.6,
+    "pop": 97,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "azzaro-wanted-by-night",
+    "nome": "Wanted by Night EDP",
+    "brand": "Azzaro",
+    "tipo": "Designer",
+    "anno": 2018,
+    "naso": "Quentin Bisch e Michel Girard",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Speziata",
+    "sottofamiglia": "Speziata Cannellata Fruttata Legnosa",
+    "descrizione": "Dall'apertura di cannella, mandarino e lavanda al cuore di note fruttate, incenso e cumino, fino a tabacco, vaniglia e legno di cedro. Una firma speziata sicura e decisa, perfetta per un appuntamento: dal carattere deciso.",
+    "testa": [
+      "Cannella",
+      "Mandarino",
+      "Lavanda",
+      "Limone"
+    ],
+    "cuore": [
+      "Note fruttate",
+      "Incenso",
+      "Cumino",
+      "Cedro rosso"
+    ],
+    "fondo": [
+      "Tabacco",
+      "Vaniglia",
+      "Legno di cedro",
+      "Cuoio",
+      "Benzoino",
+      "Iso e super"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Cannella",
+        88
+      ],
+      [
+        "Fruttato",
+        86
+      ],
+      [
+        "Legnoso",
+        79
+      ],
+      [
+        "Dolce",
+        78
+      ],
+      [
+        "Agrumato",
+        78
+      ]
+    ],
+    "p100": 85,
+    "stag": [
+      57,
+      16,
+      98,
+      98
+    ],
+    "gn": [
+      44,
+      68
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 3.1,
+    "qp": 4.5,
+    "voto": 4.3,
+    "pop": 92,
+    "occasioni": [
+      "Appuntamento",
+      "Sera/Eventi",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "azzaro-pour-homme",
+    "nome": "pour Homme EDT",
+    "brand": "Azzaro",
+    "tipo": "Designer",
+    "anno": 1978,
+    "naso": "Gerard Anthony e Richard Wirtz",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Legnosa Speziata Terrosa",
+    "descrizione": "Si apre su lavanda, limone e carvi, evolve su vetiver, legno di cedro e patchouli e si chiude su muschio di quercia, cuoio e ambra. Il taglio aromatico la rende pulita e portabile. Una firma aromatica portabile e pulita, ideale in ufficio: declinata al maschile con carattere.",
+    "testa": [
+      "Lavanda",
+      "Limone",
+      "Carvi",
+      "Basilico",
+      "Bergamotto",
+      "Salvia sclarea"
+    ],
+    "cuore": [
+      "Vetiver",
+      "Legno di cedro",
+      "Patchouli",
+      "Sandalo",
+      "Bacche di ginepro",
+      "Cardamomo"
+    ],
+    "fondo": [
+      "Muschio di quercia",
+      "Cuoio",
+      "Ambra",
+      "Muschio",
+      "Fava tonka"
+    ],
+    "accordi": [
+      [
+        "Aromatico",
+        95
+      ],
+      [
+        "Legnoso",
+        83
+      ],
+      [
+        "Speziato",
+        69
+      ],
+      [
+        "Terroso",
+        65
+      ],
+      [
+        "Lavanda",
+        62
+      ],
+      [
+        "Muschiato",
+        57
+      ]
+    ],
+    "p100": 75,
+    "stag": [
+      82,
+      63,
+      82,
+      73
+    ],
+    "gn": [
+      78,
+      27
+    ],
+    "long": [
+      6,
+      8
+    ],
+    "scia": "Marcata",
+    "vers": 4.4,
+    "qp": 4.1,
+    "voto": 3.9,
+    "pop": 88,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "azzaro-chrome",
+    "nome": "Chrome EDT",
+    "brand": "Azzaro",
+    "tipo": "Designer",
+    "anno": 1996,
+    "naso": "Gerard Haury",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Agrumata",
+    "sottofamiglia": "Agrumata Aromatica Legnosa Speziata",
+    "descrizione": "Apre su limone, rosmarino e bergamotto, con gelsomino, muschio di quercia e ciclamino nel cuore e muschio, muschio di quercia e legno di cedro nel fondo. Una firma agrumata solare e luminosa. L'apertura sferzante mette subito di buon umore. Il jolly per le giornate piene, dal carattere deciso.",
+    "testa": [
+      "Limone",
+      "Rosmarino",
+      "Bergamotto",
+      "Neroli",
+      "Ananas"
+    ],
+    "cuore": [
+      "Gelsomino",
+      "Muschio di quercia",
+      "Ciclamino",
+      "Coriandolo"
+    ],
+    "fondo": [
+      "Muschio",
+      "Muschio di quercia",
+      "Legno di cedro",
+      "Sandalo",
+      "Cardamomo",
+      "Legno di rosa Brasiliano"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Aromatico",
+        85
+      ],
+      [
+        "Legnoso",
+        70
+      ],
+      [
+        "Speziato",
+        66
+      ],
+      [
+        "Floreale bianco",
+        55
+      ],
+      [
+        "Fresco",
+        55
+      ]
+    ],
+    "p100": 75,
+    "stag": [
+      98,
+      98,
+      58,
+      29
+    ],
+    "gn": [
+      95,
+      20
+    ],
+    "long": [
+      3,
+      5
+    ],
+    "scia": "Intima",
+    "vers": 4.1,
+    "qp": 4.2,
+    "voto": 4,
+    "pop": 90,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Sport/Palestra",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "issey-miyake-leau-dissey-pour-homme",
+    "nome": "L'Eau d'Issey Pour Homme EDT",
+    "brand": "Issey Miyake",
+    "tipo": "Designer",
+    "anno": 1994,
+    "naso": "Jacques Cavallier Belletrud",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Agrumata Aromatica Speziata",
+    "descrizione": "Yuzu, limone e bergamotto su loto blu, mughetto e noce moscata, con vetiver di Tahiti, muschio e legno di cedro. Una firma legnosa sofisticata e calda, ideale in ufficio e fuori: declinata al maschile con carattere.",
+    "testa": [
+      "Yuzu",
+      "Limone",
+      "Bergamotto",
+      "Verbena odorosa",
+      "Mandarino",
+      "Cipresso"
+    ],
+    "cuore": [
+      "Loto blu",
+      "Mughetto",
+      "Noce moscata",
+      "Geranio Bourbon",
+      "Zafferano",
+      "Cannella di Ceylon"
+    ],
+    "fondo": [
+      "Vetiver di Tahiti",
+      "Muschio",
+      "Legno di cedro",
+      "Sandalo",
+      "Ambra",
+      "Tabacco"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Aromatico",
+        64
+      ],
+      [
+        "Speziato",
+        56
+      ],
+      [
+        "Legnoso",
+        53
+      ],
+      [
+        "Floreale",
+        52
+      ],
+      [
+        "Verde",
+        49
+      ]
+    ],
+    "p100": 75,
+    "stag": [
+      92,
+      82,
+      77,
+      67
+    ],
+    "gn": [
+      74,
+      38
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Moderata",
+    "vers": 4,
+    "qp": 4.4,
+    "voto": 4.2,
+    "pop": 95,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "issey-miyake-leau-dissey",
+    "nome": "L'Eau d'Issey EDT",
+    "brand": "Issey Miyake",
+    "tipo": "Designer",
+    "anno": 1992,
+    "naso": "Jacques Cavallier Belletrud",
+    "genere": "Femminile",
+    "conc": "EDT",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Fresca Ozonica Acquatica",
+    "descrizione": "Testa di loto, melone e fresia, cuore di mughetto, giglio e peonia d'acqua, fondo di muschio, tuberosa e osmanto. Una firma floreale elegante e delicata, delicata ma difficile da dimenticare: luminosa e femminile.",
+    "testa": [
+      "Loto",
+      "Melone",
+      "Fresia",
+      "Acqua di rose",
+      "Rosa",
+      "Calone"
+    ],
+    "cuore": [
+      "Mughetto",
+      "Giglio",
+      "Peonia d'acqua",
+      "Garofano"
+    ],
+    "fondo": [
+      "Muschio",
+      "Tuberosa",
+      "Osmanto",
+      "Legni esotici",
+      "Legno di cedro",
+      "Sandalo"
+    ],
+    "accordi": [
+      [
+        "Floreale",
+        95
+      ],
+      [
+        "Fresco",
+        75
+      ],
+      [
+        "Floreale bianco",
+        73
+      ],
+      [
+        "Ozonico",
+        63
+      ],
+      [
+        "Acquatico",
+        59
+      ],
+      [
+        "Rosa",
+        49
+      ]
+    ],
+    "p100": 75,
+    "stag": [
+      98,
+      98,
+      48,
+      18
+    ],
+    "gn": [
+      90,
+      20
+    ],
+    "long": [
+      3,
+      5
+    ],
+    "scia": "Intima",
+    "vers": 4.1,
+    "qp": 4.1,
+    "voto": 3.8,
+    "pop": 89,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": []
+  },
+  {
+    "id": "issey-miyake-le-sel-dissey",
+    "nome": "Le Sel d'Issey EDT",
+    "brand": "Issey Miyake",
+    "tipo": "Designer",
+    "anno": 2024,
+    "naso": "Quentin Bisch",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Acquatica",
+    "sottofamiglia": "Acquatica Legnosa Salata Aromatica",
+    "descrizione": "Sale marino e zenzero su alghe e vetiver, con legno di cedro e muschio di quercia. Una firma acquatica estiva e luminosa. La scia fresca è perfetta anche con il caldo. Perfetta con il caldo, declinata al maschile con carattere.",
+    "testa": [
+      "Sale marino",
+      "Zenzero"
+    ],
+    "cuore": [
+      "Alghe",
+      "Vetiver"
+    ],
+    "fondo": [
+      "Legno di cedro",
+      "Muschio di quercia"
+    ],
+    "accordi": [
+      [
+        "Acquatico",
+        95
+      ],
+      [
+        "Legnoso",
+        81
+      ],
+      [
+        "Salato",
+        76
+      ],
+      [
+        "Aromatico",
+        65
+      ],
+      [
+        "Terroso",
+        61
+      ],
+      [
+        "Speziato",
+        56
+      ]
+    ],
+    "p100": 75,
+    "stag": [
+      98,
+      98,
+      57,
+      28
+    ],
+    "gn": [
+      95,
+      20
+    ],
+    "long": [
+      4,
+      6
+    ],
+    "scia": "Intima",
+    "vers": 4.3,
+    "qp": 4.5,
+    "voto": 4.3,
+    "pop": 90,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Sport/Palestra",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": []
+  },
+  {
+    "id": "bulgari-man-terrae-essence",
+    "nome": "Man Terrae Essence EDP",
+    "brand": "Bulgari",
+    "tipo": "Designer",
+    "anno": 2021,
+    "naso": "Alberto Morillas",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Terrosa Agrumata Aromatica",
+    "descrizione": "Si apre su cedro e calamondino, evolve su vetiver e iris e si chiude su note terrose e storace. Una firma legnosa avvolgente e sofisticata. Il lato terroso le dà radici e carattere. Ideale in ufficio e fuori, pensata per lui.",
+    "testa": [
+      "Cedro",
+      "Calamondino"
+    ],
+    "cuore": [
+      "Vetiver",
+      "Iris"
+    ],
+    "fondo": [
+      "Note terrose",
+      "Storace"
+    ],
+    "accordi": [
+      [
+        "Terroso",
+        95
+      ],
+      [
+        "Agrumato",
+        73
+      ],
+      [
+        "Legnoso",
+        60
+      ],
+      [
+        "Aromatico",
+        53
+      ],
+      [
+        "Ambrato",
+        51
+      ],
+      [
+        "Iridato",
+        50
+      ]
+    ],
+    "p100": 100,
+    "stag": [
+      77,
+      62,
+      86,
+      82
+    ],
+    "gn": [
+      67,
+      41
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 3.7,
+    "qp": 3.8,
+    "voto": 3.9,
+    "pop": 82,
+    "occasioni": [
+      "Quotidiano",
+      "Cerimonia",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi"
+    ]
+  },
+  {
+    "id": "bulgari-omnia-crystalline",
+    "nome": "Omnia Crystalline EDT",
+    "brand": "Bulgari",
+    "tipo": "Designer",
+    "anno": 2005,
+    "naso": "Alberto Morillas",
+    "genere": "Femminile",
+    "conc": "EDT",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Legnosa Muschiata Verde",
+    "descrizione": "Bambù e pera: poi loto, tè e cassia, quindi muschio, legno di guaiaco e muschio di quercia. Una firma floreale elegante e luminosa. Il legno dà struttura e profondità. Perfetta per un appuntamento, luminosa e femminile.",
+    "testa": [
+      "Bambù",
+      "Pera"
+    ],
+    "cuore": [
+      "Loto",
+      "Tè",
+      "Cassia"
+    ],
+    "fondo": [
+      "Muschio",
+      "Legno di guaiaco",
+      "Muschio di quercia"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Floreale",
+        84
+      ],
+      [
+        "Muschiato",
+        83
+      ],
+      [
+        "Verde",
+        75
+      ],
+      [
+        "Acquatico",
+        75
+      ],
+      [
+        "Ozonico",
+        67
+      ]
+    ],
+    "p100": 85,
+    "stag": [
+      98,
+      98,
+      55,
+      27
+    ],
+    "gn": [
+      91,
+      20
+    ],
+    "long": [
+      4,
+      6
+    ],
+    "scia": "Intima",
+    "vers": 4.1,
+    "qp": 4.2,
+    "voto": 4,
+    "pop": 90,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": []
+  },
+  {
+    "id": "bulgari-aqva-amara",
+    "nome": "Aqva Amara EDT",
+    "brand": "Bulgari",
+    "tipo": "Designer",
+    "anno": 2014,
+    "naso": "Jacques Cavallier Belletrud",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Acquatica",
+    "sottofamiglia": "Acquatica Agrumata Fresca Ambrata",
+    "descrizione": "Mandarino di Sicilia: poi note acquatiche e neroli, quindi olibano e foglia di patchouli Indonesiano. L'apertura sferzante mette subito di buon umore. Una firma acquatica fresca e leggera, perfetta con il caldo: declinata al maschile con carattere.",
+    "testa": [
+      "Mandarino di Sicilia"
+    ],
+    "cuore": [
+      "Note acquatiche",
+      "Neroli"
+    ],
+    "fondo": [
+      "Olibano",
+      "Foglia di patchouli Indonesiano"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Acquatico",
+        67
+      ],
+      [
+        "Fresco",
+        58
+      ],
+      [
+        "Ambrato",
+        50
+      ],
+      [
+        "Patchouli",
+        48
+      ],
+      [
+        "Floreale bianco",
+        47
+      ]
+    ],
+    "p100": 85,
+    "stag": [
+      98,
+      98,
+      40,
+      10
+    ],
+    "gn": [
+      95,
+      20
+    ],
+    "long": [
+      3,
+      5
+    ],
+    "scia": "Intima",
+    "vers": 4.3,
+    "qp": 4.3,
+    "voto": 4.1,
+    "pop": 88,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Sport/Palestra",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "bulgari-aqva-pour-homme",
+    "nome": "Aqva Pour Homme EDT",
+    "brand": "Bulgari",
+    "tipo": "Designer",
+    "anno": 2005,
+    "naso": "Jacques Cavallier Belletrud",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Agrumata Acquatica Legnosa",
+    "descrizione": "Mandarino, arancia e petitgrain su alghe, lavanda e fiore di cotone, con cedro della Virginia, note boschive e patchouli. L'apertura sferzante mette subito di buon umore. Una firma aromatica brillante e dinamica, perfetta tutti i giorni: dal carattere deciso.",
+    "testa": [
+      "Mandarino",
+      "Arancia",
+      "Petitgrain"
+    ],
+    "cuore": [
+      "Alghe",
+      "Lavanda",
+      "Fiore di cotone"
+    ],
+    "fondo": [
+      "Cedro della Virginia",
+      "Note boschive",
+      "Patchouli",
+      "Salvia sclarea",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Acquatico",
+        89
+      ],
+      [
+        "Aromatico",
+        77
+      ],
+      [
+        "Legnoso",
+        72
+      ],
+      [
+        "Lavanda",
+        47
+      ],
+      [
+        "Speziato",
+        46
+      ]
+    ],
+    "p100": 85,
+    "stag": [
+      98,
+      98,
+      65,
+      40
+    ],
+    "gn": [
+      95,
+      20
+    ],
+    "long": [
+      4,
+      6
+    ],
+    "scia": "Intima",
+    "vers": 4.5,
+    "qp": 4.4,
+    "voto": 4.2,
+    "pop": 91,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio",
+      "Sport/Palestra"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "bulgari-tygar",
+    "nome": "Tygar EDP",
+    "brand": "Bulgari",
+    "tipo": "Designer",
+    "anno": 2016,
+    "naso": "Jacques Cavallier Belletrud",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Agrumata",
+    "sottofamiglia": "Agrumata Muschiata Ambrata Speziata",
+    "descrizione": "Pompelmo su zenzero e semi di ambretta (Malva muschiata), con Ambroxan, muschio e vetiver. L'apertura sferzante mette subito di buon umore. Una firma agrumata luminosa e rivitalizzante, da spruzzare quando serve una boccata d'aria: declinata al maschile con carattere.",
+    "testa": [
+      "Pompelmo"
+    ],
+    "cuore": [
+      "Zenzero",
+      "Semi di ambretta (Malva muschiata)"
+    ],
+    "fondo": [
+      "Ambroxan",
+      "Muschio",
+      "Vetiver",
+      "Patchouli"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Muschiato",
+        93
+      ],
+      [
+        "Ambrato",
+        85
+      ],
+      [
+        "Speziato",
+        68
+      ],
+      [
+        "Aromatico",
+        57
+      ],
+      [
+        "Legnoso",
+        49
+      ]
+    ],
+    "p100": 330,
+    "stag": [
+      97,
+      87,
+      71,
+      48
+    ],
+    "gn": [
+      87,
+      25
+    ],
+    "long": [
+      6,
+      8
+    ],
+    "scia": "Moderata",
+    "vers": 4.2,
+    "qp": 3.7,
+    "voto": 4.5,
+    "pop": 91,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Sport/Palestra",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "montblanc-individuel",
+    "nome": "Individuel EDT",
+    "brand": "Montblanc",
+    "tipo": "Designer",
+    "anno": 2003,
+    "naso": "Pierre Bourdon",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Dolce Fruttata Aromatica",
+    "descrizione": "Lavanda, cannella e ananas su fiore d'arancio, violetta e geranio, con lampone, vaniglia e sandalo. Il tocco dolce la rende immediata. Una firma legnosa strutturata e avvolgente, ideale in ufficio e fuori: dal carattere deciso.",
+    "testa": [
+      "Lavanda",
+      "Cannella",
+      "Ananas",
+      "Bacche di ginepro",
+      "Menta",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Fiore d'arancio",
+      "Violetta",
+      "Geranio",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Lampone",
+      "Vaniglia",
+      "Sandalo",
+      "Cioccolato fondente",
+      "Muschio",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Dolce",
+        95
+      ],
+      [
+        "Fruttato",
+        95
+      ],
+      [
+        "Aromatico",
+        91
+      ],
+      [
+        "Speziato",
+        76
+      ],
+      [
+        "Legnoso",
+        72
+      ],
+      [
+        "Talcato",
+        63
+      ]
+    ],
+    "p100": 75,
+    "stag": [
+      63,
+      27,
+      98,
+      98
+    ],
+    "gn": [
+      57,
+      48
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Marcata",
+    "vers": 3.4,
+    "qp": 4.2,
+    "voto": 4,
+    "pop": 89,
+    "occasioni": [
+      "Appuntamento",
+      "Sera/Eventi",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "dolce"
+    ]
+  },
+  {
+    "id": "montblanc-legend-spirit",
+    "nome": "Legend Spirit EDT",
+    "brand": "Montblanc",
+    "tipo": "Designer",
+    "anno": 2016,
+    "naso": "Olivier Cresp",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Agrumata Acquatica Muschiata",
+    "descrizione": "Testa di pompelmo, bergamotto e pepe rosa, cuore di note acquatiche, lavanda e cardamomo, fondo di muschio bianco, legni bianchi e legno di cashmere. L'apertura sferzante mette subito di buon umore. Una firma aromatica pulita e dinamica, il jolly del guardaroba: dal carattere deciso.",
+    "testa": [
+      "Pompelmo",
+      "Bergamotto",
+      "Pepe rosa"
+    ],
+    "cuore": [
+      "Note acquatiche",
+      "Lavanda",
+      "Cardamomo"
+    ],
+    "fondo": [
+      "Muschio bianco",
+      "Legni bianchi",
+      "Legno di cashmere",
+      "Muschio di quercia"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Acquatico",
+        70
+      ],
+      [
+        "Muschiato",
+        68
+      ],
+      [
+        "Speziato",
+        65
+      ],
+      [
+        "Aromatico",
+        64
+      ],
+      [
+        "Legnoso",
+        63
+      ]
+    ],
+    "p100": 75,
+    "stag": [
+      98,
+      98,
+      68,
+      45
+    ],
+    "gn": [
+      94,
+      20
+    ],
+    "long": [
+      4,
+      6
+    ],
+    "scia": "Intima",
+    "vers": 4.5,
+    "qp": 4.3,
+    "voto": 4.1,
+    "pop": 90,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio",
+      "Sport/Palestra"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "montblanc-legend",
+    "nome": "Legend EDT",
+    "brand": "Montblanc",
+    "tipo": "Designer",
+    "anno": 2011,
+    "naso": "Olivier Pescheux e Celine Perdriel",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Fruttata Dolce Lavandata",
+    "descrizione": "Si apre su lavanda, ananas e bergamotto, evolve su mela rossa, frutti essiccati e muschio di quercia e si chiude su fava tonka e sandalo. Il tocco fruttato la rende immediata e solare. Una firma aromatica fresca e dinamica, perfetta tutti i giorni: declinata al maschile con carattere.",
+    "testa": [
+      "Lavanda",
+      "Ananas",
+      "Bergamotto",
+      "Verbena odorosa"
+    ],
+    "cuore": [
+      "Mela rossa",
+      "Frutti essiccati",
+      "Muschio di quercia",
+      "Geranio",
+      "Cumarina",
+      "Rosa"
+    ],
+    "fondo": [
+      "Fava tonka",
+      "Sandalo"
+    ],
+    "accordi": [
+      [
+        "Fruttato",
+        95
+      ],
+      [
+        "Dolce",
+        88
+      ],
+      [
+        "Aromatico",
+        79
+      ],
+      [
+        "Lavanda",
+        71
+      ],
+      [
+        "Speziato",
+        69
+      ],
+      [
+        "Agrumato",
+        66
+      ]
+    ],
+    "p100": 75,
+    "stag": [
+      93,
+      79,
+      78,
+      64
+    ],
+    "gn": [
+      85,
+      24
+    ],
+    "long": [
+      4,
+      6
+    ],
+    "scia": "Moderata",
+    "vers": 4.5,
+    "qp": 4.2,
+    "voto": 4,
+    "pop": 89,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio",
+      "Sport/Palestra"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "montblanc-signature",
+    "nome": "Signature EDP",
+    "brand": "Montblanc",
+    "tipo": "Designer",
+    "anno": 2020,
+    "naso": "Guillaume Flavigny e Natalie Gracia-Cetto",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Vanigliata Agrumata Muschiata",
+    "descrizione": "Clementina: poi magnolia, ylang ylang e peonia, quindi vaniglia, muschio bianco e benzoino. Il fondo goloso allunga la scia. Una firma floreale luminosa e raffinata, perfetta per un appuntamento: dichiaratamente femminile.",
+    "testa": [
+      "Clementina"
+    ],
+    "cuore": [
+      "Magnolia",
+      "Ylang ylang",
+      "Peonia"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Muschio bianco",
+      "Benzoino"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Floreale",
+        87
+      ],
+      [
+        "Agrumato",
+        81
+      ],
+      [
+        "Muschiato",
+        80
+      ],
+      [
+        "Dolce",
+        76
+      ],
+      [
+        "Talcato",
+        73
+      ]
+    ],
+    "p100": 85,
+    "stag": [
+      92,
+      72,
+      75,
+      61
+    ],
+    "gn": [
+      78,
+      31
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.2,
+    "qp": 4.3,
+    "voto": 4.1,
+    "pop": 90,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "nuca",
+      "dietro_orecchie"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "macchia"
+    ]
+  },
+  {
+    "id": "jo-malone-london-myrrh-tonka",
+    "nome": "Myrrh & Tonka EDC",
+    "brand": "Jo Malone London",
+    "tipo": "Designer",
+    "anno": 2016,
+    "naso": "Mathilde Bijaoui",
+    "genere": "Unisex",
+    "conc": "EDC",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Dolce Aromatica",
+    "descrizione": "Apre su lavanda, con mirra nel cuore e fava tonka, vaniglia e mandorla nel fondo. Una firma ambrata sensuale e calda, da riservare ai momenti speciali: portabile da tutti.",
+    "testa": [
+      "Lavanda"
+    ],
+    "cuore": [
+      "Mirra"
+    ],
+    "fondo": [
+      "Fava tonka",
+      "Vaniglia",
+      "Mandorla"
+    ],
+    "accordi": [
+      [
+        "Ambrato",
+        95
+      ],
+      [
+        "Vanigliato",
+        92
+      ],
+      [
+        "Dolce",
+        77
+      ],
+      [
+        "Aromatico",
+        64
+      ],
+      [
+        "Speziato",
+        59
+      ],
+      [
+        "Resinoso",
+        57
+      ]
+    ],
+    "p100": 135,
+    "stag": [
+      38,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      22,
+      91
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Marcata",
+    "vers": 2.9,
+    "qp": 4.1,
+    "voto": 4.2,
+    "pop": 91,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "jo-malone-london-english-pear-freesia",
+    "nome": "English Pear & Freesia EDC",
+    "brand": "Jo Malone London",
+    "tipo": "Designer",
+    "anno": 2010,
+    "naso": "Christine Nagel",
+    "genere": "Femminile",
+    "conc": "EDC",
+    "famiglia": "Chypre",
+    "sottofamiglia": "Chypre Floreale Fruttata Rosa",
+    "descrizione": "Dall'apertura di pera e melone al cuore di fresia e rosa, fino a muschio, patchouli e rabarbaro. Una firma chypre signorile e decisa. Il cuore floreale è il vero protagonista. Perfetta per chi ama i classici, dichiaratamente femminile.",
+    "testa": [
+      "Pera",
+      "Melone"
+    ],
+    "cuore": [
+      "Fresia",
+      "Rosa"
+    ],
+    "fondo": [
+      "Muschio",
+      "Patchouli",
+      "Rabarbaro",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Floreale",
+        95
+      ],
+      [
+        "Fruttato",
+        84
+      ],
+      [
+        "Rosa",
+        69
+      ],
+      [
+        "Dolce",
+        68
+      ],
+      [
+        "Acquatico",
+        62
+      ],
+      [
+        "Muschiato",
+        58
+      ]
+    ],
+    "p100": 135,
+    "stag": [
+      92,
+      76,
+      75,
+      62
+    ],
+    "gn": [
+      72,
+      33
+    ],
+    "long": [
+      3,
+      5
+    ],
+    "scia": "Intima",
+    "vers": 4.2,
+    "qp": 3.8,
+    "voto": 3.8,
+    "pop": 88,
+    "occasioni": [
+      "Ufficio/Scuola",
+      "Quotidiano",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito"
+    ],
+    "flags": [
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "jo-malone-london-wood-sage-sea-salt",
+    "nome": "Wood Sage & Sea Salt EDC",
+    "brand": "Jo Malone London",
+    "tipo": "Designer",
+    "anno": 2014,
+    "naso": "Christine Nagel",
+    "genere": "Unisex",
+    "conc": "EDC",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Salata Acquatica Agrumata",
+    "descrizione": "Dall'apertura di sale marino e salvia al cuore di pompelmo e semi di ambretta (Malva muschiata), fino a alghe. Una firma aromatica pulita e portabile, da tenere a portata di mano: portabile da tutti.",
+    "testa": [
+      "Sale marino",
+      "Salvia"
+    ],
+    "cuore": [
+      "Pompelmo",
+      "Semi di ambretta (Malva muschiata)"
+    ],
+    "fondo": [
+      "Alghe"
+    ],
+    "accordi": [
+      [
+        "Aromatico",
+        95
+      ],
+      [
+        "Salato",
+        77
+      ],
+      [
+        "Acquatico",
+        76
+      ],
+      [
+        "Agrumato",
+        71
+      ],
+      [
+        "Muschiato",
+        69
+      ],
+      [
+        "Erbaceo",
+        67
+      ]
+    ],
+    "p100": 135,
+    "stag": [
+      98,
+      98,
+      55,
+      29
+    ],
+    "gn": [
+      95,
+      20
+    ],
+    "long": [
+      2,
+      4
+    ],
+    "scia": "Intima",
+    "vers": 4.3,
+    "qp": 4.1,
+    "voto": 4.2,
+    "pop": 94,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio",
+      "Sport/Palestra"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi"
+    ]
+  },
+  {
+    "id": "jo-malone-london-wild-bluebell",
+    "nome": "Wild Bluebell EDC",
+    "brand": "Jo Malone London",
+    "tipo": "Designer",
+    "anno": 2011,
+    "naso": "Christine Nagel",
+    "genere": "Femminile",
+    "conc": "EDC",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Talcata Muschiata Verde",
+    "descrizione": "Testa di goccia di rugiada, foglie verdi e campanula, cuore di cachi e pesca, fondo di muschio e note talcate. Una firma floreale luminosa e raffinata, delicata ma difficile da dimenticare: dichiaratamente femminile.",
+    "testa": [
+      "Goccia di rugiada",
+      "Foglie verdi",
+      "Campanula",
+      "Chiodi di garofano"
+    ],
+    "cuore": [
+      "Cachi",
+      "Pesca"
+    ],
+    "fondo": [
+      "Muschio",
+      "Note talcate"
+    ],
+    "accordi": [
+      [
+        "Talcato",
+        95
+      ],
+      [
+        "Muschiato",
+        91
+      ],
+      [
+        "Verde",
+        91
+      ],
+      [
+        "Acquatico",
+        84
+      ],
+      [
+        "Dolce",
+        66
+      ],
+      [
+        "Fruttato",
+        63
+      ]
+    ],
+    "p100": 135,
+    "stag": [
+      98,
+      98,
+      53,
+      29
+    ],
+    "gn": [
+      93,
+      20
+    ],
+    "long": [
+      2,
+      4
+    ],
+    "scia": "Intima",
+    "vers": 4.1,
+    "qp": 3.9,
+    "voto": 4,
+    "pop": 88,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "dolce"
+    ]
+  },
+  {
+    "id": "jo-malone-london-velvet-rose-oud",
+    "nome": "Velvet Rose & Oud EDC",
+    "brand": "Jo Malone London",
+    "tipo": "Designer",
+    "anno": 2012,
+    "naso": "Fabrice Pellegrin",
+    "genere": "Unisex",
+    "conc": "EDC",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Rosa Oud Dolce",
+    "descrizione": "Rosa di Damasco e legno di agar (Oud) su pralina, con chiodi di garofano. Una firma floreale luminosa e raffinata, perfetta per un appuntamento: portabile da tutti.",
+    "testa": [
+      "Rosa di Damasco",
+      "Legno di agar (Oud)"
+    ],
+    "cuore": [
+      "Pralina"
+    ],
+    "fondo": [
+      "Chiodi di garofano"
+    ],
+    "accordi": [
+      [
+        "Rosa",
+        95
+      ],
+      [
+        "Oud",
+        79
+      ],
+      [
+        "Dolce",
+        64
+      ],
+      [
+        "Floreale",
+        51
+      ],
+      [
+        "Speziato",
+        49
+      ]
+    ],
+    "p100": 135,
+    "stag": [
+      85,
+      53,
+      77,
+      71
+    ],
+    "gn": [
+      68,
+      39
+    ],
+    "long": [
+      4,
+      6
+    ],
+    "scia": "Moderata",
+    "vers": 4.2,
+    "qp": 4.1,
+    "voto": 4.2,
+    "pop": 87,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "nuca"
+    ],
+    "flags": [
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "maison-margiela-by-the-fireplace",
+    "nome": "By the Fireplace EDT",
+    "brand": "Maison Margiela",
+    "tipo": "Designer",
+    "anno": 2015,
+    "naso": "Marie Salamagne",
+    "genere": "Unisex",
+    "conc": "EDT",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Vanigliata Resinosa Speziata",
+    "descrizione": "Si apre su chiodi di garofano, pepe rosa e fiore d'arancio, evolve su castagna, legno di guaiaco e ginepro e si chiude su vaniglia, balsamo del perù e Cashmeran. Il legno dà struttura e profondità. Una firma legnosa avvolgente e calda, ideale in ufficio e fuori: portabile da tutti.",
+    "testa": [
+      "Chiodi di garofano",
+      "Pepe rosa",
+      "Fiore d'arancio"
+    ],
+    "cuore": [
+      "Castagna",
+      "Legno di guaiaco",
+      "Ginepro"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Balsamo del perù",
+      "Cashmeran"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Vanigliato",
+        76
+      ],
+      [
+        "Resinoso",
+        74
+      ],
+      [
+        "Speziato",
+        70
+      ],
+      [
+        "Ambrato",
+        63
+      ],
+      [
+        "Talcato",
+        57
+      ]
+    ],
+    "p100": 130,
+    "stag": [
+      57,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      43,
+      69
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Marcata",
+    "vers": 3.3,
+    "qp": 4.1,
+    "voto": 4.2,
+    "pop": 96,
+    "occasioni": [
+      "Appuntamento",
+      "Sera/Eventi",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "maison-margiela-jazz-club",
+    "nome": "Jazz Club EDT",
+    "brand": "Maison Margiela",
+    "tipo": "Designer",
+    "anno": 2013,
+    "naso": "Alienor Massenet",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Cuoiata",
+    "sottofamiglia": "Cuoiata Tabaccata Dolce Vanigliata",
+    "descrizione": "Si apre su pepe rosa, neroli e limone, evolve su rum, olio di vetiver di Giava e salvia sclarea e si chiude su foglia di tabacco, baccello di vaniglia e storace. Una firma cuoiata avvolgente e decisa. Il tabacco scalda il fondo. Perfetta per la sera, declinata al maschile con carattere.",
+    "testa": [
+      "Pepe rosa",
+      "Neroli",
+      "Limone"
+    ],
+    "cuore": [
+      "Rum",
+      "Olio di vetiver di Giava",
+      "Salvia sclarea"
+    ],
+    "fondo": [
+      "Foglia di tabacco",
+      "Baccello di vaniglia",
+      "Storace"
+    ],
+    "accordi": [
+      [
+        "Tabacco",
+        95
+      ],
+      [
+        "Dolce",
+        85
+      ],
+      [
+        "Vanigliato",
+        80
+      ],
+      [
+        "Alcolico",
+        79
+      ],
+      [
+        "Legnoso",
+        69
+      ],
+      [
+        "Aromatico",
+        65
+      ]
+    ],
+    "p100": 130,
+    "stag": [
+      44,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      34,
+      74
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.1,
+    "voto": 4.2,
+    "pop": 95,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "maison-margiela-bubble-bath",
+    "nome": "Bubble Bath EDT",
+    "brand": "Maison Margiela",
+    "tipo": "Designer",
+    "anno": 2020,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDT",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Muschiata Coccosa Lavandata",
+    "descrizione": "Sapone e bergamotto: poi lavanda, gelsomino e rosa, quindi muschio bianco, cocco e patchouli. La carezza muschiata la avvicina alla pelle. Una firma floreale raffinata e romantica, perfetta per un appuntamento: unisex, da condividere senza etichette.",
+    "testa": [
+      "Sapone",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Lavanda",
+      "Gelsomino",
+      "Rosa"
+    ],
+    "fondo": [
+      "Muschio bianco",
+      "Cocco",
+      "Patchouli"
+    ],
+    "accordi": [
+      [
+        "Muschiato",
+        95
+      ],
+      [
+        "Cocco",
+        72
+      ],
+      [
+        "Lavanda",
+        57
+      ],
+      [
+        "Talcato",
+        55
+      ],
+      [
+        "Dolce",
+        54
+      ],
+      [
+        "Floreale bianco",
+        50
+      ]
+    ],
+    "p100": 130,
+    "stag": [
+      87,
+      71,
+      68,
+      55
+    ],
+    "gn": [
+      77,
+      25
+    ],
+    "long": [
+      4,
+      6
+    ],
+    "scia": "Moderata",
+    "vers": 4.3,
+    "qp": 3.7,
+    "voto": 3.7,
+    "pop": 85,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "nuca"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "maison-margiela-lazy-sunday-morning",
+    "nome": "Lazy Sunday Morning EDT",
+    "brand": "Maison Margiela",
+    "tipo": "Designer",
+    "anno": 2013,
+    "naso": "Louise Turner",
+    "genere": "Unisex",
+    "conc": "EDT",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Muschiata Fresca Aldeidica",
+    "descrizione": "Si apre su aldeidi, mughetto e pera, evolve su rosa, iris e fiore d'arancio e si chiude su muschio bianco, semi di ambretta (Malva muschiata) e foglia di patchouli Indonesiano. La carezza muschiata la avvicina alla pelle. Una firma floreale luminosa e romantica, delicata ma difficile da dimenticare: senza confini di genere.",
+    "testa": [
+      "Aldeidi",
+      "Mughetto",
+      "Pera"
+    ],
+    "cuore": [
+      "Rosa",
+      "Iris",
+      "Fiore d'arancio"
+    ],
+    "fondo": [
+      "Muschio bianco",
+      "Semi di ambretta (Malva muschiata)",
+      "Foglia di patchouli Indonesiano"
+    ],
+    "accordi": [
+      [
+        "Muschiato",
+        95
+      ],
+      [
+        "Fresco",
+        85
+      ],
+      [
+        "Floreale bianco",
+        78
+      ],
+      [
+        "Aldeidico",
+        78
+      ],
+      [
+        "Rosa",
+        71
+      ],
+      [
+        "Talcato",
+        70
+      ]
+    ],
+    "p100": 130,
+    "stag": [
+      98,
+      98,
+      57,
+      35
+    ],
+    "gn": [
+      86,
+      20
+    ],
+    "long": [
+      3,
+      5
+    ],
+    "scia": "Intima",
+    "vers": 4,
+    "qp": 3.8,
+    "voto": 3.8,
+    "pop": 89,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": []
+  },
+  {
+    "id": "maison-margiela-beach-walk",
+    "nome": "Beach Walk EDT",
+    "brand": "Maison Margiela",
+    "tipo": "Designer",
+    "anno": 2012,
+    "naso": "Jacques Cavallier Belletrud e Marie Salamagne",
+    "genere": "Femminile",
+    "conc": "EDT",
+    "famiglia": "Gourmand",
+    "sottofamiglia": "Gourmand Floreale Dolce Coccosa",
+    "descrizione": "Si apre su bergamotto, limone e pepe rosa, evolve su ylang ylang, latte di cocco e eliotropio e si chiude su muschio, benzoino e legno di cedro. Il cuore floreale è il vero protagonista. Una firma gourmand irresistibile e avvolgente, perfetta per l'inverno: luminosa e femminile.",
+    "testa": [
+      "Bergamotto",
+      "Limone",
+      "Pepe rosa"
+    ],
+    "cuore": [
+      "Ylang ylang",
+      "Latte di cocco",
+      "Eliotropio"
+    ],
+    "fondo": [
+      "Muschio",
+      "Benzoino",
+      "Legno di cedro"
+    ],
+    "accordi": [
+      [
+        "Floreale",
+        95
+      ],
+      [
+        "Dolce",
+        94
+      ],
+      [
+        "Cocco",
+        90
+      ],
+      [
+        "Talcato",
+        78
+      ],
+      [
+        "Vanigliato",
+        75
+      ],
+      [
+        "Muschiato",
+        73
+      ]
+    ],
+    "p100": 130,
+    "stag": [
+      50,
+      12,
+      93,
+      98
+    ],
+    "gn": [
+      34,
+      70
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.8,
+    "voto": 3.8,
+    "pop": 88,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "maison-margiela-whispers-in-the-library",
+    "nome": "Whispers in the Library EDT",
+    "brand": "Maison Margiela",
+    "tipo": "Designer",
+    "anno": 2019,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDT",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Legnosa Vanigliata Speziata",
+    "descrizione": "Vaniglia e note legnose su legno di cedro, con pepe. Una firma ambrata opulenta e avvolgente, da riservare ai momenti speciali: portabile da tutti.",
+    "testa": [
+      "Vaniglia",
+      "Note legnose"
+    ],
+    "cuore": [
+      "Legno di cedro"
+    ],
+    "fondo": [
+      "Pepe"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Vanigliato",
+        73
+      ],
+      [
+        "Speziato",
+        54
+      ],
+      [
+        "Talcato",
+        49
+      ]
+    ],
+    "p100": 130,
+    "stag": [
+      43,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      32,
+      74
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4,
+    "voto": 4.1,
+    "pop": 87,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "louis-vuitton-imagination",
+    "nome": "Imagination",
+    "brand": "Louis Vuitton",
+    "tipo": "Nicchia",
+    "anno": 2021,
+    "naso": "Jacques Cavallier Belletrud",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Agrumata",
+    "sottofamiglia": "Agrumata Speziata Fresca Verde",
+    "descrizione": "Apre su cedro, bergamotto di Calabria e arancia di Sicilia, con neroli Tunisino, zenzero nigeriano e cannella di Ceylon nel cuore e tè nero Cinese, Ambroxan e legno di guaiaco nel fondo. L'apertura sferzante mette subito di buon umore. Una firma agrumata solare e nitida, il jolly per le giornate piene: declinata al maschile con carattere.",
+    "testa": [
+      "Cedro",
+      "Bergamotto di Calabria",
+      "Arancia di Sicilia"
+    ],
+    "cuore": [
+      "Neroli Tunisino",
+      "Zenzero nigeriano",
+      "Cannella di Ceylon"
+    ],
+    "fondo": [
+      "Tè nero Cinese",
+      "Ambroxan",
+      "Legno di guaiaco",
+      "Olibano"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Speziato",
+        62
+      ],
+      [
+        "Fresco",
+        55
+      ],
+      [
+        "Verde",
+        51
+      ],
+      [
+        "Ambrato",
+        49
+      ]
+    ],
+    "p100": 250,
+    "stag": [
+      98,
+      98,
+      54,
+      18
+    ],
+    "gn": [
+      95,
+      20
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Intima",
+    "vers": 4.1,
+    "qp": 3.7,
+    "voto": 4.5,
+    "pop": 92,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Sport/Palestra",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "louis-vuitton-ombre-nomade",
+    "nome": "Ombre Nomade",
+    "brand": "Louis Vuitton",
+    "tipo": "Nicchia",
+    "anno": 2018,
+    "naso": "Jacques Cavallier Belletrud",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Oud Speziata Rosa",
+    "descrizione": "Legno di agar (Oud), rosa e incenso su lampone, zafferano e amberwood, con benzoino, betulla e geranio. Una firma ambrata magnetica e calda. L'ambra avvolge la pelle con calore. Da riservare ai momenti speciali, portabile da tutti.",
+    "testa": [
+      "Legno di agar (Oud)",
+      "Rosa",
+      "Incenso"
+    ],
+    "cuore": [
+      "Lampone",
+      "Zafferano",
+      "Amberwood"
+    ],
+    "fondo": [
+      "Benzoino",
+      "Betulla",
+      "Geranio"
+    ],
+    "accordi": [
+      [
+        "Ambrato",
+        95
+      ],
+      [
+        "Oud",
+        81
+      ],
+      [
+        "Speziato",
+        78
+      ],
+      [
+        "Rosa",
+        74
+      ],
+      [
+        "Affumicato",
+        67
+      ],
+      [
+        "Fruttato",
+        58
+      ]
+    ],
+    "p100": 250,
+    "stag": [
+      37,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      21,
+      93
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.4,
+    "voto": 4.2,
+    "pop": 87,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia",
+      "fumo"
+    ]
+  },
+  {
+    "id": "louis-vuitton-afternoon-swim",
+    "nome": "Afternoon Swim",
+    "brand": "Louis Vuitton",
+    "tipo": "Nicchia",
+    "anno": 2019,
+    "naso": "Jacques Cavallier Belletrud",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Agrumata",
+    "sottofamiglia": "Agrumata Speziata Ambrata Dolce",
+    "descrizione": "Si apre su mandarino e arancia di Sicilia, evolve su bergamotto e ambra grigia e si chiude su zenzero. Una firma agrumata luminosa e rivitalizzante, ideale dalla primavera in poi: unisex, da condividere senza etichette.",
+    "testa": [
+      "Mandarino",
+      "Arancia di Sicilia"
+    ],
+    "cuore": [
+      "Bergamotto",
+      "Ambra grigia"
+    ],
+    "fondo": [
+      "Zenzero"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Speziato",
+        52
+      ],
+      [
+        "Ambrato",
+        43
+      ],
+      [
+        "Dolce",
+        41
+      ],
+      [
+        "Animalico",
+        38
+      ]
+    ],
+    "p100": 250,
+    "stag": [
+      98,
+      96,
+      65,
+      39
+    ],
+    "gn": [
+      91,
+      20
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Intima",
+    "vers": 4,
+    "qp": 3.6,
+    "voto": 4.4,
+    "pop": 87,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Sport/Palestra",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "louis-vuitton-limmensite",
+    "nome": "L'Immensité",
+    "brand": "Louis Vuitton",
+    "tipo": "Nicchia",
+    "anno": 2018,
+    "naso": "Jacques Cavallier Belletrud",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Speziata Agrumata Aromatica",
+    "descrizione": "Apre su pompelmo, zenzero e bergamotto, con note acquatiche, rosmarino e salvia nel cuore e Ambroxan, ambra e labdano nel fondo. Le spezie accendono il carattere. Una firma ambrata calda e opulenta, perfetta per le serate importanti: dal carattere deciso.",
+    "testa": [
+      "Pompelmo",
+      "Zenzero",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Note acquatiche",
+      "Rosmarino",
+      "Salvia",
+      "Geranio"
+    ],
+    "fondo": [
+      "Ambroxan",
+      "Ambra",
+      "Labdano"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Agrumato",
+        86
+      ],
+      [
+        "Aromatico",
+        78
+      ],
+      [
+        "Ambrato",
+        73
+      ],
+      [
+        "Fresco",
+        60
+      ],
+      [
+        "Acquatico",
+        58
+      ]
+    ],
+    "p100": 250,
+    "stag": [
+      76,
+      55,
+      81,
+      83
+    ],
+    "gn": [
+      50,
+      68
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Intensa",
+    "vers": 3.5,
+    "qp": 3.5,
+    "voto": 4.3,
+    "pop": 86,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "louis-vuitton-pacific-chill",
+    "nome": "Pacific Chill",
+    "brand": "Louis Vuitton",
+    "tipo": "Nicchia",
+    "anno": 2023,
+    "naso": "Jacques Cavallier Belletrud",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Agrumata Fruttata Verde",
+    "descrizione": "Apre su cedro, menta e arancia, con albicocca, basilico e semi di carota nel cuore e fico, datteri e semi di ambretta (Malva muschiata) nel fondo. L'apertura sferzante mette subito di buon umore. Una firma aromatica dinamica e fresca, il jolly del guardaroba: senza confini di genere.",
+    "testa": [
+      "Cedro",
+      "Menta",
+      "Arancia",
+      "Limone",
+      "Ribes nero",
+      "Coriandolo"
+    ],
+    "cuore": [
+      "Albicocca",
+      "Basilico",
+      "Semi di carota",
+      "Rosa di maggio"
+    ],
+    "fondo": [
+      "Fico",
+      "Datteri",
+      "Semi di ambretta (Malva muschiata)"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Fruttato",
+        73
+      ],
+      [
+        "Aromatico",
+        69
+      ],
+      [
+        "Verde",
+        64
+      ],
+      [
+        "Speziato",
+        62
+      ],
+      [
+        "Dolce",
+        59
+      ]
+    ],
+    "p100": 250,
+    "stag": [
+      98,
+      98,
+      70,
+      47
+    ],
+    "gn": [
+      94,
+      20
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.3,
+    "qp": 3.6,
+    "voto": 4.4,
+    "pop": 88,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "zara-ebony-wood",
+    "nome": "Ebony Wood EDP",
+    "brand": "Zara",
+    "tipo": "Economico",
+    "anno": 2019,
+    "naso": "Jo Malone",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Speziata Aromatica Agrumata",
+    "descrizione": "Dall'apertura di pepe rosa, pompelmo e cipresso al cuore di chiodi di garofano, caffè e rosa, fino a vetiver, patchouli e ebano. Una firma legnosa calda e sofisticata, da indossare quando vuoi lasciare il segno: unisex, da condividere senza etichette.",
+    "testa": [
+      "Pepe rosa",
+      "Pompelmo",
+      "Cipresso"
+    ],
+    "cuore": [
+      "Chiodi di garofano",
+      "Caffè",
+      "Rosa"
+    ],
+    "fondo": [
+      "Vetiver",
+      "Patchouli",
+      "Ebano"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Legnoso",
+        90
+      ],
+      [
+        "Aromatico",
+        71
+      ],
+      [
+        "Agrumato",
+        65
+      ],
+      [
+        "Muschiato",
+        59
+      ],
+      [
+        "Dolce",
+        55
+      ]
+    ],
+    "p100": 25,
+    "stag": [
+      71,
+      42,
+      98,
+      98
+    ],
+    "gn": [
+      62,
+      48
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 3.6,
+    "qp": 4.7,
+    "voto": 4.1,
+    "pop": 86,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Sera/Eventi"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "zara-rose-gourmand-for-her",
+    "nome": "Rose Gourmand For Her EDP",
+    "brand": "Zara",
+    "tipo": "Economico",
+    "anno": 2020,
+    "naso": "Non dichiarato",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Rosa Vanigliata Ambrata",
+    "descrizione": "Rosa su ambra, con vaniglia. La rosa è il cuore luminoso della composizione. Una firma floreale luminosa e raffinata, ideale quando vuoi farti notare senza alzare la voce: dichiaratamente femminile.",
+    "testa": [
+      "Rosa"
+    ],
+    "cuore": [
+      "Ambra"
+    ],
+    "fondo": [
+      "Vaniglia"
+    ],
+    "accordi": [
+      [
+        "Rosa",
+        95
+      ],
+      [
+        "Vanigliato",
+        84
+      ],
+      [
+        "Ambrato",
+        65
+      ],
+      [
+        "Talcato",
+        53
+      ],
+      [
+        "Floreale",
+        51
+      ]
+    ],
+    "p100": 25,
+    "stag": [
+      80,
+      55,
+      79,
+      71
+    ],
+    "gn": [
+      67,
+      41
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.1,
+    "qp": 4.5,
+    "voto": 4,
+    "pop": 83,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "zara-vibrant-leather",
+    "nome": "Vibrant Leather EDP",
+    "brand": "Zara",
+    "tipo": "Economico",
+    "anno": 2018,
+    "naso": "Jérôme Epinette",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Cuoiata",
+    "sottofamiglia": "Cuoiata Agrumata Legnosa Speziata",
+    "descrizione": "Bergamotto e limone: poi cuoio e bambù, quindi patchouli e papiro. Una firma cuoiata audace e decisa. L'apertura sferzante mette subito di buon umore. Da indossare con carattere, pensata per lui.",
+    "testa": [
+      "Bergamotto",
+      "Limone"
+    ],
+    "cuore": [
+      "Cuoio",
+      "Bambù"
+    ],
+    "fondo": [
+      "Patchouli",
+      "Papiro"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Cuoiato",
+        64
+      ],
+      [
+        "Legnoso",
+        63
+      ],
+      [
+        "Speziato",
+        60
+      ],
+      [
+        "Aromatico",
+        51
+      ],
+      [
+        "Animalico",
+        47
+      ]
+    ],
+    "p100": 25,
+    "stag": [
+      63,
+      37,
+      94,
+      98
+    ],
+    "gn": [
+      46,
+      65
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.8,
+    "qp": 4.8,
+    "voto": 4.2,
+    "pop": 87,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "creed-green-irish-tweed",
+    "nome": "Green Irish Tweed",
+    "brand": "Creed",
+    "tipo": "Nicchia",
+    "anno": 1985,
+    "naso": "Olivier Creed e Pierre Bourdon",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Ozonica Acquatica Legnosa",
+    "descrizione": "Dall'apertura di iris e verbena al cuore di foglia di violetta, fino a ambra grigia e sandalo. Una firma floreale elegante e romantica. La sfumatura ozonica sa di aria aperta. Un classico che non stanca mai, dal carattere deciso.",
+    "testa": [
+      "Iris",
+      "Verbena"
+    ],
+    "cuore": [
+      "Foglia di violetta"
+    ],
+    "fondo": [
+      "Ambra grigia",
+      "Sandalo"
+    ],
+    "accordi": [
+      [
+        "Ozonico",
+        95
+      ],
+      [
+        "Acquatico",
+        79
+      ],
+      [
+        "Legnoso",
+        76
+      ],
+      [
+        "Talcato",
+        76
+      ],
+      [
+        "Iridato",
+        76
+      ],
+      [
+        "Ambrato",
+        75
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      98,
+      97,
+      66,
+      43
+    ],
+    "gn": [
+      81,
+      28
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.1,
+    "qp": 3.5,
+    "voto": 4.3,
+    "pop": 90,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "nuca",
+      "dietro_orecchie"
+    ],
+    "flags": [
+      "macchia"
+    ]
+  },
+  {
+    "id": "creed-virgin-island-water",
+    "nome": "Virgin Island Water",
+    "brand": "Creed",
+    "tipo": "Nicchia",
+    "anno": 2007,
+    "naso": "Olivier Creed e Erwin Creed",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Agrumata",
+    "sottofamiglia": "Agrumata Dolce Coccosa Speziata",
+    "descrizione": "Cocco, lime e bergamotto bianco: poi zenzero, ylang ylang e gelsomino Indiano, quindi rum bianco, canna da zucchero e muschio. L'apertura sferzante mette subito di buon umore. Una firma agrumata luminosa e nitida, ideale dalla primavera in poi: unisex, da condividere senza etichette.",
+    "testa": [
+      "Cocco",
+      "Lime",
+      "Bergamotto bianco",
+      "Mandarino di Sicilia"
+    ],
+    "cuore": [
+      "Zenzero",
+      "Ylang ylang",
+      "Gelsomino Indiano",
+      "Ibisco"
+    ],
+    "fondo": [
+      "Rum bianco",
+      "Canna da zucchero",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Dolce",
+        76
+      ],
+      [
+        "Cocco",
+        73
+      ],
+      [
+        "Speziato",
+        53
+      ],
+      [
+        "Vanigliato",
+        50
+      ],
+      [
+        "Cremoso",
+        46
+      ]
+    ],
+    "p100": 280,
+    "stag": [
+      98,
+      90,
+      69,
+      45
+    ],
+    "gn": [
+      90,
+      20
+    ],
+    "long": [
+      6,
+      8
+    ],
+    "scia": "Moderata",
+    "vers": 4.2,
+    "qp": 3.5,
+    "voto": 4.3,
+    "pop": 88,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Sport/Palestra",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto"
+    ]
+  }
+]

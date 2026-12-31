@@ -1,0 +1,5050 @@
+[
+  {
+    "id": "dior-sauvage",
+    "nome": "Sauvage EDT",
+    "brand": "Dior",
+    "tipo": "Designer",
+    "anno": 2015,
+    "naso": "François Demachy",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Speziata Ambrata Agrumata",
+    "descrizione": "Apre su bergamotto di Calabria e pepe, con pepe di Sichuan, lavanda e pepe rosa nel cuore e Ambroxan, legno di cedro e labdano nel fondo. Le spezie accendono il carattere. Una firma aromatica portabile e fresca, da tenere a portata di mano: dal carattere deciso.",
+    "testa": [
+      "Bergamotto di Calabria",
+      "Pepe"
+    ],
+    "cuore": [
+      "Pepe di Sichuan",
+      "Lavanda",
+      "Pepe rosa",
+      "Vetiver",
+      "Patchouli",
+      "Geranio"
+    ],
+    "fondo": [
+      "Ambroxan",
+      "Legno di cedro",
+      "Labdano"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Ambrato",
+        69
+      ],
+      [
+        "Agrumato",
+        67
+      ],
+      [
+        "Aromatico",
+        63
+      ],
+      [
+        "Muschiato",
+        56
+      ],
+      [
+        "Legnoso",
+        55
+      ]
+    ],
+    "p100": 120,
+    "stag": [
+      90,
+      70,
+      83,
+      72
+    ],
+    "gn": [
+      78,
+      34
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Moderata",
+    "vers": 4.5,
+    "qp": 3.8,
+    "voto": 3.8,
+    "pop": 94,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio",
+      "Sport/Palestra"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito"
+    ],
+    "flags": [
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "dior-sauvage-elixir",
+    "nome": "Sauvage Elixir",
+    "brand": "Dior",
+    "tipo": "Designer",
+    "anno": 2021,
+    "naso": "François Demachy",
+    "genere": "Maschile",
+    "conc": "Parfum",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Speziata Legnosa Lavandata",
+    "descrizione": "Noce moscata, cannella e cardamomo: poi lavanda, quindi liquirizia, sandalo e ambra. Le spezie accendono il carattere. Una firma aromatica fresca e dinamica, perfetta tutti i giorni: pensata per lui.",
+    "testa": [
+      "Noce moscata",
+      "Cannella",
+      "Cardamomo",
+      "Pompelmo"
+    ],
+    "cuore": [
+      "Lavanda"
+    ],
+    "fondo": [
+      "Liquirizia",
+      "Sandalo",
+      "Ambra",
+      "Patchouli",
+      "Vetiver di Haiti"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Aromatico",
+        76
+      ],
+      [
+        "Legnoso",
+        76
+      ],
+      [
+        "Lavanda",
+        74
+      ],
+      [
+        "Cannella",
+        60
+      ],
+      [
+        "Ambrato",
+        54
+      ]
+    ],
+    "p100": 175,
+    "stag": [
+      69,
+      40,
+      98,
+      98
+    ],
+    "gn": [
+      68,
+      44
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 3.8,
+    "qp": 4.2,
+    "voto": 4.3,
+    "pop": 96,
+    "occasioni": [
+      "Sera/Eventi",
+      "Quotidiano",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "dior-hypnotic-poison",
+    "nome": "Hypnotic Poison EDT",
+    "brand": "Dior",
+    "tipo": "Designer",
+    "anno": 1998,
+    "naso": "Annick Menardo",
+    "genere": "Femminile",
+    "conc": "EDT",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Dolce Mandorlata",
+    "descrizione": "Cocco, prugna e albicocca: poi legno di rosa Brasiliano, gelsomino e tuberosa, quindi vaniglia, mandorla e sandalo. Una firma ambrata avvolgente e magnetica, da riservare ai momenti speciali: pensata per lei.",
+    "testa": [
+      "Cocco",
+      "Prugna",
+      "Albicocca"
+    ],
+    "cuore": [
+      "Legno di rosa Brasiliano",
+      "Gelsomino",
+      "Tuberosa",
+      "Carvi",
+      "Rosa",
+      "Mughetto"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Mandorla",
+      "Sandalo",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Dolce",
+        82
+      ],
+      [
+        "Mandorla",
+        82
+      ],
+      [
+        "Fruttato",
+        72
+      ],
+      [
+        "Frutta secca",
+        67
+      ],
+      [
+        "Talcato",
+        66
+      ]
+    ],
+    "p100": 135,
+    "stag": [
+      45,
+      10,
+      94,
+      98
+    ],
+    "gn": [
+      34,
+      70
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Intensa",
+    "vers": 2.8,
+    "qp": 4,
+    "voto": 4.1,
+    "pop": 96,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "dior-homme-parfum",
+    "nome": "Homme Parfum",
+    "brand": "Dior",
+    "tipo": "Designer",
+    "anno": 2014,
+    "naso": "François Demachy",
+    "genere": "Maschile",
+    "conc": "Parfum",
+    "famiglia": "Cuoiata",
+    "sottofamiglia": "Cuoiata Iridata Legnosa Talcata",
+    "descrizione": "Si apre su iris di Toscana e arancia Italiana, evolve su cuoio e rosa e si chiude su sandalo, semi di ambretta (Malva muschiata) e legno di agar (Oud). Una firma cuoiata sensuale e audace. L'iris sfuma in una scia polverosa ed elegante. Perfetta per l'autunno e l'inverno, dal carattere deciso.",
+    "testa": [
+      "Iris di Toscana",
+      "Arancia Italiana"
+    ],
+    "cuore": [
+      "Cuoio",
+      "Rosa"
+    ],
+    "fondo": [
+      "Sandalo",
+      "Semi di ambretta (Malva muschiata)",
+      "Legno di agar (Oud)",
+      "Legno di cedro"
+    ],
+    "accordi": [
+      [
+        "Iridato",
+        95
+      ],
+      [
+        "Legnoso",
+        91
+      ],
+      [
+        "Talcato",
+        89
+      ],
+      [
+        "Cuoiato",
+        87
+      ],
+      [
+        "Violetta",
+        64
+      ],
+      [
+        "Floreale",
+        61
+      ]
+    ],
+    "p100": 185,
+    "stag": [
+      45,
+      14,
+      98,
+      98
+    ],
+    "gn": [
+      39,
+      66
+    ],
+    "long": [
+      10,
+      13
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.9,
+    "voto": 4.5,
+    "pop": 95,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "dior-homme",
+    "nome": "Homme EDT",
+    "brand": "Dior",
+    "tipo": "Designer",
+    "anno": 2020,
+    "naso": "François Demachy",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Muschiata Aromatica Ambrata",
+    "descrizione": "Apre su bergamotto, pepe rosa e elemi, con cedro dell'atlante, legno di cashmere e patchouli nel cuore e iso e super, vetiver di Haiti e muschio bianco nel fondo. Una firma legnosa sofisticata e morbida. Il legno dà struttura e profondità. Perfetta per l'autunno e l'inverno, dal carattere deciso.",
+    "testa": [
+      "Bergamotto",
+      "Pepe rosa",
+      "Elemi"
+    ],
+    "cuore": [
+      "Cedro dell'atlante",
+      "Legno di cashmere",
+      "Patchouli"
+    ],
+    "fondo": [
+      "Iso e super",
+      "Vetiver di Haiti",
+      "Muschio bianco"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Muschiato",
+        71
+      ],
+      [
+        "Aromatico",
+        54
+      ],
+      [
+        "Ambrato",
+        52
+      ],
+      [
+        "Agrumato",
+        47
+      ],
+      [
+        "Talcato",
+        45
+      ]
+    ],
+    "p100": 110,
+    "stag": [
+      75,
+      53,
+      88,
+      87
+    ],
+    "gn": [
+      64,
+      43
+    ],
+    "long": [
+      5,
+      8
+    ],
+    "scia": "Moderata",
+    "vers": 3.8,
+    "qp": 4.1,
+    "voto": 4.2,
+    "pop": 92,
+    "occasioni": [
+      "Quotidiano",
+      "Viaggio",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "dior-poison",
+    "nome": "Poison EDT",
+    "brand": "Dior",
+    "tipo": "Designer",
+    "anno": 1985,
+    "naso": "Edouard Flechier e Maurice Roger",
+    "genere": "Femminile",
+    "conc": "EDT",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Fruttata Dolce Ambrata",
+    "descrizione": "Prugna, bacche selvatiche e coriandolo su tuberosa, incenso e miele bianco, con vaniglia, ambra e sandalo. Il tocco fruttato la rende immediata e solare. Una firma floreale raffinata e luminosa, ideale quando vuoi farti notare senza alzare la voce: dichiaratamente femminile.",
+    "testa": [
+      "Prugna",
+      "Bacche selvatiche",
+      "Coriandolo",
+      "Anice",
+      "Legno di rosa Brasiliano"
+    ],
+    "cuore": [
+      "Tuberosa",
+      "Incenso",
+      "Miele bianco",
+      "Cannella",
+      "Opoponax",
+      "Garofano"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Ambra",
+      "Sandalo",
+      "Eliotropio",
+      "Muschio",
+      "Vetiver"
+    ],
+    "accordi": [
+      [
+        "Fruttato",
+        95
+      ],
+      [
+        "Dolce",
+        92
+      ],
+      [
+        "Ambrato",
+        91
+      ],
+      [
+        "Floreale bianco",
+        84
+      ],
+      [
+        "Legnoso",
+        82
+      ],
+      [
+        "Speziato",
+        77
+      ]
+    ],
+    "p100": 130,
+    "stag": [
+      75,
+      29,
+      93,
+      94
+    ],
+    "gn": [
+      63,
+      45
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Moderata",
+    "vers": 3.7,
+    "qp": 3.8,
+    "voto": 3.9,
+    "pop": 91,
+    "occasioni": [
+      "Appuntamento",
+      "Quotidiano",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "nuca"
+    ],
+    "flags": [
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "chanel-bleu-de-chanel",
+    "nome": "Bleu de Chanel EDT",
+    "brand": "Chanel",
+    "tipo": "Designer",
+    "anno": 2010,
+    "naso": "Jacques Polge",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Agrumata Legnosa Speziata",
+    "descrizione": "Dall'apertura di pompelmo, limone e menta al cuore di zenzero, noce moscata e iso e super, fino a incenso, legno di cedro e vetiver. L'apertura sferzante mette subito di buon umore. Una firma aromatica dinamica e portabile, ideale in ufficio: declinata al maschile con carattere.",
+    "testa": [
+      "Pompelmo",
+      "Limone",
+      "Menta",
+      "Pepe rosa"
+    ],
+    "cuore": [
+      "Zenzero",
+      "Noce moscata",
+      "Iso e super",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Incenso",
+      "Legno di cedro",
+      "Vetiver",
+      "Sandalo",
+      "Patchouli",
+      "Labdano"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Legnoso",
+        79
+      ],
+      [
+        "Speziato",
+        77
+      ],
+      [
+        "Aromatico",
+        68
+      ],
+      [
+        "Ambrato",
+        65
+      ],
+      [
+        "Affumicato",
+        53
+      ]
+    ],
+    "p100": 125,
+    "stag": [
+      93,
+      69,
+      85,
+      75
+    ],
+    "gn": [
+      79,
+      36
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Moderata",
+    "vers": 4.5,
+    "qp": 4.1,
+    "voto": 4.2,
+    "pop": 95,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio",
+      "Sport/Palestra"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito"
+    ],
+    "flags": [
+      "agrumi",
+      "foto",
+      "macchia",
+      "fumo"
+    ]
+  },
+  {
+    "id": "chanel-bleu-de-chanel-parfum",
+    "nome": "Bleu de Chanel Parfum",
+    "brand": "Chanel",
+    "tipo": "Designer",
+    "anno": 2018,
+    "naso": "Olivier Polge",
+    "genere": "Maschile",
+    "conc": "Parfum",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Agrumata Aromatica Ambrata",
+    "descrizione": "Testa di scorza di limone, bergamotto e menta, cuore di lavanda, ananas e geranio, fondo di sandalo, legno di cedro e amberwood. Il legno dà struttura e profondità. Una firma legnosa avvolgente e calda, perfetta per l'autunno e l'inverno: dal carattere deciso.",
+    "testa": [
+      "Scorza di limone",
+      "Bergamotto",
+      "Menta",
+      "Artemisia"
+    ],
+    "cuore": [
+      "Lavanda",
+      "Ananas",
+      "Geranio",
+      "Note verdi"
+    ],
+    "fondo": [
+      "Sandalo",
+      "Legno di cedro",
+      "Amberwood",
+      "Iso e super",
+      "Fava tonka"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Agrumato",
+        69
+      ],
+      [
+        "Aromatico",
+        63
+      ],
+      [
+        "Ambrato",
+        57
+      ],
+      [
+        "Speziato",
+        55
+      ],
+      [
+        "Talcato",
+        49
+      ]
+    ],
+    "p100": 195,
+    "stag": [
+      68,
+      45,
+      98,
+      98
+    ],
+    "gn": [
+      62,
+      49
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 3.3,
+    "qp": 3.9,
+    "voto": 4.5,
+    "pop": 95,
+    "occasioni": [
+      "Sera/Eventi",
+      "Cerimonia",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "chanel-allure-homme-sport-eau-extreme",
+    "nome": "Allure Homme Sport Eau Extreme EDP",
+    "brand": "Chanel",
+    "tipo": "Designer",
+    "anno": 2012,
+    "naso": "Jacques Polge",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Legnosa Speziata Agrumata",
+    "descrizione": "Mandarino, menta e cipresso su pepe, con fava tonka, muschio e sandalo. Una firma aromatica pulita e dinamica. Il taglio aromatico la rende pulita e portabile. Perfetta tutti i giorni, declinata al maschile con carattere.",
+    "testa": [
+      "Mandarino",
+      "Menta",
+      "Cipresso",
+      "Salvia"
+    ],
+    "cuore": [
+      "Pepe"
+    ],
+    "fondo": [
+      "Fava tonka",
+      "Muschio",
+      "Sandalo",
+      "Legno di cedro"
+    ],
+    "accordi": [
+      [
+        "Aromatico",
+        95
+      ],
+      [
+        "Legnoso",
+        76
+      ],
+      [
+        "Speziato",
+        72
+      ],
+      [
+        "Agrumato",
+        70
+      ],
+      [
+        "Verde",
+        70
+      ],
+      [
+        "Vanigliato",
+        69
+      ]
+    ],
+    "p100": 150,
+    "stag": [
+      98,
+      85,
+      80,
+      63
+    ],
+    "gn": [
+      87,
+      28
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.2,
+    "qp": 4.2,
+    "voto": 4.4,
+    "pop": 95,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "chanel-egoiste-platinum",
+    "nome": "Égoïste Platinum EDT",
+    "brand": "Chanel",
+    "tipo": "Designer",
+    "anno": 1993,
+    "naso": "Jacques Polge",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Aromatica Speziata Lavandata",
+    "descrizione": "Si apre su lavanda, rosmarino e neroli, evolve su geranio, salvia sclarea e galbano e si chiude su muschio di quercia, vetiver e legno di cedro. Una firma legnosa avvolgente e strutturata. Il taglio aromatico la rende pulita e portabile. Ideale in ufficio e fuori, dal carattere deciso.",
+    "testa": [
+      "Lavanda",
+      "Rosmarino",
+      "Neroli",
+      "Petitgrain"
+    ],
+    "cuore": [
+      "Geranio",
+      "Salvia sclarea",
+      "Galbano",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Muschio di quercia",
+      "Vetiver",
+      "Legno di cedro",
+      "Sandalo",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Aromatico",
+        95
+      ],
+      [
+        "Speziato",
+        73
+      ],
+      [
+        "Legnoso",
+        64
+      ],
+      [
+        "Lavanda",
+        53
+      ],
+      [
+        "Verde",
+        46
+      ],
+      [
+        "Erbaceo",
+        46
+      ]
+    ],
+    "p100": 130,
+    "stag": [
+      75,
+      54,
+      87,
+      86
+    ],
+    "gn": [
+      63,
+      45
+    ],
+    "long": [
+      5,
+      8
+    ],
+    "scia": "Moderata",
+    "vers": 4,
+    "qp": 4.1,
+    "voto": 4.2,
+    "pop": 93,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "chanel-coco",
+    "nome": "Coco EDP",
+    "brand": "Chanel",
+    "tipo": "Designer",
+    "anno": 1984,
+    "naso": "Jacques Polge",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Speziata Dolce Talcata",
+    "descrizione": "Rosa bulgara, coriandolo e pesca su chiodi di garofano, rosa e mimosa, con ambra, sandalo e opoponax. Una firma ambrata calda e opulenta, da riservare ai momenti speciali: luminosa e femminile.",
+    "testa": [
+      "Rosa bulgara",
+      "Coriandolo",
+      "Pesca",
+      "Gelsomino",
+      "Mandarino"
+    ],
+    "cuore": [
+      "Chiodi di garofano",
+      "Rosa",
+      "Mimosa",
+      "Fiore d'arancio",
+      "Trifoglio"
+    ],
+    "fondo": [
+      "Ambra",
+      "Sandalo",
+      "Opoponax",
+      "Fava tonka",
+      "Zibetto",
+      "Vaniglia"
+    ],
+    "accordi": [
+      [
+        "Ambrato",
+        95
+      ],
+      [
+        "Speziato",
+        73
+      ],
+      [
+        "Dolce",
+        67
+      ],
+      [
+        "Talcato",
+        65
+      ],
+      [
+        "Legnoso",
+        57
+      ],
+      [
+        "Vanigliato",
+        55
+      ]
+    ],
+    "p100": 150,
+    "stag": [
+      36,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      27,
+      83
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.2,
+    "voto": 4.3,
+    "pop": 94,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "chanel-chance-eau-tendre",
+    "nome": "Chance Eau Tendre EDT",
+    "brand": "Chanel",
+    "tipo": "Designer",
+    "anno": 2010,
+    "naso": "Jacques Polge",
+    "genere": "Femminile",
+    "conc": "EDT",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Fruttata Agrumata Dolce",
+    "descrizione": "Apre su mela cotogna e pompelmo, con giacinto e gelsomino nel cuore e muschio, iris e cedro della Virginia nel fondo. Una firma floreale elegante e delicata. Il cuore floreale è il vero protagonista. Ideale quando vuoi farti notare senza alzare la voce, dichiaratamente femminile.",
+    "testa": [
+      "Mela cotogna",
+      "Pompelmo"
+    ],
+    "cuore": [
+      "Giacinto",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Muschio",
+      "Iris",
+      "Cedro della Virginia",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Floreale",
+        95
+      ],
+      [
+        "Fruttato",
+        80
+      ],
+      [
+        "Agrumato",
+        77
+      ],
+      [
+        "Dolce",
+        71
+      ],
+      [
+        "Speziato",
+        68
+      ],
+      [
+        "Talcato",
+        68
+      ]
+    ],
+    "p100": 130,
+    "stag": [
+      96,
+      78,
+      69,
+      55
+    ],
+    "gn": [
+      80,
+      28
+    ],
+    "long": [
+      4,
+      6
+    ],
+    "scia": "Moderata",
+    "vers": 4.1,
+    "qp": 4,
+    "voto": 4.1,
+    "pop": 94,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Appuntamento",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "nuca"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "yves-saint-laurent-la-nuit-de-lhomme",
+    "nome": "La Nuit de l'Homme EDT",
+    "brand": "Yves Saint Laurent",
+    "tipo": "Designer",
+    "anno": 2009,
+    "naso": "Anne Flipo, Pierre Wargnye e Dominique Ropion",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Aromatica Speziata Lavandata",
+    "descrizione": "Dall'apertura di cardamomo al cuore di lavanda, cedro della Virginia e bergamotto, fino a vetiver e carvi. Una firma legnosa calda e morbida. Il taglio aromatico la rende pulita e portabile. Ideale in ufficio e fuori, pensata per lui.",
+    "testa": [
+      "Cardamomo"
+    ],
+    "cuore": [
+      "Lavanda",
+      "Cedro della Virginia",
+      "Bergamotto"
+    ],
+    "fondo": [
+      "Vetiver",
+      "Carvi"
+    ],
+    "accordi": [
+      [
+        "Aromatico",
+        95
+      ],
+      [
+        "Speziato",
+        82
+      ],
+      [
+        "Lavanda",
+        67
+      ],
+      [
+        "Legnoso",
+        64
+      ],
+      [
+        "Agrumato",
+        49
+      ]
+    ],
+    "p100": 105,
+    "stag": [
+      75,
+      53,
+      88,
+      87
+    ],
+    "gn": [
+      62,
+      46
+    ],
+    "long": [
+      5,
+      8
+    ],
+    "scia": "Moderata",
+    "vers": 3.8,
+    "qp": 4.3,
+    "voto": 4.5,
+    "pop": 99,
+    "occasioni": [
+      "Quotidiano",
+      "Viaggio",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito"
+    ],
+    "flags": []
+  },
+  {
+    "id": "yves-saint-laurent-y",
+    "nome": "Y EDP",
+    "brand": "Yves Saint Laurent",
+    "tipo": "Designer",
+    "anno": 2018,
+    "naso": "Dominique Ropion e Claire Liégent",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Speziata Legnosa Fruttata",
+    "descrizione": "Dall'apertura di mela, zenzero e bergamotto al cuore di salvia, bacche di ginepro e geranio, fino a amberwood, fava tonka e legno di cedro. Il taglio aromatico la rende pulita e portabile. Una firma aromatica pulita e portabile, ideale in ufficio: dal carattere deciso.",
+    "testa": [
+      "Mela",
+      "Zenzero",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Salvia",
+      "Bacche di ginepro",
+      "Geranio"
+    ],
+    "fondo": [
+      "Amberwood",
+      "Fava tonka",
+      "Legno di cedro",
+      "Vetiver",
+      "Olibano"
+    ],
+    "accordi": [
+      [
+        "Aromatico",
+        95
+      ],
+      [
+        "Speziato",
+        93
+      ],
+      [
+        "Legnoso",
+        79
+      ],
+      [
+        "Fruttato",
+        69
+      ],
+      [
+        "Fresco",
+        65
+      ],
+      [
+        "Ambrato",
+        64
+      ]
+    ],
+    "p100": 130,
+    "stag": [
+      86,
+      65,
+      88,
+      78
+    ],
+    "gn": [
+      78,
+      34
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.3,
+    "qp": 4.2,
+    "voto": 4.4,
+    "pop": 98,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "yves-saint-laurent-kouros",
+    "nome": "Kouros EDT",
+    "brand": "Yves Saint Laurent",
+    "tipo": "Designer",
+    "anno": 1981,
+    "naso": "Pierre Bourdon",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Muschiata Animalica Talcata",
+    "descrizione": "Si apre su aldeidi, coriandolo e salvia sclarea, evolve su patchouli, garofano e vetiver e si chiude su zibetto, muschio e cuoio. La carezza muschiata la avvicina alla pelle. Una firma aromatica portabile e fresca, ideale in ufficio: pensata per lui.",
+    "testa": [
+      "Aldeidi",
+      "Coriandolo",
+      "Salvia sclarea",
+      "Artemisia",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Patchouli",
+      "Garofano",
+      "Vetiver",
+      "Gelsomino",
+      "Geranio",
+      "Rizoma di iris"
+    ],
+    "fondo": [
+      "Zibetto",
+      "Muschio",
+      "Cuoio",
+      "Miele",
+      "Muschio di quercia",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Muschiato",
+        95
+      ],
+      [
+        "Animalico",
+        85
+      ],
+      [
+        "Aromatico",
+        73
+      ],
+      [
+        "Talcato",
+        70
+      ],
+      [
+        "Terroso",
+        57
+      ],
+      [
+        "Cuoiato",
+        55
+      ]
+    ],
+    "p100": 90,
+    "stag": [
+      86,
+      77,
+      74,
+      60
+    ],
+    "gn": [
+      80,
+      25
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Moderata",
+    "vers": 4.5,
+    "qp": 3.9,
+    "voto": 3.6,
+    "pop": 86,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio",
+      "Sport/Palestra"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito"
+    ],
+    "flags": []
+  },
+  {
+    "id": "yves-saint-laurent-myslf",
+    "nome": "MYSLF EDP",
+    "brand": "Yves Saint Laurent",
+    "tipo": "Designer",
+    "anno": 2023,
+    "naso": "Christophe Raynaud, Antoine Maisondieu e Daniela Andrier",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Agrumata Floreale Patchouli",
+    "descrizione": "Testa di bergamotto di Calabria e bergamotto, cuore di fiore d'arancio Tunisino, fondo di Ambrofix e patchouli. Una firma aromatica pulita e dinamica. L'apertura sferzante mette subito di buon umore. Perfetta tutti i giorni, pensata per lui.",
+    "testa": [
+      "Bergamotto di Calabria",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Fiore d'arancio Tunisino"
+    ],
+    "fondo": [
+      "Ambrofix",
+      "Patchouli"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Floreale bianco",
+        80
+      ],
+      [
+        "Patchouli",
+        53
+      ],
+      [
+        "Speziato",
+        52
+      ],
+      [
+        "Legnoso",
+        48
+      ],
+      [
+        "Dolce",
+        46
+      ]
+    ],
+    "p100": 130,
+    "stag": [
+      94,
+      84,
+      78,
+      60
+    ],
+    "gn": [
+      88,
+      20
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.4,
+    "qp": 4.2,
+    "voto": 4.3,
+    "pop": 95,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "yves-saint-laurent-lhomme",
+    "nome": "L'Homme EDT",
+    "brand": "Yves Saint Laurent",
+    "tipo": "Designer",
+    "anno": 2006,
+    "naso": "Anne Flipo, Pierre Wargnye, Dominique Ropion e Juliette Karagueuzoglou",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Speziata Agrumata Aromatica",
+    "descrizione": "Si apre su zenzero, bergamotto e limone, evolve su spezie, foglia di violetta e pepe bianco e si chiude su fava tonka, legno di cedro e vetiver di Tahiti. Una firma legnosa calda e strutturata, da indossare quando vuoi lasciare il segno: declinata al maschile con carattere.",
+    "testa": [
+      "Zenzero",
+      "Bergamotto",
+      "Limone"
+    ],
+    "cuore": [
+      "Spezie",
+      "Foglia di violetta",
+      "Pepe bianco",
+      "Basilico"
+    ],
+    "fondo": [
+      "Fava tonka",
+      "Legno di cedro",
+      "Vetiver di Tahiti"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Agrumato",
+        82
+      ],
+      [
+        "Aromatico",
+        68
+      ],
+      [
+        "Legnoso",
+        57
+      ],
+      [
+        "Fresco",
+        56
+      ],
+      [
+        "Vanigliato",
+        47
+      ]
+    ],
+    "p100": 110,
+    "stag": [
+      87,
+      68,
+      85,
+      80
+    ],
+    "gn": [
+      67,
+      48
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Moderata",
+    "vers": 4.1,
+    "qp": 4.2,
+    "voto": 4.4,
+    "pop": 94,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "yves-saint-laurent-mon-paris",
+    "nome": "Mon Paris EDP",
+    "brand": "Yves Saint Laurent",
+    "tipo": "Designer",
+    "anno": 2016,
+    "naso": "Olivier Cresp, Harry Fremont e Dora Baghriche",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Chypre",
+    "sottofamiglia": "Chypre Fruttata Dolce Fresca",
+    "descrizione": "Apre su fragola, lampone e pera, con peonia, gelsomino sambac e gelsomino Cinese nel cuore e foglia di patchouli Indonesiano, patchouli e muschio bianco nel fondo. Una firma chypre retrò e decisa. Il tocco fruttato la rende immediata e solare. Ideale in ufficio e nelle occasioni formali, dichiaratamente femminile.",
+    "testa": [
+      "Fragola",
+      "Lampone",
+      "Pera",
+      "Arancia",
+      "Bergamotto di Calabria",
+      "Tangerino"
+    ],
+    "cuore": [
+      "Peonia",
+      "Gelsomino sambac",
+      "Gelsomino Cinese",
+      "Datura",
+      "Fiore d'arancio"
+    ],
+    "fondo": [
+      "Foglia di patchouli Indonesiano",
+      "Patchouli",
+      "Muschio bianco",
+      "Vaniglia",
+      "Ambroxan",
+      "Muschio vegetale"
+    ],
+    "accordi": [
+      [
+        "Fruttato",
+        95
+      ],
+      [
+        "Dolce",
+        82
+      ],
+      [
+        "Fresco",
+        53
+      ],
+      [
+        "Floreale bianco",
+        52
+      ],
+      [
+        "Patchouli",
+        51
+      ],
+      [
+        "Agrumato",
+        51
+      ]
+    ],
+    "p100": 130,
+    "stag": [
+      91,
+      78,
+      79,
+      63
+    ],
+    "gn": [
+      76,
+      31
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Marcata",
+    "vers": 3.9,
+    "qp": 3.8,
+    "voto": 3.8,
+    "pop": 89,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "yves-saint-laurent-babycat",
+    "nome": "Babycat EDP",
+    "brand": "Yves Saint Laurent",
+    "tipo": "Designer",
+    "anno": 2022,
+    "naso": "Dominique Ropion e Claire Liégent",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Speziata Cuoiata",
+    "descrizione": "Pepe nero, rosa e elemi: poi olibano e zafferano, quindi vaniglia Bourbon, pelle scamosciata e legno di cedro. Il fondo goloso allunga la scia. Una firma ambrata magnetica e calda, un abbraccio che resta sulla pelle: senza confini di genere.",
+    "testa": [
+      "Pepe nero",
+      "Rosa",
+      "Elemi",
+      "Pepe rosa"
+    ],
+    "cuore": [
+      "Olibano",
+      "Zafferano"
+    ],
+    "fondo": [
+      "Vaniglia Bourbon",
+      "Pelle scamosciata",
+      "Legno di cedro"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Speziato",
+        89
+      ],
+      [
+        "Cuoiato",
+        77
+      ],
+      [
+        "Talcato",
+        70
+      ],
+      [
+        "Ambrato",
+        67
+      ],
+      [
+        "Muschiato",
+        64
+      ]
+    ],
+    "p100": 185,
+    "stag": [
+      37,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      20,
+      94
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.7,
+    "voto": 4.2,
+    "pop": 89,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "giorgio-armani-acqua-di-gio-profumo",
+    "nome": "Acqua di Giò Profumo EDP",
+    "brand": "Giorgio Armani",
+    "tipo": "Designer",
+    "anno": 2015,
+    "naso": "Alberto Morillas",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Acquatica Speziata Ambrata",
+    "descrizione": "Dall'apertura di note marine e bergamotto al cuore di rosmarino, salvia e geranio, fino a incenso e patchouli. Una firma aromatica brillante e fresca. Il taglio aromatico la rende pulita e portabile. Il jolly del guardaroba, pensata per lui.",
+    "testa": [
+      "Note marine",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Rosmarino",
+      "Salvia",
+      "Geranio"
+    ],
+    "fondo": [
+      "Incenso",
+      "Patchouli"
+    ],
+    "accordi": [
+      [
+        "Aromatico",
+        95
+      ],
+      [
+        "Acquatico",
+        68
+      ],
+      [
+        "Speziato",
+        67
+      ],
+      [
+        "Ambrato",
+        60
+      ],
+      [
+        "Legnoso",
+        58
+      ],
+      [
+        "Affumicato",
+        57
+      ]
+    ],
+    "p100": 130,
+    "stag": [
+      86,
+      64,
+      88,
+      78
+    ],
+    "gn": [
+      77,
+      36
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.3,
+    "qp": 4.2,
+    "voto": 4.4,
+    "pop": 96,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "agrumi",
+      "foto",
+      "fumo"
+    ]
+  },
+  {
+    "id": "giorgio-armani-emporio-armani-stronger-with-you-intensely",
+    "nome": "Emporio Armani Stronger With You Intensely EDP",
+    "brand": "Giorgio Armani",
+    "tipo": "Designer",
+    "anno": 2019,
+    "naso": "Non dichiarato",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Dolce Cannellata",
+    "descrizione": "Si apre su pepe rosa, ginepro e violetta, evolve su toffee, cannella e lavanda e si chiude su vaniglia, ambra e fava tonka. Una firma ambrata sensuale e calda. Il fondo goloso allunga la scia. Un abbraccio che resta sulla pelle, dal carattere deciso.",
+    "testa": [
+      "Pepe rosa",
+      "Ginepro",
+      "Violetta"
+    ],
+    "cuore": [
+      "Toffee",
+      "Cannella",
+      "Lavanda",
+      "Salvia"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Ambra",
+      "Fava tonka",
+      "Pelle scamosciata"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Dolce",
+        87
+      ],
+      [
+        "Ambrato",
+        69
+      ],
+      [
+        "Cannella",
+        68
+      ],
+      [
+        "Speziato",
+        65
+      ],
+      [
+        "Talcato",
+        58
+      ]
+    ],
+    "p100": 110,
+    "stag": [
+      35,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      22,
+      91
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.4,
+    "voto": 4.6,
+    "pop": 99,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "giorgio-armani-my-way",
+    "nome": "My Way EDP",
+    "brand": "Giorgio Armani",
+    "tipo": "Designer",
+    "anno": 2020,
+    "naso": "Carlos Benaïm e Bruno Jovanovic",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Tuberosa Agrumata Animalica",
+    "descrizione": "Fiore d'arancio e bergamotto su tuberosa e gelsomino Indiano, con vaniglia del Madagascar, muschio bianco e cedro della Virginia. Il cuore di fiori bianchi è il vero protagonista. Una firma floreale delicata e luminosa, un classico che non stanca mai: dichiaratamente femminile.",
+    "testa": [
+      "Fiore d'arancio",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Tuberosa",
+      "Gelsomino Indiano"
+    ],
+    "fondo": [
+      "Vaniglia del Madagascar",
+      "Muschio bianco",
+      "Cedro della Virginia"
+    ],
+    "accordi": [
+      [
+        "Floreale bianco",
+        95
+      ],
+      [
+        "Tuberosa",
+        60
+      ],
+      [
+        "Agrumato",
+        57
+      ],
+      [
+        "Animalico",
+        47
+      ],
+      [
+        "Vanigliato",
+        45
+      ]
+    ],
+    "p100": 110,
+    "stag": [
+      93,
+      83,
+      65,
+      47
+    ],
+    "gn": [
+      80,
+      26
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.1,
+    "qp": 3.8,
+    "voto": 3.8,
+    "pop": 90,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Appuntamento"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "nuca",
+      "dietro_orecchie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "giorgio-armani-acqua-di-gioia",
+    "nome": "Acqua di Gioia EDT",
+    "brand": "Giorgio Armani",
+    "tipo": "Designer",
+    "anno": 2010,
+    "naso": "Loc Dong, Anne Flipo e Dominique Ropion",
+    "genere": "Femminile",
+    "conc": "EDT",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Agrumata Aromatica Verde",
+    "descrizione": "Apre su limone di Amalfi e menta, con gelsomino acquatico nel cuore e cedro della Virginia, zucchero di canna e labdano Francese nel fondo. Una firma floreale romantica e raffinata, ideale quando vuoi farti notare senza alzare la voce: luminosa e femminile.",
+    "testa": [
+      "Limone di Amalfi",
+      "Menta"
+    ],
+    "cuore": [
+      "Gelsomino acquatico"
+    ],
+    "fondo": [
+      "Cedro della Virginia",
+      "Zucchero di canna",
+      "Labdano Francese"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Aromatico",
+        95
+      ],
+      [
+        "Verde",
+        91
+      ],
+      [
+        "Floreale bianco",
+        68
+      ],
+      [
+        "Speziato",
+        62
+      ],
+      [
+        "Legnoso",
+        58
+      ]
+    ],
+    "p100": 95,
+    "stag": [
+      98,
+      98,
+      59,
+      36
+    ],
+    "gn": [
+      90,
+      21
+    ],
+    "long": [
+      4,
+      6
+    ],
+    "scia": "Intima",
+    "vers": 4,
+    "qp": 4.1,
+    "voto": 3.9,
+    "pop": 92,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "giorgio-armani-armani-code",
+    "nome": "Armani Code EDT",
+    "brand": "Giorgio Armani",
+    "tipo": "Designer",
+    "anno": 2004,
+    "naso": "Antoine Lie",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Speziata",
+    "sottofamiglia": "Speziata Agrumata Cuoiata Anicata",
+    "descrizione": "Limone e bergamotto su anice stellato, fiore di olivo e legno di guaiaco, con cuoio, fava tonka e tabacco. Una firma speziata decisa e avvolgente. L'apertura sferzante mette subito di buon umore. Da indossare con personalità, dal carattere deciso.",
+    "testa": [
+      "Limone",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Anice stellato",
+      "Fiore di olivo",
+      "Legno di guaiaco"
+    ],
+    "fondo": [
+      "Cuoio",
+      "Fava tonka",
+      "Tabacco"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Cuoiato",
+        82
+      ],
+      [
+        "Anice",
+        80
+      ],
+      [
+        "Speziato",
+        74
+      ],
+      [
+        "Floreale",
+        72
+      ],
+      [
+        "Tabacco",
+        68
+      ]
+    ],
+    "p100": 95,
+    "stag": [
+      67,
+      38,
+      94,
+      98
+    ],
+    "gn": [
+      44,
+      71
+    ],
+    "long": [
+      6,
+      8
+    ],
+    "scia": "Marcata",
+    "vers": 3.3,
+    "qp": 4.4,
+    "voto": 4.2,
+    "pop": 93,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "giorgio-armani-emporio-armani-stronger-with-you",
+    "nome": "Emporio Armani Stronger With You EDT",
+    "brand": "Giorgio Armani",
+    "tipo": "Designer",
+    "anno": 2017,
+    "naso": "Cecile Matton",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Vanigliata Dolce Resinosa",
+    "descrizione": "Dall'apertura di castagna e zucchero al cuore di lavanda e salvia, fino a vaniglia e fumo. Il fondo goloso allunga la scia. Una firma aromatica portabile e brillante, il jolly del guardaroba: pensata per lui.",
+    "testa": [
+      "Castagna",
+      "Zucchero"
+    ],
+    "cuore": [
+      "Lavanda",
+      "Salvia"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Fumo"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Dolce",
+        60
+      ],
+      [
+        "Resinoso",
+        55
+      ],
+      [
+        "Frutta secca",
+        54
+      ],
+      [
+        "Aromatico",
+        53
+      ],
+      [
+        "Lavanda",
+        49
+      ]
+    ],
+    "p100": 95,
+    "stag": [
+      80,
+      55,
+      87,
+      81
+    ],
+    "gn": [
+      73,
+      36
+    ],
+    "long": [
+      6,
+      8
+    ],
+    "scia": "Marcata",
+    "vers": 4.3,
+    "qp": 4.5,
+    "voto": 4.3,
+    "pop": 93,
+    "occasioni": [
+      "Quotidiano",
+      "Viaggio",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "guerlain-mon-guerlain",
+    "nome": "Mon Guerlain EDT",
+    "brand": "Guerlain",
+    "tipo": "Designer",
+    "anno": 2017,
+    "naso": "Thierry Wasser e Delphine Jelk",
+    "genere": "Femminile",
+    "conc": "EDT",
+    "famiglia": "Legnosa",
+    "sottofamiglia": "Legnosa Vanigliata Lavandata Aromatica",
+    "descrizione": "Dall'apertura di lavanda e bergamotto al cuore di iris, gelsomino sambac e rosa, fino a vaniglia di Tahiti, cumarina e sandalo Australiano. Una firma legnosa strutturata e avvolgente, ideale in ufficio e fuori: luminosa e femminile.",
+    "testa": [
+      "Lavanda",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Iris",
+      "Gelsomino sambac",
+      "Rosa"
+    ],
+    "fondo": [
+      "Vaniglia di Tahiti",
+      "Cumarina",
+      "Sandalo Australiano",
+      "Benzoino",
+      "Liquirizia",
+      "Patchouli"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Lavanda",
+        70
+      ],
+      [
+        "Legnoso",
+        68
+      ],
+      [
+        "Aromatico",
+        66
+      ],
+      [
+        "Talcato",
+        64
+      ],
+      [
+        "Resinoso",
+        59
+      ]
+    ],
+    "p100": 110,
+    "stag": [
+      64,
+      30,
+      98,
+      98
+    ],
+    "gn": [
+      52,
+      56
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Marcata",
+    "vers": 3.4,
+    "qp": 4,
+    "voto": 4.1,
+    "pop": 93,
+    "occasioni": [
+      "Appuntamento",
+      "Sera/Eventi",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "guerlain-lhomme-ideal",
+    "nome": "L'Homme Idéal EDP",
+    "brand": "Guerlain",
+    "tipo": "Designer",
+    "anno": 2016,
+    "naso": "Thierry Wasser e Delphine Jelk",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Dolce Ciliegiosa Vanigliata",
+    "descrizione": "Mandorla, spezie e lavanda su ciliegia, vaniglia e incenso, con fava tonka, cuoio e sandalo. Una firma ambrata magnetica e opulenta. Il tocco dolce la rende immediata. Ideale quando vuoi farti ricordare, pensata per lui.",
+    "testa": [
+      "Mandorla",
+      "Spezie",
+      "Lavanda",
+      "Bergamotto",
+      "Rosmarino",
+      "Timo"
+    ],
+    "cuore": [
+      "Ciliegia",
+      "Vaniglia",
+      "Incenso",
+      "Rosa bulgara"
+    ],
+    "fondo": [
+      "Fava tonka",
+      "Cuoio",
+      "Sandalo"
+    ],
+    "accordi": [
+      [
+        "Dolce",
+        95
+      ],
+      [
+        "Ciliegia",
+        89
+      ],
+      [
+        "Vanigliato",
+        87
+      ],
+      [
+        "Mandorla",
+        85
+      ],
+      [
+        "Frutta secca",
+        73
+      ],
+      [
+        "Speziato",
+        67
+      ]
+    ],
+    "p100": 130,
+    "stag": [
+      40,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      31,
+      76
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.2,
+    "voto": 4.4,
+    "pop": 94,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "guerlain-vetiver",
+    "nome": "Vetiver EDT",
+    "brand": "Guerlain",
+    "tipo": "Designer",
+    "anno": 2000,
+    "naso": "Jean-Paul Guerlain",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Agrumata Legnosa Terrosa",
+    "descrizione": "Dall'apertura di bergamotto, tabacco e limone al cuore di vetiver, pepe e garofano, fino a vetiver, muschio di quercia e cuoio. Il taglio aromatico la rende pulita e portabile. Una firma aromatica dinamica e portabile, il jolly del guardaroba: declinata al maschile con carattere.",
+    "testa": [
+      "Bergamotto",
+      "Tabacco",
+      "Limone",
+      "Noce moscata",
+      "Neroli",
+      "Coriandolo"
+    ],
+    "cuore": [
+      "Vetiver",
+      "Pepe",
+      "Garofano",
+      "Salvia",
+      "Sandalo",
+      "Rizoma di iris"
+    ],
+    "fondo": [
+      "Vetiver",
+      "Muschio di quercia",
+      "Cuoio",
+      "Mirra",
+      "Zibetto",
+      "Fava tonka"
+    ],
+    "accordi": [
+      [
+        "Aromatico",
+        95
+      ],
+      [
+        "Agrumato",
+        82
+      ],
+      [
+        "Legnoso",
+        77
+      ],
+      [
+        "Terroso",
+        69
+      ],
+      [
+        "Speziato",
+        68
+      ],
+      [
+        "Tabacco",
+        51
+      ]
+    ],
+    "p100": 115,
+    "stag": [
+      94,
+      77,
+      80,
+      67
+    ],
+    "gn": [
+      83,
+      28
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Moderata",
+    "vers": 4.5,
+    "qp": 4.1,
+    "voto": 4.2,
+    "pop": 90,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio",
+      "Sport/Palestra"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito"
+    ],
+    "flags": [
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "guerlain-la-petite-robe-noire",
+    "nome": "La Petite Robe Noire EDT",
+    "brand": "Guerlain",
+    "tipo": "Designer",
+    "anno": 2012,
+    "naso": "Thierry Wasser",
+    "genere": "Femminile",
+    "conc": "EDT",
+    "famiglia": "Gourmand",
+    "sottofamiglia": "Gourmand Dolce Ciliegiosa Fruttata",
+    "descrizione": "Testa di amarena, mandorla e bacche rosse, cuore di liquirizia, rosa e tè, fondo di vaniglia, anice e fava tonka. Una firma gourmand golosa e cremosa, difficile da non amare: dichiaratamente femminile.",
+    "testa": [
+      "Amarena",
+      "Mandorla",
+      "Bacche rosse",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Liquirizia",
+      "Rosa",
+      "Tè",
+      "Rosa taif"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Anice",
+      "Fava tonka",
+      "Patchouli",
+      "Iris"
+    ],
+    "accordi": [
+      [
+        "Dolce",
+        95
+      ],
+      [
+        "Ciliegia",
+        74
+      ],
+      [
+        "Fruttato",
+        73
+      ],
+      [
+        "Mandorla",
+        69
+      ],
+      [
+        "Frutta secca",
+        65
+      ],
+      [
+        "Speziato",
+        58
+      ]
+    ],
+    "p100": 110,
+    "stag": [
+      51,
+      14,
+      92,
+      98
+    ],
+    "gn": [
+      35,
+      69
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.7,
+    "voto": 3.7,
+    "pop": 88,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "guerlain-lheure-bleue",
+    "nome": "L'Heure Bleue EDP",
+    "brand": "Guerlain",
+    "tipo": "Designer",
+    "anno": 1912,
+    "naso": "Jacques Guerlain",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Talcata Vanigliata Speziata",
+    "descrizione": "Apre su anice, neroli e coriandolo, con eliotropio, garofano e violetta nel cuore e iris, vaniglia e benzoino nel fondo. Il velo talcato la rende elegante e confortevole. Una firma floreale raffinata e delicata, un classico che non stanca mai: pensata per lei.",
+    "testa": [
+      "Anice",
+      "Neroli",
+      "Coriandolo",
+      "Bergamotto",
+      "Limone"
+    ],
+    "cuore": [
+      "Eliotropio",
+      "Garofano",
+      "Violetta",
+      "Chiodi di garofano",
+      "Neroli",
+      "Ylang ylang"
+    ],
+    "fondo": [
+      "Iris",
+      "Vaniglia",
+      "Benzoino",
+      "Sandalo",
+      "Fava tonka",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Talcato",
+        95
+      ],
+      [
+        "Floreale",
+        77
+      ],
+      [
+        "Vanigliato",
+        76
+      ],
+      [
+        "Speziato",
+        73
+      ],
+      [
+        "Violetta",
+        63
+      ],
+      [
+        "Legnoso",
+        61
+      ]
+    ],
+    "p100": 130,
+    "stag": [
+      78,
+      47,
+      85,
+      79
+    ],
+    "gn": [
+      66,
+      42
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4,
+    "qp": 4.2,
+    "voto": 4.3,
+    "pop": 90,
+    "occasioni": [
+      "Appuntamento",
+      "Quotidiano",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "guerlain-habit-rouge",
+    "nome": "Habit Rouge EDT",
+    "brand": "Guerlain",
+    "tipo": "Designer",
+    "anno": 1988,
+    "naso": "Jean-Paul Guerlain",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Agrumata Legnosa Speziata",
+    "descrizione": "Testa di limone, legno di rosa Brasiliano e arancia, cuore di rosa, garofano e sandalo, fondo di vaniglia, cuoio e ambra. Una firma ambrata calda e sensuale, da riservare ai momenti speciali: dal carattere deciso.",
+    "testa": [
+      "Limone",
+      "Legno di rosa Brasiliano",
+      "Arancia",
+      "Bergamotto",
+      "Lime",
+      "Tangerino"
+    ],
+    "cuore": [
+      "Rosa",
+      "Garofano",
+      "Sandalo",
+      "Cannella",
+      "Patchouli",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Cuoio",
+      "Ambra",
+      "Benzoino",
+      "Muschio di quercia",
+      "Labdano"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Legnoso",
+        68
+      ],
+      [
+        "Speziato",
+        64
+      ],
+      [
+        "Ambrato",
+        57
+      ],
+      [
+        "Vanigliato",
+        55
+      ],
+      [
+        "Aromatico",
+        54
+      ]
+    ],
+    "p100": 110,
+    "stag": [
+      58,
+      19,
+      93,
+      98
+    ],
+    "gn": [
+      38,
+      75
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Marcata",
+    "vers": 3,
+    "qp": 4.1,
+    "voto": 4.2,
+    "pop": 89,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "tom-ford-black-orchid",
+    "nome": "Black Orchid",
+    "brand": "Tom Ford",
+    "tipo": "Nicchia",
+    "anno": 2006,
+    "naso": "David Apel e Pierre Negrin",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Speziata Terrosa Legnosa",
+    "descrizione": "Dall'apertura di tartufo, gardenia e ribes nero al cuore di orchidea, spezie e gardenia, fino a cioccolato Messicano, patchouli e vaniglia. Le spezie accendono il carattere. Una firma ambrata opulenta e magnetica, ideale quando vuoi farti ricordare: dichiaratamente femminile.",
+    "testa": [
+      "Tartufo",
+      "Gardenia",
+      "Ribes nero",
+      "Ylang ylang",
+      "Gelsomino",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Orchidea",
+      "Spezie",
+      "Gardenia",
+      "Note fruttate",
+      "Ylang ylang",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Cioccolato Messicano",
+      "Patchouli",
+      "Vaniglia",
+      "Incenso",
+      "Ambra",
+      "Sandalo"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Terroso",
+        82
+      ],
+      [
+        "Legnoso",
+        81
+      ],
+      [
+        "Dolce",
+        73
+      ],
+      [
+        "Ambrato",
+        65
+      ],
+      [
+        "Patchouli",
+        63
+      ]
+    ],
+    "p100": 160,
+    "stag": [
+      37,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      30,
+      77
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.8,
+    "voto": 3.9,
+    "pop": 90,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "tom-ford-ombre-leather",
+    "nome": "Ombré Leather",
+    "brand": "Tom Ford",
+    "tipo": "Nicchia",
+    "anno": 2018,
+    "naso": "Sonia Constant",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Cuoiata",
+    "sottofamiglia": "Cuoiata Animalica Speziata Floreale",
+    "descrizione": "Testa di cardamomo, cuore di cuoio e gelsomino sambac, fondo di ambra, muschio vegetale e patchouli. Il cuoio le dà un'anima decisa. Una firma cuoiata avvolgente e sensuale, perfetta per la sera: portabile da tutti.",
+    "testa": [
+      "Cardamomo"
+    ],
+    "cuore": [
+      "Cuoio",
+      "Gelsomino sambac"
+    ],
+    "fondo": [
+      "Ambra",
+      "Muschio vegetale",
+      "Patchouli"
+    ],
+    "accordi": [
+      [
+        "Cuoiato",
+        95
+      ],
+      [
+        "Animalico",
+        69
+      ],
+      [
+        "Speziato",
+        58
+      ],
+      [
+        "Floreale bianco",
+        56
+      ],
+      [
+        "Ambrato",
+        54
+      ],
+      [
+        "Affumicato",
+        51
+      ]
+    ],
+    "p100": 160,
+    "stag": [
+      45,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      29,
+      83
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.2,
+    "voto": 4.3,
+    "pop": 92,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia",
+      "fumo"
+    ]
+  },
+  {
+    "id": "tom-ford-lost-cherry",
+    "nome": "Lost Cherry",
+    "brand": "Tom Ford",
+    "tipo": "Nicchia",
+    "anno": 2018,
+    "naso": "Louise Turner",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Ciliegiosa Dolce Mandorlata",
+    "descrizione": "Mandorla amara, ciliegia nera e liquore alla ciliegia su amarena, prugna e rosa Turca, con vaniglia, fava tonka e cannella. La ciliegia aggiunge un tocco goloso e vibrante. Una firma floreale elegante e delicata, perfetta per un appuntamento: portabile da tutti.",
+    "testa": [
+      "Mandorla amara",
+      "Ciliegia nera",
+      "Liquore alla ciliegia"
+    ],
+    "cuore": [
+      "Amarena",
+      "Prugna",
+      "Rosa Turca",
+      "Gelsomino sambac"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Fava tonka",
+      "Cannella",
+      "Balsamo del perù",
+      "Sandalo",
+      "Benzoino"
+    ],
+    "accordi": [
+      [
+        "Ciliegia",
+        95
+      ],
+      [
+        "Dolce",
+        87
+      ],
+      [
+        "Mandorla",
+        81
+      ],
+      [
+        "Frutta secca",
+        73
+      ],
+      [
+        "Fruttato",
+        69
+      ],
+      [
+        "Vanigliato",
+        62
+      ]
+    ],
+    "p100": 390,
+    "stag": [
+      80,
+      55,
+      79,
+      71
+    ],
+    "gn": [
+      72,
+      32
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.1,
+    "qp": 3.4,
+    "voto": 4.1,
+    "pop": 90,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "tom-ford-beau-de-jour",
+    "nome": "Beau de Jour",
+    "brand": "Tom Ford",
+    "tipo": "Nicchia",
+    "anno": 2020,
+    "naso": "Non dichiarato",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Speziata Lavandata Legnosa",
+    "descrizione": "Estratto di lavanda e lavanda: poi muschio di quercia, rosmarino e menta, quindi patchouli e ambra. Una firma aromatica portabile e brillante. Il taglio aromatico la rende pulita e portabile. Il jolly del guardaroba, pensata per lui.",
+    "testa": [
+      "Estratto di lavanda",
+      "Lavanda"
+    ],
+    "cuore": [
+      "Muschio di quercia",
+      "Rosmarino",
+      "Menta",
+      "Basilico",
+      "Geranio"
+    ],
+    "fondo": [
+      "Patchouli",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Aromatico",
+        95
+      ],
+      [
+        "Speziato",
+        91
+      ],
+      [
+        "Lavanda",
+        69
+      ],
+      [
+        "Legnoso",
+        62
+      ],
+      [
+        "Terroso",
+        56
+      ],
+      [
+        "Patchouli",
+        55
+      ]
+    ],
+    "p100": 160,
+    "stag": [
+      79,
+      61,
+      86,
+      76
+    ],
+    "gn": [
+      77,
+      30
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.3,
+    "qp": 4.2,
+    "voto": 4.3,
+    "pop": 86,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "tom-ford-noir-extreme",
+    "nome": "Noir Extreme",
+    "brand": "Tom Ford",
+    "tipo": "Nicchia",
+    "anno": 2015,
+    "naso": "Sonia Constant",
+    "genere": "Maschile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Speziata Dolce Vanigliata",
+    "descrizione": "Testa di cardamomo, noce moscata e zafferano, cuore di kulfi, rosa e mastice o lentisco, fondo di vaniglia, ambra e note legnose. Le spezie accendono il carattere. Una firma ambrata sensuale e magnetica, perfetta per le serate importanti: declinata al maschile con carattere.",
+    "testa": [
+      "Cardamomo",
+      "Noce moscata",
+      "Zafferano",
+      "Mandarino",
+      "Neroli"
+    ],
+    "cuore": [
+      "Kulfi",
+      "Rosa",
+      "Mastice o lentisco",
+      "Fiore d'arancio",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Ambra",
+      "Note legnose",
+      "Sandalo"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Dolce",
+        87
+      ],
+      [
+        "Vanigliato",
+        86
+      ],
+      [
+        "Legnoso",
+        83
+      ],
+      [
+        "Talcato",
+        67
+      ],
+      [
+        "Ambrato",
+        64
+      ]
+    ],
+    "p100": 160,
+    "stag": [
+      33,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      25,
+      85
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.2,
+    "voto": 4.4,
+    "pop": 91,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "tom-ford-fabulous",
+    "nome": "Fabulous",
+    "brand": "Tom Ford",
+    "tipo": "Nicchia",
+    "anno": 2017,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Cuoiata",
+    "sottofamiglia": "Cuoiata Aromatica Vanigliata Mandorlata",
+    "descrizione": "Testa di lavanda e salvia sclarea, cuore di cuoio, mandorla amara e vaniglia, fondo di cuoio, fava tonka e Cashmeran. Una firma cuoiata avvolgente e decisa. Il taglio aromatico la rende pulita e portabile. Perfetta per la sera, unisex, da condividere senza etichette.",
+    "testa": [
+      "Lavanda",
+      "Salvia sclarea"
+    ],
+    "cuore": [
+      "Cuoio",
+      "Mandorla amara",
+      "Vaniglia",
+      "Iris"
+    ],
+    "fondo": [
+      "Cuoio",
+      "Fava tonka",
+      "Cashmeran",
+      "Legni bianchi",
+      "Ambra"
+    ],
+    "accordi": [
+      [
+        "Aromatico",
+        95
+      ],
+      [
+        "Cuoiato",
+        91
+      ],
+      [
+        "Vanigliato",
+        87
+      ],
+      [
+        "Mandorla",
+        82
+      ],
+      [
+        "Legnoso",
+        79
+      ],
+      [
+        "Ambrato",
+        78
+      ]
+    ],
+    "p100": 390,
+    "stag": [
+      42,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      29,
+      82
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.1,
+    "voto": 3.8,
+    "pop": 84,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "tom-ford-soleil-blanc",
+    "nome": "Soleil Blanc",
+    "brand": "Tom Ford",
+    "tipo": "Nicchia",
+    "anno": 2016,
+    "naso": "Natalie Gracia-Cetto",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Coccosa Dolce Tuberosa",
+    "descrizione": "Testa di pistacchio, bergamotto e cardamomo, cuore di tuberosa, ylang ylang e gelsomino, fondo di cocco, ambra e fava tonka. Una firma floreale elegante e romantica. Il cuore di fiori bianchi è il vero protagonista. Ideale quando vuoi farti notare senza alzare la voce, portabile da tutti.",
+    "testa": [
+      "Pistacchio",
+      "Bergamotto",
+      "Cardamomo",
+      "Pepe rosa"
+    ],
+    "cuore": [
+      "Tuberosa",
+      "Ylang ylang",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Cocco",
+      "Ambra",
+      "Fava tonka",
+      "Benzoino"
+    ],
+    "accordi": [
+      [
+        "Floreale bianco",
+        95
+      ],
+      [
+        "Cocco",
+        89
+      ],
+      [
+        "Dolce",
+        83
+      ],
+      [
+        "Tuberosa",
+        74
+      ],
+      [
+        "Ambrato",
+        73
+      ],
+      [
+        "Floreale",
+        71
+      ]
+    ],
+    "p100": 390,
+    "stag": [
+      80,
+      54,
+      80,
+      72
+    ],
+    "gn": [
+      71,
+      34
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.1,
+    "qp": 3.4,
+    "voto": 4.1,
+    "pop": 87,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "tom-ford-bitter-peach",
+    "nome": "Bitter Peach",
+    "brand": "Tom Ford",
+    "tipo": "Nicchia",
+    "anno": 2020,
+    "naso": "Non dichiarato",
+    "genere": "Unisex",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Legnosa Speziata Fruttata",
+    "descrizione": "Pesca, arancia rossa e cardamomo su rum, cognac e davana, con vaniglia, foglia di patchouli Indonesiano e fava tonka. Una firma ambrata opulenta e avvolgente, perfetta per le serate importanti: unisex, da condividere senza etichette.",
+    "testa": [
+      "Pesca",
+      "Arancia rossa",
+      "Cardamomo",
+      "Eliotropio"
+    ],
+    "cuore": [
+      "Rum",
+      "Cognac",
+      "Davana",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Foglia di patchouli Indonesiano",
+      "Fava tonka",
+      "Sandalo",
+      "Benzoino",
+      "Cashmeran"
+    ],
+    "accordi": [
+      [
+        "Legnoso",
+        95
+      ],
+      [
+        "Speziato",
+        81
+      ],
+      [
+        "Fruttato",
+        78
+      ],
+      [
+        "Vanigliato",
+        73
+      ],
+      [
+        "Ambrato",
+        73
+      ],
+      [
+        "Dolce",
+        71
+      ]
+    ],
+    "p100": 390,
+    "stag": [
+      34,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      26,
+      84
+    ],
+    "long": [
+      9,
+      12
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3,
+    "voto": 3.7,
+    "pop": 82,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "jean-paul-gaultier-le-male-elixir",
+    "nome": "Le Male Elixir",
+    "brand": "Jean Paul Gaultier",
+    "tipo": "Designer",
+    "anno": 2023,
+    "naso": "Quentin Bisch",
+    "genere": "Maschile",
+    "conc": "Parfum",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Dolce Mielata",
+    "descrizione": "Dall'apertura di lavanda e menta al cuore di vaniglia e benzoino, fino a miele, fava tonka e tabacco. Una firma ambrata avvolgente e magnetica. Il fondo goloso allunga la scia. Da riservare ai momenti speciali, pensata per lui.",
+    "testa": [
+      "Lavanda",
+      "Menta"
+    ],
+    "cuore": [
+      "Vaniglia",
+      "Benzoino"
+    ],
+    "fondo": [
+      "Miele",
+      "Fava tonka",
+      "Tabacco"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Dolce",
+        78
+      ],
+      [
+        "Miele",
+        69
+      ],
+      [
+        "Aromatico",
+        59
+      ],
+      [
+        "Ambrato",
+        58
+      ],
+      [
+        "Lavanda",
+        55
+      ]
+    ],
+    "p100": 140,
+    "stag": [
+      36,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      31,
+      76
+    ],
+    "long": [
+      10,
+      13
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.3,
+    "voto": 4.5,
+    "pop": 99,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "jean-paul-gaultier-le-male-le-parfum",
+    "nome": "Le Male Le Parfum",
+    "brand": "Jean Paul Gaultier",
+    "tipo": "Designer",
+    "anno": 2020,
+    "naso": "Quentin Bisch e Natalie Gracia-Cetto",
+    "genere": "Maschile",
+    "conc": "Parfum",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Speziata Vanigliata Lavandata",
+    "descrizione": "Cardamomo: poi lavanda e iris, quindi vaniglia, note orientali e note boschive. Una firma ambrata avvolgente e sensuale. Le spezie accendono il carattere. Da riservare ai momenti speciali, dal carattere deciso.",
+    "testa": [
+      "Cardamomo"
+    ],
+    "cuore": [
+      "Lavanda",
+      "Iris"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Note orientali",
+      "Note boschive"
+    ],
+    "accordi": [
+      [
+        "Speziato",
+        95
+      ],
+      [
+        "Vanigliato",
+        77
+      ],
+      [
+        "Lavanda",
+        65
+      ],
+      [
+        "Aromatico",
+        64
+      ],
+      [
+        "Talcato",
+        64
+      ],
+      [
+        "Iridato",
+        63
+      ]
+    ],
+    "p100": 140,
+    "stag": [
+      41,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      30,
+      78
+    ],
+    "long": [
+      10,
+      13
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.4,
+    "voto": 4.6,
+    "pop": 99,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "macchia"
+    ]
+  },
+  {
+    "id": "jean-paul-gaultier-scandal",
+    "nome": "Scandal EDP",
+    "brand": "Jean Paul Gaultier",
+    "tipo": "Designer",
+    "anno": 2017,
+    "naso": "Daphné Bugey, Fabrice Pellegrin e Christophe Raynaud",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Mielata Dolce Agrumata",
+    "descrizione": "Testa di arancia rossa e mandarino, cuore di miele, gardenia e fiore d'arancio, fondo di cera d'api, caramello e patchouli. Una firma floreale raffinata e delicata. Il miele addolcisce ogni sfumatura. Ideale quando vuoi farti notare senza alzare la voce, dichiaratamente femminile.",
+    "testa": [
+      "Arancia rossa",
+      "Mandarino"
+    ],
+    "cuore": [
+      "Miele",
+      "Gardenia",
+      "Fiore d'arancio",
+      "Gelsomino",
+      "Pesca"
+    ],
+    "fondo": [
+      "Cera d'api",
+      "Caramello",
+      "Patchouli",
+      "Liquirizia"
+    ],
+    "accordi": [
+      [
+        "Miele",
+        95
+      ],
+      [
+        "Dolce",
+        78
+      ],
+      [
+        "Floreale bianco",
+        73
+      ],
+      [
+        "Agrumato",
+        63
+      ],
+      [
+        "Caramello",
+        56
+      ],
+      [
+        "Animalico",
+        54
+      ]
+    ],
+    "p100": 110,
+    "stag": [
+      87,
+      59,
+      82,
+      72
+    ],
+    "gn": [
+      78,
+      29
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Moderata",
+    "vers": 4.1,
+    "qp": 3.8,
+    "voto": 3.9,
+    "pop": 89,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "nuca",
+      "dietro_orecchie"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "jean-paul-gaultier-classique",
+    "nome": "Classique EDT",
+    "brand": "Jean Paul Gaultier",
+    "tipo": "Designer",
+    "anno": 1993,
+    "naso": "Jacques Cavallier Belletrud",
+    "genere": "Femminile",
+    "conc": "EDT",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Dolce Talcata Agrumata",
+    "descrizione": "Fiore d'arancio, anice stellato e rosa su ylang ylang, zenzero e orchidea, con vaniglia, ambra e muschio. Una firma floreale luminosa e delicata. Il cuore di fiori bianchi è il vero protagonista. Delicata ma difficile da dimenticare, luminosa e femminile.",
+    "testa": [
+      "Fiore d'arancio",
+      "Anice stellato",
+      "Rosa",
+      "Mandarino",
+      "Pera",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Ylang ylang",
+      "Zenzero",
+      "Orchidea",
+      "Tuberosa",
+      "Iris",
+      "Prugna"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Ambra",
+      "Muschio",
+      "Cannella",
+      "Sandalo"
+    ],
+    "accordi": [
+      [
+        "Floreale bianco",
+        95
+      ],
+      [
+        "Dolce",
+        93
+      ],
+      [
+        "Talcato",
+        92
+      ],
+      [
+        "Agrumato",
+        83
+      ],
+      [
+        "Vanigliato",
+        73
+      ],
+      [
+        "Floreale",
+        70
+      ]
+    ],
+    "p100": 95,
+    "stag": [
+      96,
+      76,
+      71,
+      58
+    ],
+    "gn": [
+      80,
+      29
+    ],
+    "long": [
+      4,
+      6
+    ],
+    "scia": "Moderata",
+    "vers": 4.1,
+    "qp": 4.1,
+    "voto": 3.9,
+    "pop": 90,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "nuca"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "jean-paul-gaultier-la-belle",
+    "nome": "La Belle EDP",
+    "brand": "Jean Paul Gaultier",
+    "tipo": "Designer",
+    "anno": 2019,
+    "naso": "Quentin Bisch e Sonia Constant",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Fruttata Dolce",
+    "descrizione": "Pera e bergamotto: poi note floreali e cuoio, quindi vaniglia, vetiver e ambra. Una firma ambrata opulenta e magnetica, ideale quando vuoi farti ricordare: dichiaratamente femminile.",
+    "testa": [
+      "Pera",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Note floreali",
+      "Cuoio"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Vetiver",
+      "Ambra",
+      "Muschio"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Fruttato",
+        80
+      ],
+      [
+        "Dolce",
+        78
+      ],
+      [
+        "Talcato",
+        64
+      ],
+      [
+        "Acquatico",
+        57
+      ],
+      [
+        "Aromatico",
+        55
+      ]
+    ],
+    "p100": 110,
+    "stag": [
+      52,
+      19,
+      93,
+      98
+    ],
+    "gn": [
+      40,
+      68
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.8,
+    "qp": 4.1,
+    "voto": 4.2,
+    "pop": 92,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "jean-paul-gaultier-ultra-male",
+    "nome": "Ultra Male EDT",
+    "brand": "Jean Paul Gaultier",
+    "tipo": "Designer",
+    "anno": 2015,
+    "naso": "Francis Kurkdjian",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Fruttata Aromatica",
+    "descrizione": "Testa di pera, lavanda e menta, cuore di cannella, salvia sclarea e carvi, fondo di buccia di vaniglia nera, ambra e patchouli. Una firma ambrata opulenta e sensuale. Il fondo goloso allunga la scia. Un abbraccio che resta sulla pelle, dal carattere deciso.",
+    "testa": [
+      "Pera",
+      "Lavanda",
+      "Menta",
+      "Bergamotto",
+      "Limone"
+    ],
+    "cuore": [
+      "Cannella",
+      "Salvia sclarea",
+      "Carvi"
+    ],
+    "fondo": [
+      "Buccia di vaniglia nera",
+      "Ambra",
+      "Patchouli",
+      "Legno di cedro"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Fruttato",
+        77
+      ],
+      [
+        "Aromatico",
+        77
+      ],
+      [
+        "Dolce",
+        76
+      ],
+      [
+        "Cannella",
+        68
+      ],
+      [
+        "Speziato",
+        67
+      ]
+    ],
+    "p100": 95,
+    "stag": [
+      39,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      26,
+      84
+    ],
+    "long": [
+      6,
+      9
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4.5,
+    "voto": 4.4,
+    "pop": 96,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "jean-paul-gaultier-le-beau",
+    "nome": "Le Beau EDT",
+    "brand": "Jean Paul Gaultier",
+    "tipo": "Designer",
+    "anno": 2019,
+    "naso": "Quentin Bisch e Sonia Constant",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Gourmand",
+    "sottofamiglia": "Gourmand Coccosa Vanigliata Dolce",
+    "descrizione": "Apre su bergamotto, con cocco nel cuore e fava tonka nel fondo. Una firma gourmand irresistibile e avvolgente, ideale per un appuntamento: pensata per lui.",
+    "testa": [
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Cocco"
+    ],
+    "fondo": [
+      "Fava tonka"
+    ],
+    "accordi": [
+      [
+        "Cocco",
+        95
+      ],
+      [
+        "Vanigliato",
+        81
+      ],
+      [
+        "Dolce",
+        74
+      ],
+      [
+        "Agrumato",
+        62
+      ],
+      [
+        "Cremoso",
+        55
+      ],
+      [
+        "Aromatico",
+        54
+      ]
+    ],
+    "p100": 95,
+    "stag": [
+      61,
+      29,
+      87,
+      98
+    ],
+    "gn": [
+      40,
+      68
+    ],
+    "long": [
+      6,
+      8
+    ],
+    "scia": "Marcata",
+    "vers": 3.1,
+    "qp": 4.5,
+    "voto": 4.3,
+    "pop": 94,
+    "occasioni": [
+      "Appuntamento",
+      "Sera/Eventi",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "paco-rabanne-invictus",
+    "nome": "Invictus EDT",
+    "brand": "Paco Rabanne",
+    "tipo": "Designer",
+    "anno": 2013,
+    "naso": "Veronique Nyberg, Anne Flipo, Olivier Polge e Dominique Ropion",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Acquatica",
+    "sottofamiglia": "Acquatica Agrumata Aromatica Speziata",
+    "descrizione": "Dall'apertura di note marine, pompelmo e mandarino al cuore di foglia d'alloro e gelsomino, fino a ambra grigia, legno di guaiaco e muschio di quercia. L'apertura sferzante mette subito di buon umore. Una firma acquatica fresca e salata, perfetta con il caldo: pensata per lui.",
+    "testa": [
+      "Note marine",
+      "Pompelmo",
+      "Mandarino"
+    ],
+    "cuore": [
+      "Foglia d'alloro",
+      "Gelsomino"
+    ],
+    "fondo": [
+      "Ambra grigia",
+      "Legno di guaiaco",
+      "Muschio di quercia",
+      "Patchouli"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Acquatico",
+        84
+      ],
+      [
+        "Aromatico",
+        81
+      ],
+      [
+        "Speziato",
+        68
+      ],
+      [
+        "Legnoso",
+        59
+      ],
+      [
+        "Salato",
+        55
+      ]
+    ],
+    "p100": 95,
+    "stag": [
+      98,
+      98,
+      50,
+      14
+    ],
+    "gn": [
+      95,
+      20
+    ],
+    "long": [
+      4,
+      6
+    ],
+    "scia": "Intima",
+    "vers": 4.3,
+    "qp": 4.1,
+    "voto": 3.8,
+    "pop": 90,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Sport/Palestra",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  },
+  {
+    "id": "paco-rabanne-phantom",
+    "nome": "Phantom EDT",
+    "brand": "Paco Rabanne",
+    "tipo": "Designer",
+    "anno": 2021,
+    "naso": "Anne Flipo, Dominique Ropion, Loc Dong e Juliette Karagueuzoglou",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Agrumata Vanigliata Lavandata",
+    "descrizione": "Dall'apertura di lavanda, scorza di limone e limone di Amalfi al cuore di lavanda, mela e note terrose, fino a vaniglia, lavanda e vetiver. L'apertura sferzante mette subito di buon umore. Una firma aromatica pulita e portabile, il jolly del guardaroba: pensata per lui.",
+    "testa": [
+      "Lavanda",
+      "Scorza di limone",
+      "Limone di Amalfi"
+    ],
+    "cuore": [
+      "Lavanda",
+      "Mela",
+      "Note terrose",
+      "Fumo",
+      "Patchouli"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Lavanda",
+      "Vetiver"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Vanigliato",
+        81
+      ],
+      [
+        "Lavanda",
+        74
+      ],
+      [
+        "Terroso",
+        67
+      ],
+      [
+        "Aromatico",
+        67
+      ],
+      [
+        "Legnoso",
+        53
+      ]
+    ],
+    "p100": 95,
+    "stag": [
+      98,
+      89,
+      73,
+      56
+    ],
+    "gn": [
+      87,
+      23
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Moderata",
+    "vers": 4.4,
+    "qp": 3.9,
+    "voto": 3.6,
+    "pop": 85,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio",
+      "Sport/Palestra"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "paco-rabanne-olympea",
+    "nome": "Olympéa EDP",
+    "brand": "Paco Rabanne",
+    "tipo": "Designer",
+    "anno": 2015,
+    "naso": "Loc Dong, Anne Flipo e Dominique Ropion",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Salata Floreale",
+    "descrizione": "Apre su gelsomino acquatico, mandarino verde e fiore di zenzero, con vaniglia e sale nel cuore e legno di cashmere, ambra grigia e sandalo nel fondo. Una firma ambrata magnetica e sensuale. Il fondo goloso allunga la scia. Ideale quando vuoi farti ricordare, dichiaratamente femminile.",
+    "testa": [
+      "Gelsomino acquatico",
+      "Mandarino verde",
+      "Fiore di zenzero"
+    ],
+    "cuore": [
+      "Vaniglia",
+      "Sale"
+    ],
+    "fondo": [
+      "Legno di cashmere",
+      "Ambra grigia",
+      "Sandalo"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Salato",
+        82
+      ],
+      [
+        "Floreale bianco",
+        75
+      ],
+      [
+        "Legnoso",
+        70
+      ],
+      [
+        "Ambrato",
+        62
+      ],
+      [
+        "Talcato",
+        61
+      ]
+    ],
+    "p100": 110,
+    "stag": [
+      41,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      31,
+      77
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.8,
+    "voto": 3.9,
+    "pop": 91,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "paco-rabanne-fame",
+    "nome": "Fame EDP",
+    "brand": "Paco Rabanne",
+    "tipo": "Designer",
+    "anno": 2022,
+    "naso": "Dora Baghriche, Marie Salamagne, Alberto Morillas e Fabrice Pellegrin",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Tropicale Fruttata Vanigliata",
+    "descrizione": "Mango e bergamotto su gelsomino e olibano, con vaniglia e sandalo. Una firma floreale delicata e luminosa. Il tocco tropicale sa di vacanza. Delicata ma difficile da dimenticare, dichiaratamente femminile.",
+    "testa": [
+      "Mango",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Gelsomino",
+      "Olibano"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Sandalo"
+    ],
+    "accordi": [
+      [
+        "Tropicale",
+        95
+      ],
+      [
+        "Fruttato",
+        82
+      ],
+      [
+        "Vanigliato",
+        82
+      ],
+      [
+        "Dolce",
+        80
+      ],
+      [
+        "Legnoso",
+        70
+      ],
+      [
+        "Floreale bianco",
+        64
+      ]
+    ],
+    "p100": 110,
+    "stag": [
+      92,
+      66,
+      79,
+      67
+    ],
+    "gn": [
+      72,
+      34
+    ],
+    "long": [
+      7,
+      10
+    ],
+    "scia": "Marcata",
+    "vers": 4.1,
+    "qp": 3.8,
+    "voto": 3.9,
+    "pop": 86,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "paco-rabanne-1-million-parfum",
+    "nome": "1 Million Parfum",
+    "brand": "Paco Rabanne",
+    "tipo": "Designer",
+    "anno": 2020,
+    "naso": "Quentin Bisch, Christophe Raynaud e Sonia Constant",
+    "genere": "Maschile",
+    "conc": "Parfum",
+    "famiglia": "Cuoiata",
+    "sottofamiglia": "Cuoiata Floreale Tuberosa Ambrata",
+    "descrizione": "Testa di tuberosa, note solari e sale, cuore di olio di monoi, cuoio e ambra grigia, fondo di Cashmeran, labdano e pino. Una firma cuoiata avvolgente e sensuale. Il cuore di fiori bianchi è il vero protagonista. Perfetta per la sera, dal carattere deciso.",
+    "testa": [
+      "Tuberosa",
+      "Note solari",
+      "Sale"
+    ],
+    "cuore": [
+      "Olio di monoi",
+      "Cuoio",
+      "Ambra grigia"
+    ],
+    "fondo": [
+      "Cashmeran",
+      "Labdano",
+      "Pino"
+    ],
+    "accordi": [
+      [
+        "Floreale bianco",
+        95
+      ],
+      [
+        "Tuberosa",
+        88
+      ],
+      [
+        "Ambrato",
+        79
+      ],
+      [
+        "Animalico",
+        77
+      ],
+      [
+        "Legnoso",
+        63
+      ],
+      [
+        "Salato",
+        59
+      ]
+    ],
+    "p100": 140,
+    "stag": [
+      46,
+      19,
+      98,
+      98
+    ],
+    "gn": [
+      40,
+      65
+    ],
+    "long": [
+      10,
+      13
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 4,
+    "voto": 4.1,
+    "pop": 89,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "macchia"
+    ]
+  },
+  {
+    "id": "paco-rabanne-pour-homme",
+    "nome": "Pour Homme EDT",
+    "brand": "Paco Rabanne",
+    "tipo": "Designer",
+    "anno": 1973,
+    "naso": "Jean Martel",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Aromatica",
+    "sottofamiglia": "Aromatica Speziata Muschiata Legnosa",
+    "descrizione": "Apre su rosmarino, salvia sclarea e legno di rosa Brasiliano, con lavanda, geranio e fava tonka nel cuore e muschio di quercia, miele e muschio nel fondo. Una firma aromatica fresca e pulita. Il taglio aromatico la rende pulita e portabile. Da tenere a portata di mano, dal carattere deciso.",
+    "testa": [
+      "Rosmarino",
+      "Salvia sclarea",
+      "Legno di rosa Brasiliano"
+    ],
+    "cuore": [
+      "Lavanda",
+      "Geranio",
+      "Fava tonka"
+    ],
+    "fondo": [
+      "Muschio di quercia",
+      "Miele",
+      "Muschio",
+      "Ambra",
+      "Tabacco"
+    ],
+    "accordi": [
+      [
+        "Aromatico",
+        95
+      ],
+      [
+        "Speziato",
+        73
+      ],
+      [
+        "Muschiato",
+        64
+      ],
+      [
+        "Legnoso",
+        63
+      ],
+      [
+        "Lavanda",
+        62
+      ],
+      [
+        "Terroso",
+        55
+      ]
+    ],
+    "p100": 95,
+    "stag": [
+      83,
+      65,
+      81,
+      71
+    ],
+    "gn": [
+      78,
+      27
+    ],
+    "long": [
+      6,
+      8
+    ],
+    "scia": "Marcata",
+    "vers": 4.4,
+    "qp": 4.2,
+    "voto": 4,
+    "pop": 86,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "centro_petto"
+    ],
+    "flags": []
+  },
+  {
+    "id": "dolce-gabbana-devotion",
+    "nome": "Devotion EDP",
+    "brand": "Dolce & Gabbana",
+    "tipo": "Designer",
+    "anno": 2023,
+    "naso": "Olivier Cresp",
+    "genere": "Femminile",
+    "conc": "EDP",
+    "famiglia": "Ambrata",
+    "sottofamiglia": "Ambrata Vanigliata Dolce Floreale",
+    "descrizione": "Apre su limone candito, con panna cotta, fiore d'arancio e rum nel cuore e vaniglia nel fondo. Una firma ambrata sensuale e opulenta, da riservare ai momenti speciali: dichiaratamente femminile.",
+    "testa": [
+      "Limone candito"
+    ],
+    "cuore": [
+      "Panna cotta",
+      "Fiore d'arancio",
+      "Rum"
+    ],
+    "fondo": [
+      "Vaniglia"
+    ],
+    "accordi": [
+      [
+        "Vanigliato",
+        95
+      ],
+      [
+        "Dolce",
+        88
+      ],
+      [
+        "Floreale bianco",
+        64
+      ],
+      [
+        "Cremoso",
+        52
+      ],
+      [
+        "Alcolico",
+        51
+      ],
+      [
+        "Talcato",
+        51
+      ]
+    ],
+    "p100": 110,
+    "stag": [
+      43,
+      10,
+      98,
+      98
+    ],
+    "gn": [
+      34,
+      70
+    ],
+    "long": [
+      8,
+      11
+    ],
+    "scia": "Intensa",
+    "vers": 2.7,
+    "qp": 3.9,
+    "voto": 4,
+    "pop": 91,
+    "occasioni": [
+      "Sera/Eventi",
+      "Appuntamento",
+      "Cerimonia"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "centro_petto",
+      "nuca"
+    ],
+    "flags": [
+      "intensa",
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "dolce-gabbana-the-one",
+    "nome": "The One EDT",
+    "brand": "Dolce & Gabbana",
+    "tipo": "Designer",
+    "anno": 2006,
+    "naso": "Christine Nagel",
+    "genere": "Femminile",
+    "conc": "EDT",
+    "famiglia": "Floreale",
+    "sottofamiglia": "Floreale Fruttata Vanigliata Talcata",
+    "descrizione": "Pesca, litchi e mandarino su giglio, prugna e gelsomino, con vaniglia, ambra e muschio. Una firma floreale raffinata e delicata, un classico che non stanca mai: pensata per lei.",
+    "testa": [
+      "Pesca",
+      "Litchi",
+      "Mandarino",
+      "Bergamotto"
+    ],
+    "cuore": [
+      "Giglio",
+      "Prugna",
+      "Gelsomino",
+      "Mughetto"
+    ],
+    "fondo": [
+      "Vaniglia",
+      "Ambra",
+      "Muschio",
+      "Vetiver"
+    ],
+    "accordi": [
+      [
+        "Fruttato",
+        95
+      ],
+      [
+        "Floreale bianco",
+        82
+      ],
+      [
+        "Vanigliato",
+        76
+      ],
+      [
+        "Talcato",
+        65
+      ],
+      [
+        "Dolce",
+        64
+      ],
+      [
+        "Ambrato",
+        55
+      ]
+    ],
+    "p100": 95,
+    "stag": [
+      81,
+      51,
+      80,
+      74
+    ],
+    "gn": [
+      67,
+      40
+    ],
+    "long": [
+      5,
+      7
+    ],
+    "scia": "Moderata",
+    "vers": 4.2,
+    "qp": 4.1,
+    "voto": 3.9,
+    "pop": 92,
+    "occasioni": [
+      "Quotidiano",
+      "Appuntamento",
+      "Viaggio",
+      "Ufficio/Scuola"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "nuca"
+    ],
+    "flags": [
+      "dolce",
+      "agrumi",
+      "foto",
+      "macchia"
+    ]
+  },
+  {
+    "id": "dolce-gabbana-light-blue-pour-homme",
+    "nome": "Light Blue pour Homme EDT",
+    "brand": "Dolce & Gabbana",
+    "tipo": "Designer",
+    "anno": 2007,
+    "naso": "Alberto Morillas",
+    "genere": "Maschile",
+    "conc": "EDT",
+    "famiglia": "Agrumata",
+    "sottofamiglia": "Agrumata Speziata Aromatica Legnosa",
+    "descrizione": "Pompelmo, bergamotto e mandarino di Sicilia: poi pepe, rosmarino e legno di rosa Brasiliano, quindi muschio, incenso e muschio di quercia. Una firma agrumata fresca e luminosa. L'apertura sferzante mette subito di buon umore. Il jolly per le giornate piene, dal carattere deciso.",
+    "testa": [
+      "Pompelmo",
+      "Bergamotto",
+      "Mandarino di Sicilia",
+      "Ginepro"
+    ],
+    "cuore": [
+      "Pepe",
+      "Rosmarino",
+      "Legno di rosa Brasiliano"
+    ],
+    "fondo": [
+      "Muschio",
+      "Incenso",
+      "Muschio di quercia"
+    ],
+    "accordi": [
+      [
+        "Agrumato",
+        95
+      ],
+      [
+        "Speziato",
+        90
+      ],
+      [
+        "Aromatico",
+        73
+      ],
+      [
+        "Legnoso",
+        59
+      ],
+      [
+        "Muschiato",
+        44
+      ]
+    ],
+    "p100": 95,
+    "stag": [
+      98,
+      98,
+      63,
+      39
+    ],
+    "gn": [
+      91,
+      20
+    ],
+    "long": [
+      4,
+      6
+    ],
+    "scia": "Intima",
+    "vers": 4.1,
+    "qp": 4.2,
+    "voto": 4,
+    "pop": 90,
+    "occasioni": [
+      "Quotidiano",
+      "Ufficio/Scuola",
+      "Sport/Palestra",
+      "Viaggio"
+    ],
+    "punti": [
+      "lati_collo",
+      "polsi",
+      "piega_gomito",
+      "caviglie"
+    ],
+    "flags": [
+      "agrumi",
+      "foto"
+    ]
+  }
+]

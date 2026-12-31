@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="it" dir="ltr" data-lang="it" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f2ea" />
+    <meta
+      name="description"
+      content="Sillage — enciclopedia del profumo, catalogo avanzato, dashboard olfattive e guida pratica alla routine. Prezzi indicativi, schede dettagliate, quiz e calcolatore spruzzi."
+    />
+    <title>Sillage — Atlante del Profumo</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('sillage.theme');
+          var t = raw ? JSON.parse(raw) : null;
+          if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+        try {
+          var lingue = { it: ['it', 'ltr'], en: ['en', 'ltr'], fr: ['fr', 'ltr'], es: ['es', 'ltr'], de: ['de', 'ltr'], pt: ['pt', 'ltr'], ar: ['ar', 'rtl'], ja: ['ja', 'ltr'], zh: ['zh', 'ltr'] };
+          var salvata = localStorage.getItem('sillage.lingua');
+          var codice = salvata;
+          try {
+            codice = JSON.parse(salvata);
+          } catch (e2) {}
+          if (codice && lingue[codice]) {
+            document.documentElement.lang = lingue[codice][0];
+            document.documentElement.dir = lingue[codice][1];
+            document.documentElement.dataset.lang = codice;
+          }
+        } catch (e3) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
