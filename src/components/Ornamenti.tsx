@@ -80,7 +80,10 @@ const BOTTIGLIE: Bottiglia[] = [
 export function MazzoProfumi({ className }: { className?: string }) {
   return (
     <div className={cn('relative mx-auto aspect-square w-full', className)} aria-hidden="true">
-      <div className="pointer-events-none absolute inset-[10%] rounded-full bg-gold/15 blur-3xl" />
+      <div
+        className="pointer-events-none absolute inset-[10%] rounded-full"
+        style={{ background: 'radial-gradient(closest-side, rgb(var(--c-gold) / 0.15), transparent)' }}
+      />
 
       <svg viewBox="0 0 320 320" className="pointer-events-none absolute inset-0 h-full w-full" fill="none" focusable="false">
         <circle cx="160" cy="168" r="146" stroke="rgb(var(--c-gold))" strokeWidth="1" strokeDasharray="1 7" strokeLinecap="round" opacity="0.5" />

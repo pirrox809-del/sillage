@@ -224,6 +224,10 @@ type Cell = {
   rx: number; ry: number; rw: number; rh: number; hx: number; hy: number; nx: number; ny: number;
   r1: number; r2: number; r3: number; size: number; fx: number; fy: number; fc: RGB;
   lt: number; bend: number; pa: number;
+  /** Piano precalcolato per la modalità corrente: ritardo e curvatura del viaggio. */
+  pd: number; pbd: number;
+  /** Scala di 12 colori inchiostro→alone, calcolata una volta per ciclo. */
+  cols: string[];
 };
 type Phase = 'text' | 'dissolving' | 'field' | 'gathering';
 
@@ -291,6 +295,7 @@ function createEngine(cv: HTMLCanvasElement, text: string, pal: Palette, opts: E
   let phaseStart = 0;
   let raf = 0;
   let timer = 0;
+  let lastDraw = 0;
   let intro = true;
   let active = true;
   let destroyed = false;
@@ -302,6 +307,13 @@ function createEngine(cv: HTMLCanvasElement, text: string, pal: Palette, opts: E
       p.fx = q.x;
       p.fy = q.y;
       p.fc = q.c;
+      // Piano e colori si calcolano qui una volta sola: il fotogramma non alloca più nulla.
+      const pl = plan(mode, p, W, H);
+      p.pd = pl.delay;
+      p.pbd = pl.bend;
+      const cols: string[] = new Array(12);
+      for (let k = 0; k < 12; k++) cols[k] = rgbStr(pal.ink, q.c, smooth(k / 11 / 0.6));
+      p.cols = cols;
     }
   }
 
@@ -312,7 +324,8 @@ function createEngine(cv: HTMLCanvasElement, text: string, pal: Palette, opts: E
       parts = [];
       return;
     }
-    dpr = Math.min(2, window.devicePixelRatio || 1);
+    // DPR 1.5: a schermo le particelle sono identiche, il canvas disegna il 44% di pixel in meno.
+    dpr = Math.min(1.5, window.devicePixelRatio || 1);
     cv.width = Math.max(1, Math.round(W * dpr));
     cv.height = Math.max(1, Math.round(H * dpr));
     textCv.width = cv.width;
@@ -353,7 +366,7 @@ function createEngine(cv: HTMLCanvasElement, text: string, pal: Palette, opts: E
     const Y0 = Math.max(0, Math.floor((primaY - fs * 1.1) * dpr));
     const Y1 = Math.min(cv.height, Math.ceil((primaY + (lines.length - 1) * lh + fs * 1.1) * dpr));
     const d = o.getImageData(0, 0, cv.width, cv.height).data;
-    const cap = W < 640 ? 1500 : 2400;
+    const cap = W < 640 ? 800 : 1100;
     let cs = Math.max(2, Math.round(3 * dpr));
     let pts: number[][] = [];
     for (;;) {
@@ -414,6 +427,9 @@ function createEngine(cv: HTMLCanvasElement, text: string, pal: Palette, opts: E
         lt: 0,
         bend: 0,
         pa: 0,
+        pd: 0,
+        pbd: 0,
+        cols: [],
       };
     });
     g.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -432,37 +448,40 @@ function createEngine(cv: HTMLCanvasElement, text: string, pal: Palette, opts: E
     raf = 0;
     const lead = intro && phase === 'gathering' ? INTRO_LEAD : 0;
     const prog = clamp((now - phaseStart) / TIMING.travel + lead);
-    const out = phase === 'dissolving';
-    g.setTransform(1, 0, 0, 1, 0, 0);
-    g.clearRect(0, 0, cv.width, cv.height);
-    for (const p of parts) {
-      const pl = plan(mode, p, W, H);
-      const lt = clamp((prog - pl.delay * 0.55) / 0.45);
-      p.lt = lt;
-      p.bend = pl.bend;
-      p.pa = out ? 1 - smooth(lt / 0.18) : smooth((lt - 0.82) / 0.18);
-      if (p.pa <= 0.002) continue;
-      g.globalAlpha = p.pa;
-      g.drawImage(textCv, p.rx, p.ry, p.rw, p.rh, p.rx, p.ry, p.rw, p.rh);
+    // Al massimo ~60 fotogrammi al secondo: sui display a 120 Hz il viaggio resta fluido
+    // senza raddoppiare il lavoro di disegno.
+    if (now - lastDraw >= 15.5 || prog >= 1) {
+      lastDraw = now;
+      const out = phase === 'dissolving';
+      g.setTransform(1, 0, 0, 1, 0, 0);
+      g.clearRect(0, 0, cv.width, cv.height);
+      for (const p of parts) {
+        const lt = clamp((prog - p.pd * 0.55) / 0.45);
+        p.lt = lt;
+        p.pa = out ? 1 - smooth(lt / 0.18) : smooth((lt - 0.82) / 0.18);
+        if (p.pa <= 0.002) continue;
+        g.globalAlpha = p.pa;
+        g.drawImage(textCv, p.rx, p.ry, p.rw, p.rh, p.rx, p.ry, p.rw, p.rh);
+      }
+      g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      for (const p of parts) {
+        const lt = p.lt;
+        if (lt <= 0 || lt >= 1) continue;
+        const a: [number, number] = out ? [p.hx, p.hy] : [p.fx, p.fy];
+        const b: [number, number] = out ? [p.fx, p.fy] : [p.hx, p.hy];
+        const q = bowAt(a, b, out ? p.pbd : -p.pbd, lt);
+        const e = out ? q[2] : 1 - q[2];
+        let alpha = 0.1 + 0.9 * (1 - smooth((e - 0.45) / 0.55));
+        alpha *= out ? 1 - smooth((lt - 0.85) / 0.15) : smooth(lt / 0.15) * (1 - p.pa);
+        if (alpha <= 0.004) continue;
+        g.globalAlpha = Math.min(1, alpha);
+        g.fillStyle = p.cols[Math.round(e * 11)] ?? p.cols[0] ?? '';
+        g.beginPath();
+        g.arc(q[0], q[1], (p.size * mix(1, 1.7, smooth(e))) / 2, 0, 6.2832);
+        g.fill();
+      }
+      g.globalAlpha = 1;
     }
-    g.setTransform(dpr, 0, 0, dpr, 0, 0);
-    for (const p of parts) {
-      const lt = p.lt;
-      if (lt <= 0 || lt >= 1) continue;
-      const a: [number, number] = out ? [p.hx, p.hy] : [p.fx, p.fy];
-      const b: [number, number] = out ? [p.fx, p.fy] : [p.hx, p.hy];
-      const q = bowAt(a, b, out ? p.bend : -p.bend, lt);
-      const e = out ? q[2] : 1 - q[2];
-      let alpha = 0.1 + 0.9 * (1 - smooth((e - 0.45) / 0.55));
-      alpha *= out ? 1 - smooth((lt - 0.85) / 0.15) : smooth(lt / 0.15) * (1 - p.pa);
-      if (alpha <= 0.004) continue;
-      g.globalAlpha = Math.min(1, alpha);
-      g.fillStyle = rgbStr(pal.ink, p.fc, smooth(e / 0.6));
-      g.beginPath();
-      g.arc(q[0], q[1], (p.size * mix(1, 1.7, smooth(e))) / 2, 0, 6.2832);
-      g.fill();
-    }
-    g.globalAlpha = 1;
     if (prog < 1) raf = requestAnimationFrame(frame);
     else advance();
   }
@@ -492,6 +511,7 @@ function createEngine(cv: HTMLCanvasElement, text: string, pal: Palette, opts: E
         mode = nextMode();
         reroll();
       }
+      lastDraw = 0;
       frame(performance.now());
     }
   }

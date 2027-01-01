@@ -442,7 +442,11 @@ export function Calcolatore() {
           <div className="min-w-0 space-y-5">
             <div className="card-raised overflow-hidden">
               <div className="relative overflow-hidden bg-ink px-5 py-6 text-paper sm:px-7 sm:py-7">
-                <div className="pointer-events-none absolute -end-16 -top-20 h-64 w-64 rounded-full bg-brass/30 blur-3xl" aria-hidden="true" />
+                <div
+                  className="pointer-events-none absolute -end-16 -top-20 h-64 w-64 rounded-full"
+                  style={{ background: 'radial-gradient(closest-side, rgb(var(--c-brass) / 0.3), transparent)' }}
+                  aria-hidden="true"
+                />
                 <div className="relative flex flex-wrap items-end justify-between gap-5">
                   <div>
                     <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-paper/60">{t('calc.risultato.doseConsigliata')}</p>

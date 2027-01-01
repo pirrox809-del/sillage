@@ -96,7 +96,10 @@ export function ScontrinoWishlist({ wishlist }: ScontrinoWishlistProps) {
     >
       {/* L'alone decorativo resta dentro il bordo; la carta può invece uscire trascinandola. */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-3xl" aria-hidden="true">
-        <div className="absolute -end-20 -top-24 h-72 w-72 rounded-full bg-brass/10 blur-3xl" />
+        <div
+          className="absolute -end-20 -top-24 h-72 w-72 rounded-full"
+          style={{ background: 'radial-gradient(closest-side, rgb(var(--c-brass) / 0.1), transparent)' }}
+        />
       </div>
       <div className="relative grid grid-cols-1 gap-8 p-5 sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,380px)] lg:items-center lg:gap-10">
         <div className="min-w-0">

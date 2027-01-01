@@ -15,8 +15,9 @@ import { cn } from '../../lib/utils';
  *
  * Risparmio energetico: su touch/tablet/schermi stretti, con reduced-motion,
  * con Save-Data o con batteria scarica in scarica resta un fotogramma statico
- * (nessun rAF); su desktop il disegno è limitato a ~30 fotogrammi al secondo e
- * a DPR 1.5, così la CPU non lavora a vuoto mentre si legge o si scorre.
+ * (nessun rAF); su desktop il disegno procede a ~60 fotogrammi al secondo con
+ * DPR 1 e i corpuscoli raggruppati per tonalità (tre soli fillStyle per
+ * fotogramma), così il movimento è fluido senza far lavorare la CPU a vuoto.
  */
 
 export interface FlowFieldBackgroundProps {
@@ -51,8 +52,9 @@ const INTERACTION_RADIUS = 150;
 const REPULSION = 0.05;
 const FRICTION = 0.95;
 const MAX_DT = 100;
-const FRAME_MS = 1000 / 30;
-const MAX_DPR = 1.5;
+/** ~60 fps: la soglia a 15,2 ms fa disegnare ogni fotogramma a 60 Hz e uno su due a 120 Hz. */
+const FRAME_MS = 1000 / 60 - 1.5;
+const MAX_DPR = 1;
 const BATTERY_LOW = 0.35;
 
 /** Quota dei corpuscoli per tonalità: ink fino a 60%, brass fino a 82%, poi sage. */
@@ -103,6 +105,7 @@ export function FlowFieldBackground({
     let lastDraw = 0;
     let acc = 0;
     let running = false;
+    let hasSize = false;
     let staticMode = false;
     let batteryStatic = false;
     let roRaf = 0;
@@ -205,13 +208,17 @@ export function FlowFieldBackground({
     }
 
     function drawParticles() {
-      for (const p of particles) {
-        // Entra, resta, esce: l'alpha segue un triangolo sull'età.
-        const envelope = 1 - Math.abs(p.age / p.life - 0.5) * 2;
-        if (envelope <= 0) continue;
-        ctx.globalAlpha = envelope * baseAlpha;
-        ctx.fillStyle = tones[p.tone] ?? tones[0];
-        ctx.fillRect(p.x, p.y, p.size, p.size);
+      // Un fillStyle per tonalità invece di uno per corpuscolo: meno stato cambiato a ogni fotogramma.
+      for (let ti = 0; ti < tones.length; ti++) {
+        ctx.fillStyle = tones[ti] ?? tones[0];
+        for (const p of particles) {
+          if (p.tone !== ti) continue;
+          // Entra, resta, esce: l'alpha segue un triangolo sull'età.
+          const envelope = 1 - Math.abs(p.age / p.life - 0.5) * 2;
+          if (envelope <= 0) continue;
+          ctx.globalAlpha = envelope * baseAlpha;
+          ctx.fillRect(p.x, p.y, p.size, p.size);
+        }
       }
       ctx.globalAlpha = 1;
     }
@@ -251,7 +258,7 @@ export function FlowFieldBackground({
         steps++;
       }
       if (steps === 4) acc = 0;
-      // Il disegno procede a ~30 fps: metà del costo per fotogramma, stessa morbidezza.
+      // Il disegno procede a ~60 fps (a 120 Hz un fotogramma ogni due).
       if (!lastDraw) lastDraw = now - FRAME_MS;
       const dtDraw = now - lastDraw;
       if (dtDraw < FRAME_MS) return;
@@ -260,7 +267,7 @@ export function FlowFieldBackground({
     }
 
     function start() {
-      if (running || staticMode || document.hidden || width <= 0) return;
+      if (running || staticMode || document.hidden || !hasSize) return;
       running = true;
       last = 0;
       lastDraw = 0;
@@ -277,11 +284,21 @@ export function FlowFieldBackground({
     function resize() {
       const cw = container!.clientWidth;
       const ch = container!.clientHeight;
-      if (cw <= 0 || ch <= 0) return;
+      // Contenitore nascosto (display:none): si ferma il ciclo invece di disegnare a vuoto.
+      if (cw <= 0 || ch <= 0) {
+        hasSize = false;
+        stop();
+        return;
+      }
+      hasSize = true;
       const dpr = Math.min(window.devicePixelRatio || 1, MAX_DPR);
       const pw = Math.round(cw * dpr);
       const ph = Math.round(ch * dpr);
-      if (cw === width && ch === height && canvas!.width === pw && canvas!.height === ph) return;
+      if (cw === width && ch === height && canvas!.width === pw && canvas!.height === ph) {
+        // Stesse dimensioni ma ciclo fermo (contenitore tornato visibile): si riparte.
+        if (!staticMode) start();
+        return;
+      }
 
       const oldW = width;
       const oldH = height;
@@ -309,6 +326,7 @@ export function FlowFieldBackground({
 
       readTones();
       if (staticMode) drawStatic();
+      else if (!running) start();
     }
 
     /** Passa da animazione a fotogramma fermo (o viceversa) senza ricreare il canvas. */
