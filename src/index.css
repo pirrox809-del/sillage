@@ -312,10 +312,10 @@
     top: 0;
     left: 0;
     z-index: 9999;
-    width: 48px;
-    height: 48px;
-    /* Nell'icona 192×192 la punta cade a (8px, 8px); a 48px equivale a (2px, 2px) */
-    margin: -2px 0 0 -2px;
+    width: 28px;
+    height: 28px;
+    /* Nell'icona 192×192 la punta cade a (8px, 8px); a 28px equivale a 1,1667px */
+    margin: -1.1667px 0 0 -1.1667px;
     pointer-events: none;
     opacity: 0;
     will-change: transform;
@@ -329,11 +329,11 @@
   .cursore-profumo__corpo {
     width: 100%;
     height: 100%;
-    transform-origin: 2px 2px;
+    transform-origin: 1.1667px 1.1667px;
     transition:
       transform 80ms cubic-bezier(0.2, 0.8, 0.3, 1),
       filter 80ms ease;
-    filter: drop-shadow(0 1px 1.5px rgb(var(--c-shadow) / 0.35));
+    filter: drop-shadow(0 0.75px 1px rgb(var(--c-shadow) / 0.35));
   }
 
   .cursore-profumo__corpo img {
@@ -345,12 +345,12 @@
   }
 
   .cursore-profumo.is-interattivo .cursore-profumo__corpo {
-    transform: scale(1.18);
-    filter: drop-shadow(0 1.5px 2.5px rgb(var(--c-gold) / 0.5));
+    transform: scale(1.12);
+    filter: drop-shadow(0 1px 1.5px rgb(var(--c-gold) / 0.45));
   }
 
   .cursore-profumo.is-premuto .cursore-profumo__corpo {
-    transform: scale(0.9);
+    transform: scale(0.92);
     transition-duration: 40ms;
   }
 }
