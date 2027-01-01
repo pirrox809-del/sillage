@@ -700,7 +700,7 @@ export function Dashboard({ id }: { id: string }) {
             sottotitolo={t('dashboard.uso.sottotitolo')}
           />
 
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,300px)_minmax(0,1fr)]">
+          <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,300px)_minmax(0,1fr)]">
             {/* Mappa corporea */}
             <div className="rounded-3xl border border-line bg-raised/50 p-4 sm:p-5">
               <h3 className="text-center font-display text-lg font-medium text-ink">{t('dashboard.uso.mappaTitolo')}</h3>
@@ -835,48 +835,48 @@ export function Dashboard({ id }: { id: string }) {
                   ))}
                 </ul>
               </div>
-            </div>
-          </div>
 
-          {/* Dove NON metterlo + tessuti */}
-          <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
-            <div className="rounded-3xl border border-wine/25 bg-wine/5 p-5">
-              <h3 className="flex items-center gap-2 font-display text-xl font-medium text-ink">
-                <Info className="h-5 w-5 text-wine" aria-hidden="true" />
-                {t('dashboard.uso.doveNonMetterlo')}
-              </h3>
-              <ul className="mt-3.5 space-y-2.5">
-                {f.guida_uso.dove_non_metterlo.map((voce) => (
-                  <li key={voce} className="flex items-start gap-2.5 text-[13px] leading-relaxed text-ink/85">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-wine" aria-hidden="true" />
-                    <span>{tl(voce)}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
+              {/* Dove NON metterlo + tessuti */}
+              <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
+                <div className="rounded-3xl border border-wine/25 bg-wine/5 p-5">
+                  <h3 className="flex items-center gap-2 font-display text-xl font-medium text-ink">
+                    <Info className="h-5 w-5 text-wine" aria-hidden="true" />
+                    {t('dashboard.uso.doveNonMetterlo')}
+                  </h3>
+                  <ul className="mt-3.5 space-y-2.5">
+                    {f.guida_uso.dove_non_metterlo.map((voce) => (
+                      <li key={voce} className="flex items-start gap-2.5 text-[13px] leading-relaxed text-ink/85">
+                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-wine" aria-hidden="true" />
+                        <span>{tl(voce)}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
 
-            <div className="rounded-3xl border border-line bg-raised/50 p-5">
-              <h3 className="flex items-center gap-2 font-display text-xl font-medium text-ink">
-                <Shirt className="h-5 w-5 text-sage" aria-hidden="true" />
-                {t('dashboard.uso.tessutiTitolo')}
-              </h3>
-              <p className="mt-3.5 text-[13px] leading-relaxed text-ink/85">{tl(f.guida_uso.note_tessuti)}</p>
-              <ul className="mt-4 space-y-2.5 border-t border-line/70 pt-4 text-[13px] leading-relaxed text-ink/85">
-                <li className="flex items-start gap-2.5">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" aria-hidden="true" />
-                  <span>
-                    <strong className="font-semibold text-ink">{t('dashboard.uso.distanzaTitolo')}</strong>{' '}
-                    {t('dashboard.uso.distanzaTesto')}
-                  </span>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" aria-hidden="true" />
-                  <span>
-                    <strong className="font-semibold text-ink">{t('dashboard.uso.capelliTitolo')}</strong>{' '}
-                    {t('dashboard.uso.capelliTesto')}
-                  </span>
-                </li>
-              </ul>
+                <div className="rounded-3xl border border-line bg-raised/50 p-5">
+                  <h3 className="flex items-center gap-2 font-display text-xl font-medium text-ink">
+                    <Shirt className="h-5 w-5 text-sage" aria-hidden="true" />
+                    {t('dashboard.uso.tessutiTitolo')}
+                  </h3>
+                  <p className="mt-3.5 text-[13px] leading-relaxed text-ink/85">{tl(f.guida_uso.note_tessuti)}</p>
+                  <ul className="mt-4 space-y-2.5 border-t border-line/70 pt-4 text-[13px] leading-relaxed text-ink/85">
+                    <li className="flex items-start gap-2.5">
+                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" aria-hidden="true" />
+                      <span>
+                        <strong className="font-semibold text-ink">{t('dashboard.uso.distanzaTitolo')}</strong>{' '}
+                        {t('dashboard.uso.distanzaTesto')}
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-2.5">
+                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sage" aria-hidden="true" />
+                      <span>
+                        <strong className="font-semibold text-ink">{t('dashboard.uso.capelliTitolo')}</strong>{' '}
+                        {t('dashboard.uso.capelliTesto')}
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -890,7 +890,7 @@ export function Dashboard({ id }: { id: string }) {
             sottotitolo={t('dashboard.abbinamenti.sottotitolo')}
           />
 
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+          <div className="grid grid-cols-1 items-start gap-4 md:grid-cols-2">
             <div className="rounded-3xl border border-line bg-raised/50 p-5">
               <h3 className="font-display text-xl font-medium text-ink">{t('dashboard.abbinamenti.stiliTitolo')}</h3>
               <p className="mt-1 text-xs leading-relaxed text-muted">{t('dashboard.abbinamenti.stiliDescrizione')}</p>

@@ -64,6 +64,7 @@ const frammento = {
   'calc.risultato.sintesi': '{spruzzi} · {contesto} · clima {clima}',
   'calc.risultato.pelle': 'Pelle {pelle}',
   'calc.risultato.scheda': 'Scheda {nome}',
+  'calc.risultato.schedaConcentrazione': 'Scheda concentrazione',
   'calc.bodymap.titolo': 'Dove applicarlo',
   'calc.bodymap.descrizione': 'Punti consigliati: {punti}',
 

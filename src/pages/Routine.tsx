@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from 'react';
+﻿import { useEffect, useMemo, useState } from 'react';
 import {
   AlertTriangle,
   Archive,
@@ -31,6 +31,7 @@ import { BodyMap } from '../components/BodyMap';
 import { SectionHeading } from '../components/ui';
 import { FiligranaOro } from '../components/Ornamenti';
 import { useI18n } from '../i18n';
+import { useApp } from '../store/AppStore';
 import { cn } from '../lib/utils';
 
 /* ------------------------------------------------------------------ */
@@ -182,6 +183,7 @@ function TabellaSpruzzi({
 
 export function Routine() {
   const { t, tl, routine } = useI18n();
+  const { catalogo } = useApp();
   const {
     hero,
     indice,
@@ -229,6 +231,16 @@ export function Routine() {
   };
 
   const infoPunto = PUNTI_CORPO[puntoSelezionato];
+
+  /** Profumi reali del catalogo che consigliano il punto selezionato. */
+  const esempiPunto = useMemo(
+    () =>
+      catalogo
+        .filter((f) => f.guida_uso.punti_consigliati.includes(puntoSelezionato))
+        .sort((a, b) => (b.popolarita ?? 0) - (a.popolarita ?? 0))
+        .slice(0, 4),
+    [catalogo, puntoSelezionato],
+  );
 
   return (
     <div className="pb-16">
@@ -356,19 +368,20 @@ export function Routine() {
               ))}
             </div>
 
-            <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,290px)_minmax(0,1fr)]">
+            <div className="mt-8 grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,290px)_minmax(0,1fr)]">
               <div className="card p-5">
                 <p className="mb-3 text-center text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">
                   {punti.mappa.selezionaPunto}
                 </p>
                 <BodyMap
+                  className="mx-auto max-w-[215px]"
                   punti={PUNTI_ORDINE}
                   selezionato={puntoSelezionato}
                   onSeleziona={setPuntoSelezionato}
                   descrizione={punti.mappa.descrizione}
                 />
               </div>
-              <div className="flex flex-col">
+              <div>
                 <div className="grid grid-cols-1 gap-2 sm:grid-cols-2" role="group" aria-label={t('routine.elencoPunti')}>
                   {PUNTI_ORDINE.map((p) => {
                     const info = PUNTI_CORPO[p];
@@ -399,10 +412,27 @@ export function Routine() {
                     );
                   })}
                 </div>
-                <div className="card-raised mt-4 flex-1 p-5" aria-live="polite">
+                <div className="card-raised mt-4 p-5" aria-live="polite">
                   <p className="eyebrow">{tl(infoPunto.zona)}</p>
                   <h3 className="mt-1.5 font-display text-2xl font-medium text-ink">{tl(infoPunto.label)}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted">{tl(infoPunto.descrizione)}</p>
+                  {esempiPunto.length ? (
+                    <>
+                      <p className="mt-4 border-t border-line/70 pt-3.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-brass">
+                        {punti.mappa.catalogoTitolo}
+                      </p>
+                      <ul className="mt-2.5 flex flex-wrap gap-2">
+                        {esempiPunto.map((f) => (
+                          <li key={f.id}>
+                            <a href={`#/profumo/${encodeURIComponent(f.id)}`} className="chip-button !py-1.5">
+                              <span className="text-muted">{f.brand}</span>
+                              <span className="font-medium text-ink">{f.nome}</span>
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    </>
+                  ) : null}
                 </div>
               </div>
             </div>

@@ -944,8 +944,41 @@ export function Confronta() {
                 <h2 className="font-display text-2xl font-medium text-ink">{t('confronta.radar.titolo')}</h2>
                 <p className="mt-1.5 text-sm leading-relaxed text-muted">{t('confronta.radar.descrizione')}</p>
               </div>
-              <div className="mt-2 lg:max-w-3xl">
-                <CompareRadar profumi={profumi} />
+              <div className="mt-4 grid grid-cols-1 items-center gap-6 lg:grid-cols-[minmax(0,440px)_minmax(0,1fr)]">
+                <div className="min-w-0">
+                  <CompareRadar profumi={profumi} />
+                </div>
+                <dl className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  {STAGIONI.map((s) => (
+                    <div key={s.value} className="rounded-2xl border border-line bg-raised/50 p-4">
+                      <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">
+                        {tl(s.label)}
+                      </dt>
+                      <dd className="mt-2.5 space-y-2">
+                        {profumi.map((p, i) => {
+                          const valore = p.stagioni[s.value];
+                          return (
+                            <div key={p.id}>
+                              <div className="mb-1 flex items-baseline justify-between gap-2 text-[11.5px]">
+                                <span className="truncate font-medium text-ink">{p.nome}</span>
+                                <span className="shrink-0 tabular-nums text-muted">{valore}/100</span>
+                              </div>
+                              <div className="h-1.5 overflow-hidden rounded-full bg-line/70">
+                                <div
+                                  className="h-full rounded-full"
+                                  style={{
+                                    width: `${valore}%`,
+                                    backgroundColor: COLORI_CONFRONTO[i % COLORI_CONFRONTO.length],
+                                  }}
+                                />
+                              </div>
+                            </div>
+                          );
+                        })}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
               </div>
             </section>
 
@@ -966,7 +999,7 @@ export function Confronta() {
                         <span className="truncate">{f.brand}</span>
                       </div>
                       <h3 className="mt-1 font-display text-xl font-medium leading-tight text-ink">{f.nome}</h3>
-                      <dl className="mt-4 space-y-4 text-[13px] leading-relaxed">
+                      <dl className="mt-4 flex-1 space-y-4 text-[13px] leading-relaxed">
                         <div>
                           <dt className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-brass">
                             Ideale per

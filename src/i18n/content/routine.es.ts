@@ -117,6 +117,7 @@ const routine: ContenutiRoutine = {
     ],
     "mappa": {
       "selezionaPunto": "Selecciona un punto en el mapa",
+      "catalogoTitolo": "Del catálogo: quién lo recomienda",
       "descrizione": "Mapa de los siete puntos de aplicación de perfumes"
     },
     "titoloSupporti": "¿Piel, telas o cabello?",

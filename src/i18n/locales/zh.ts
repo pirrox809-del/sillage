@@ -478,6 +478,7 @@ const dizionario: Partial<Record<Chiavi, string>> = {
   "calc.risultato.sintesi": "{spruzzi} · {contesto} · 气候 {clima}",
   "calc.risultato.pelle": "皮革{pelle}",
   "calc.risultato.scheda": "{nome}卡",
+  "calc.risultato.schedaConcentrazione": "浓度档案",
   "calc.bodymap.titolo": "在哪里应用它",
   "calc.bodymap.descrizione": "推荐针迹：{punti}",
   "calc.distribuzione.titolo": "建议分配",

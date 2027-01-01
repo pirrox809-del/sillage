@@ -478,6 +478,7 @@ const dizionario: Partial<Record<Chiavi, string>> = {
   "calc.risultato.sintesi": "{spruzzi} · {contesto} · climate {clima}",
   "calc.risultato.pelle": "Leather {pelle}",
   "calc.risultato.scheda": "{nome} card",
+  "calc.risultato.schedaConcentrazione": "Concentration profile",
   "calc.bodymap.titolo": "Where to apply it",
   "calc.bodymap.descrizione": "Recommended stitches: {punti}",
   "calc.distribuzione.titolo": "Suggested distribution",

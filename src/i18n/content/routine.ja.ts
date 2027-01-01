@@ -117,6 +117,7 @@ const routine: ContenutiRoutine = {
     ],
     "mappa": {
       "selezionaPunto": "地図上の点を選択します",
+      "catalogoTitolo": "カタログから：この部位をおすすめする香水",
       "descrizione": ""
     },
     "titoloSupporti": "皮膚、布地、それとも髪?",

@@ -644,6 +644,7 @@ const dizionario: Partial<Record<Chiavi, string>> = {
   'calc.risultato.sintesi': '{spruzzi} · {contesto} · 気候 {clima}',
   'calc.risultato.pelle': '肌質：{pelle}',
   'calc.risultato.scheda': '{nome} の詳細ページ',
+  'calc.risultato.schedaConcentrazione': '濃度プロフィール',
   'calc.bodymap.titolo': '塗る場所',
   'calc.bodymap.descrizione': '推奨ポイント：{punti}',
 

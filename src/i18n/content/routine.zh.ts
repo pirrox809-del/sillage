@@ -117,6 +117,7 @@ const routine: ContenutiRoutine = {
     ],
     "mappa": {
       "selezionaPunto": "在地图上选择一个点",
+      "catalogoTitolo": "目录中推荐这一部位的香水",
       "descrizione": "七大香水涂抹点图"
     },
     "titoloSupporti": "皮肤、织物还是头发？",

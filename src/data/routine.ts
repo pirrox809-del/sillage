@@ -66,6 +66,8 @@ export interface MappaRoutine {
   selezionaPunto: string;
   /** Descrizione accessibile della mappa corporea. */
   descrizione: string;
+  /** Etichetta del blocco con i profumi del catalogo che consigliano il punto selezionato. */
+  catalogoTitolo: string;
 }
 
 export interface SupportoRoutine {
@@ -411,6 +413,7 @@ export const ROUTINE_IT: ContenutiRoutine = {
     mappa: {
       selezionaPunto: 'Seleziona un punto sulla mappa',
       descrizione: 'Mappa dei sette punti di applicazione del profumo',
+      catalogoTitolo: 'Nel catalogo: profumi che lo consigliano',
     },
     titoloSupporti: 'Pelle, tessuti o capelli?',
     supporti: [

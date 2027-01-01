@@ -478,7 +478,7 @@ export function Calcolatore() {
                 <div className="rounded-3xl border border-line bg-raised/50 p-4">
                   <p className="text-center font-display text-lg font-medium text-ink">{t('calc.bodymap.titolo')}</p>
                   <BodyMap
-                    className="mt-2"
+                    className="mx-auto mt-2 max-w-[175px]"
                     punti={piano.punti}
                     selezionato={puntoAttivo}
                     onSeleziona={setPuntoSelezionato}
@@ -533,6 +533,19 @@ export function Calcolatore() {
                       </li>
                     ))}
                   </ul>
+
+                  <div className="mt-5 rounded-2xl border border-line bg-raised/50 p-4 sm:p-5">
+                    <p className="eyebrow">{t('calc.risultato.schedaConcentrazione')}</p>
+                    <div className="mt-1 flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+                      <h3 className="font-display text-lg font-medium text-ink">{tl(infoConc.nome)}</h3>
+                      <p className="text-[11.5px] tabular-nums text-muted">
+                        {tl(infoConc.oli)} · {tl(infoConc.durata)} · {tl(infoConc.scia)}
+                      </p>
+                    </div>
+                    <p className="mt-2 border-t border-line/70 pt-2 text-[12.5px] leading-relaxed text-ink/80">
+                      {tl(infoConc.nota)}
+                    </p>
+                  </div>
                 </div>
               </div>
 

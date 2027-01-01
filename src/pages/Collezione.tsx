@@ -536,12 +536,12 @@ export function Collezione() {
                   </span>
                 </div>
 
-                <div className="mt-6 columns-1 gap-x-8 md:columns-2 xl:columns-4">
-                  <div className="mb-7 break-inside-avoid">
+                <div className="mt-6 grid grid-cols-1 gap-x-10 gap-y-8 lg:grid-cols-3">
+                  <div>
                     <h3 className="mb-3 flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">
                       <BarChart3 className="h-3.5 w-3.5 text-brass" aria-hidden="true" /> {t('coll.famiglieOlfattive')}
                     </h3>
-                    <ul className="space-y-2.5">
+                    <ul className="grid grid-cols-1 gap-x-6 gap-y-2.5 sm:grid-cols-2 xl:grid-cols-2">
                       {copertura.perFamiglia.map((x) => (
                         <BarraCopertura
                           key={x.label}
@@ -549,64 +549,6 @@ export function Collezione() {
                           count={x.count}
                           totale={posseduti.length}
                           pallino={x.colore}
-                        />
-                      ))}
-                    </ul>
-                  </div>
-                  <div className="mb-7 break-inside-avoid">
-                    <h3 className="mb-3 flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">
-                      <BarChart3 className="h-3.5 w-3.5 text-brass" aria-hidden="true" /> {t('coll.stagioni')}
-                    </h3>
-                    <ul className="space-y-2.5">
-                      {copertura.perStagione.map((x) => (
-                        <BarraCopertura
-                          key={x.label}
-                          label={tl(x.label)}
-                          count={x.count}
-                          totale={posseduti.length}
-                          colore="bg-sage"
-                        />
-                      ))}
-                    </ul>
-                    <p className="mt-3 text-[11px] leading-relaxed text-muted">
-                      {t('coll.stagioniNota')}
-                    </p>
-                  </div>
-                  <div className="mb-7 break-inside-avoid">
-                    <h3 className="mb-3 flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">
-                      <BarChart3 className="h-3.5 w-3.5 text-brass" aria-hidden="true" /> {t('coll.occasioni')}
-                    </h3>
-                    <ul className="space-y-2.5">
-                      {copertura.perOccasione.map((x) => (
-                        <BarraCopertura
-                          key={x.label}
-                          label={tl(x.label)}
-                          count={x.count}
-                          totale={posseduti.length}
-                        />
-                      ))}
-                    </ul>
-                  </div>
-                  <div className="mb-7 break-inside-avoid">
-                    <h3 className="mb-3 flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">
-                      <BarChart3 className="h-3.5 w-3.5 text-brass" aria-hidden="true" /> {t('coll.fascePrezzo')}
-                    </h3>
-                    <ul className="space-y-2.5">
-                      {copertura.perFascia.map((x) => (
-                        <BarraCopertura
-                          key={x.label}
-                          label={tl(x.label)}
-                          count={x.count}
-                          totale={posseduti.length}
-                          colore={
-                            x.label === 'Lusso'
-                              ? 'bg-ink'
-                              : x.label === 'Designer'
-                                ? 'bg-brass'
-                                : x.label === 'Medio'
-                                  ? 'bg-sage'
-                                  : 'bg-amber'
-                          }
                         />
                       ))}
                     </ul>
@@ -622,6 +564,66 @@ export function Collezione() {
                         {t('coll.coperturaCompleta')}
                       </p>
                     )}
+                  </div>
+                  <div>
+                    <h3 className="mb-3 flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">
+                      <BarChart3 className="h-3.5 w-3.5 text-brass" aria-hidden="true" /> {t('coll.occasioni')}
+                    </h3>
+                    <ul className="space-y-2.5">
+                      {copertura.perOccasione.map((x) => (
+                        <BarraCopertura
+                          key={x.label}
+                          label={tl(x.label)}
+                          count={x.count}
+                          totale={posseduti.length}
+                        />
+                      ))}
+                    </ul>
+                  </div>
+                  <div className="space-y-7">
+                    <div>
+                      <h3 className="mb-3 flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">
+                        <BarChart3 className="h-3.5 w-3.5 text-brass" aria-hidden="true" /> {t('coll.stagioni')}
+                      </h3>
+                      <ul className="space-y-2.5">
+                        {copertura.perStagione.map((x) => (
+                          <BarraCopertura
+                            key={x.label}
+                            label={tl(x.label)}
+                            count={x.count}
+                            totale={posseduti.length}
+                            colore="bg-sage"
+                          />
+                        ))}
+                      </ul>
+                      <p className="mt-3 text-[11px] leading-relaxed text-muted">
+                        {t('coll.stagioniNota')}
+                      </p>
+                    </div>
+                    <div>
+                      <h3 className="mb-3 flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">
+                        <BarChart3 className="h-3.5 w-3.5 text-brass" aria-hidden="true" /> {t('coll.fascePrezzo')}
+                      </h3>
+                      <ul className="space-y-2.5">
+                        {copertura.perFascia.map((x) => (
+                          <BarraCopertura
+                            key={x.label}
+                            label={tl(x.label)}
+                            count={x.count}
+                            totale={posseduti.length}
+                            colore={
+                              x.label === 'Lusso'
+                                ? 'bg-ink'
+                                : x.label === 'Designer'
+                                  ? 'bg-brass'
+                                  : x.label === 'Medio'
+                                    ? 'bg-sage'
+                                    : 'bg-amber'
+                            }
+                          />
+                        ))}
+                      </ul>
+                    </div>
                   </div>
                 </div>
               </section>
