@@ -13,11 +13,12 @@ import { cn } from '../../lib/utils';
  * con l'area visibile, il disegno si ferma a scheda nascosta e con
  * prefers-reduced-motion resta un fotogramma fermo.
  *
- * Risparmio energetico: su touch/tablet/schermi stretti, con reduced-motion,
- * con Save-Data o con batteria scarica in scarica resta un fotogramma statico
- * (nessun rAF); su desktop il disegno procede a ~60 fotogrammi al secondo con
- * DPR 1 e i corpuscoli raggruppati per tonalità (tre soli fillStyle per
- * fotogramma), così il movimento è fluido senza far lavorare la CPU a vuoto.
+ * L'animazione gira su tutti i dispositivi (desktop, tablet, telefoni): il
+ * disegno procede a ~60 fotogrammi al secondo, il canvas resta entro un tetto
+ * di pixel (DPI adattivo: 2 sui telefoni, 1 su desktop/tablet), i corpuscoli
+ * sono raggruppati per tonalità (tre soli fillStyle per fotogramma) e il numero
+ * scala con l'area visibile. Con prefers-reduced-motion resta un fotogramma
+ * fermo; a scheda o contenitore nascosto il ciclo si ferma e riparte al ritorno.
  */
 
 export interface FlowFieldBackgroundProps {
@@ -54,8 +55,16 @@ const FRICTION = 0.95;
 const MAX_DT = 100;
 /** ~60 fps: la soglia a 15,2 ms fa disegnare ogni fotogramma a 60 Hz e uno su due a 120 Hz. */
 const FRAME_MS = 1000 / 60 - 1.5;
-const MAX_DPR = 1;
-const BATTERY_LOW = 0.35;
+/** Tetto di pixel del canvas: sui telefoni il DPR sale a 2 (puntini nitidi) senza costo extra. */
+const MAX_CANVAS_PIXELS = 1_400_000;
+const MAX_DPR = 2;
+
+/** DPR effettivo (passi da 0,5) che tiene il canvas sotto il tetto di pixel. */
+function dprPer(cw: number, ch: number): number {
+  const budget = Math.sqrt(MAX_CANVAS_PIXELS / Math.max(1, cw * ch));
+  const raw = Math.min(window.devicePixelRatio || 1, MAX_DPR, budget);
+  return Math.max(1, Math.floor(raw * 2) / 2);
+}
 
 /** Quota dei corpuscoli per tonalità: ink fino a 60%, brass fino a 82%, poi sage. */
 const TONE_MIX = [0.6, 0.82];
@@ -107,23 +116,10 @@ export function FlowFieldBackground({
     let running = false;
     let hasSize = false;
     let staticMode = false;
-    let batteryStatic = false;
     let roRaf = 0;
     const mouse = { x: -1000, y: -1000 };
 
     const reduceQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const touchQuery = window.matchMedia('(hover: none), (pointer: coarse), (max-width: 1023px)');
-
-    interface BatteryLike extends EventTarget {
-      charging: boolean;
-      level: number;
-    }
-
-    function risparmioRichiesto(): boolean {
-      if (reduceQuery.matches || touchQuery.matches || batteryStatic) return true;
-      const connessione = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
-      return connessione?.saveData === true;
-    }
 
     function readTones() {
       if (color) {
@@ -291,7 +287,7 @@ export function FlowFieldBackground({
         return;
       }
       hasSize = true;
-      const dpr = Math.min(window.devicePixelRatio || 1, MAX_DPR);
+      const dpr = dprPer(cw, ch);
       const pw = Math.round(cw * dpr);
       const ph = Math.round(ch * dpr);
       if (cw === width && ch === height && canvas!.width === pw && canvas!.height === ph) {
@@ -331,7 +327,7 @@ export function FlowFieldBackground({
 
     /** Passa da animazione a fotogramma fermo (o viceversa) senza ricreare il canvas. */
     function applicaModalita() {
-      const richiesto = risparmioRichiesto();
+      const richiesto = reduceQuery.matches;
       if (richiesto === staticMode) return;
       staticMode = richiesto;
       if (staticMode) {
@@ -379,35 +375,8 @@ export function FlowFieldBackground({
       mouse.y = -1000;
     };
 
-    // Batteria: se il portatile è scollegato e sotto il 35% si ferma sul fotogramma statico.
-    let battery: BatteryLike | null = null;
-    let smontato = false;
-    const aggiornaBatteria = () => {
-      if (!battery) return;
-      const prossimo = !battery.charging && battery.level <= BATTERY_LOW;
-      if (prossimo === batteryStatic) return;
-      batteryStatic = prossimo;
-      applicaModalita();
-    };
-    interface NavigatorBattery extends Navigator {
-      getBattery?: () => Promise<BatteryLike>;
-    }
-    const navBattery = navigator as NavigatorBattery;
-    if (typeof navBattery.getBattery === 'function') {
-      navBattery
-        .getBattery()
-        .then((b) => {
-          if (smontato) return;
-          battery = b;
-          b.addEventListener('chargingchange', aggiornaBatteria);
-          b.addEventListener('levelchange', aggiornaBatteria);
-          aggiornaBatteria();
-        })
-        .catch(() => undefined);
-    }
-
     readTones();
-    staticMode = risparmioRichiesto();
+    staticMode = reduceQuery.matches;
     resize();
     if (staticMode) drawStatic();
     else start();
@@ -415,22 +384,17 @@ export function FlowFieldBackground({
     ro.observe(container);
     themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
     reduceQuery.addEventListener('change', onMediaChange);
-    touchQuery.addEventListener('change', onMediaChange);
     document.addEventListener('visibilitychange', onVisibility);
     window.addEventListener('pointermove', onPointerMove, { passive: true });
     window.addEventListener('blur', onPointerLeave);
     document.documentElement.addEventListener('pointerleave', onPointerLeave);
 
     return () => {
-      smontato = true;
       stop();
       if (roRaf) cancelAnimationFrame(roRaf);
       ro.disconnect();
       themeObserver.disconnect();
       reduceQuery.removeEventListener('change', onMediaChange);
-      touchQuery.removeEventListener('change', onMediaChange);
-      battery?.removeEventListener('chargingchange', aggiornaBatteria);
-      battery?.removeEventListener('levelchange', aggiornaBatteria);
       document.removeEventListener('visibilitychange', onVisibility);
       window.removeEventListener('pointermove', onPointerMove);
       window.removeEventListener('blur', onPointerLeave);
