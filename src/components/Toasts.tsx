@@ -7,7 +7,7 @@ export function Toasts() {
   const { t } = useI18n();
   return (
     <div
-      className="pointer-events-none fixed inset-x-0 bottom-5 z-[130] flex flex-col items-center gap-2 px-4 sm:inset-x-auto sm:end-5 sm:items-end"
+      className="pointer-events-none fixed inset-x-0 bottom-[calc(5.5rem+env(safe-area-inset-bottom))] z-[130] flex flex-col items-center gap-2 px-4 sm:inset-x-auto sm:end-5 sm:items-end xl:bottom-5"
       aria-live="polite"
       aria-atomic="false"
     >

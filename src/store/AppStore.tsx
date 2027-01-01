@@ -56,10 +56,65 @@ interface Toast {
   testo: string;
 }
 
-interface AppContextValue {
-  catalogo: Fragrance[];
+interface TemaContextValue {
   tema: Tema;
   toggleTema: () => void;
+}
+
+const TemaContext = createContext<TemaContextValue | null>(null);
+
+/**
+ * Il tema vive in un contesto separato: cambiare chiaro/scuro ri-renderizza solo
+ * l'interruttore e l'header, non tutte le pagine e le schede.
+ * Durante il cambio si sospendono le transizioni CSS (classe `tema-cambio`):
+ * i colori passano in un solo fotogramma, senza animazioni diffuse.
+ */
+export function TemaProvider({ children }: { children: ReactNode }) {
+  const [tema, setTema] = useState<Tema>(temaIniziale);
+  const pulizia = useRef<number[]>([]);
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', tema === 'dark');
+    scrivi(CHIAVI.tema, tema);
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', tema === 'dark' ? '#12100e' : '#f5f1e9');
+  }, [tema]);
+
+  useEffect(
+    () => () => {
+      for (const id of pulizia.current) window.clearTimeout(id);
+      document.documentElement.classList.remove('tema-cambio');
+    },
+    [],
+  );
+
+  const toggleTema = useCallback(() => {
+    const root = document.documentElement;
+    root.classList.add('tema-cambio');
+    for (const id of pulizia.current) window.clearTimeout(id);
+    pulizia.current = [];
+    // Due fotogrammi coprono il repaint del cambio; poi le transizioni tornano attive.
+    pulizia.current.push(
+      window.setTimeout(() => {
+        root.classList.remove('tema-cambio');
+        pulizia.current = [];
+      }, 140),
+    );
+    setTema((t) => (t === 'dark' ? 'light' : 'dark'));
+  }, []);
+
+  const value = useMemo<TemaContextValue>(() => ({ tema, toggleTema }), [tema, toggleTema]);
+  return <TemaContext.Provider value={value}>{children}</TemaContext.Provider>;
+}
+
+export function useTema(): TemaContextValue {
+  const ctx = useContext(TemaContext);
+  if (!ctx) throw new Error('useTema deve essere usato dentro <TemaProvider>');
+  return ctx;
+}
+
+interface AppContextValue {
+  catalogo: Fragrance[];
   preferiti: string[];
   isPreferito: (id: string) => boolean;
   togglePreferito: (id: string, silenzioso?: boolean) => boolean;
@@ -87,7 +142,6 @@ interface AppContextValue {
 const AppContext = createContext<AppContextValue | null>(null);
 
 export function AppProvider({ children }: { children: ReactNode }) {
-  const [tema, setTema] = useState<Tema>(temaIniziale);
   const [preferiti, setPreferiti] = useState<string[]>(() => {
     const v = leggi<unknown>(CHIAVI.preferiti, []);
     return Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : [];
@@ -146,12 +200,6 @@ export function AppProvider({ children }: { children: ReactNode }) {
       /* ignora */
     }
   }, [ultimaRicerca]);
-  useEffect(() => {
-    document.documentElement.classList.toggle('dark', tema === 'dark');
-    scrivi(CHIAVI.tema, tema);
-    const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', tema === 'dark' ? '#12100e' : '#f5f1e9');
-  }, [tema]);
   useEffect(
     () => () => {
       for (const id of timerRef.current) window.clearTimeout(id);
@@ -171,10 +219,6 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   const chiudiToast = useCallback((id: number) => {
     setToasts((prev) => prev.filter((t) => t.id !== id));
-  }, []);
-
-  const toggleTema = useCallback(() => {
-    setTema((t) => (t === 'dark' ? 'light' : 'dark'));
   }, []);
 
   const isPreferito = useCallback((id: string) => preferiti.includes(id), [preferiti]);
@@ -296,8 +340,6 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const value = useMemo<AppContextValue>(
     () => ({
       catalogo,
-      tema,
-      toggleTema,
       preferiti,
       isPreferito,
       togglePreferito,
@@ -323,8 +365,6 @@ export function AppProvider({ children }: { children: ReactNode }) {
     }),
     [
       catalogo,
-      tema,
-      toggleTema,
       preferiti,
       isPreferito,
       togglePreferito,
@@ -350,7 +390,11 @@ export function AppProvider({ children }: { children: ReactNode }) {
     ],
   );
 
-  return <AppContext.Provider value={value}>{children}</AppContext.Provider>;
+  return (
+    <TemaProvider>
+      <AppContext.Provider value={value}>{children}</AppContext.Provider>
+    </TemaProvider>
+  );
 }
 
 export function useApp(): AppContextValue {

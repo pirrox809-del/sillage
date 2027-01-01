@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react';
 import { Check, ChevronDown } from 'lucide-react';
-import { useI18n, type Lingua } from '../i18n';
+import { precaricaLingua, useI18n, type Lingua } from '../i18n';
 import { cn } from '../lib/utils';
 import { Bandiera } from './Bandiera';
 
@@ -79,9 +79,12 @@ export function LanguageSwitcher({ variante = 'header' }: Props) {
                 lang={l.code}
                 dir="ltr"
                 aria-pressed={attiva}
+                onPointerEnter={() => precaricaLingua(l.code)}
+                onFocus={() => precaricaLingua(l.code)}
+                onPointerDown={() => precaricaLingua(l.code)}
                 onClick={() => setLingua(l.code)}
                 className={cn(
-                  'flex items-center justify-between gap-2 rounded-2xl border px-3.5 py-2.5 text-start text-sm font-medium transition-colors',
+                  'flex min-h-12 items-center justify-between gap-2 rounded-2xl border px-3.5 py-2.5 text-start text-sm font-medium transition-colors',
                   attiva
                     ? 'border-ink bg-ink text-paper'
                     : 'border-line bg-raised/60 text-ink hover:bg-ink/5',
@@ -135,7 +138,7 @@ export function LanguageSwitcher({ variante = 'header' }: Props) {
             setAperto(true);
           }
         }}
-        className="inline-flex h-9 items-center gap-1.5 rounded-full border border-line bg-raised/70 px-3 text-ink transition-colors duration-200 hover:border-ink/25 hover:bg-ink/5"
+        className="language-switcher__trigger inline-flex h-9 items-center gap-1.5 rounded-full border border-line bg-raised/70 px-3 text-ink transition-colors duration-200 hover:border-ink/25 hover:bg-ink/5"
       >
         <Bandiera lingua={lingua} />
         <span aria-hidden="true" className="text-xs font-semibold leading-none">
@@ -165,9 +168,12 @@ export function LanguageSwitcher({ variante = 'header' }: Props) {
                 aria-selected={attiva}
                 lang={l.code}
                 dir="ltr"
+                onPointerEnter={() => precaricaLingua(l.code)}
+                onFocus={() => precaricaLingua(l.code)}
+                onPointerDown={() => precaricaLingua(l.code)}
                 onClick={() => scegli(l.code)}
                 className={cn(
-                  'flex w-full items-center justify-between gap-3 rounded-xl px-3 py-2 text-start transition-colors',
+                  'flex min-h-11 w-full items-center justify-between gap-3 rounded-xl px-3 py-2 text-start transition-colors',
                   attiva ? 'bg-ink text-paper' : 'text-ink hover:bg-ink/5',
                 )}
               >

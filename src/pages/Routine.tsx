@@ -273,7 +273,7 @@ export function Routine() {
       {/* INDICE MOBILE */}
       <nav
         aria-label={t('routine.indiceGuida')}
-        className="sticky top-16 z-30 mt-7 border-y border-line/70 bg-paper/90 py-2.5 backdrop-blur-xl lg:hidden"
+        className="sticky top-16 z-30 mt-7 border-y border-line/70 bg-paper/[0.97] py-2.5 lg:hidden"
       >
         <div className="wrap">
           <div className="no-scrollbar flex gap-2 overflow-x-auto">

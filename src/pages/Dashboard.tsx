@@ -206,7 +206,7 @@ export function Dashboard({ id }: { id: string }) {
     <div className="pb-16">
       {/* BREADCRUMB + RITORNO */}
       <div className="wrap pt-6">
-        <nav aria-label={t('dashboard.breadcrumb.aria')} className="flex flex-wrap items-center gap-1.5 text-xs text-muted">
+        <nav aria-label={t('dashboard.breadcrumb.aria')} className="breadcrumb flex flex-wrap items-center gap-1.5 text-xs text-muted">
           <a href="#/catalogo" className="transition-colors hover:text-ink">
             {t('nav.catalogo')}
           </a>
@@ -245,14 +245,14 @@ export function Dashboard({ id }: { id: string }) {
           <BottleStage
             fragranza={f}
             zoomAttivo={zoom}
-            className="mx-auto max-w-[320px] sm:max-w-[360px] lg:mx-0 lg:max-w-none"
+            className="mx-auto max-w-[230px] sm:max-w-[300px] lg:mx-0 lg:max-w-none"
           >
             <div className="pointer-events-none absolute start-4 top-4 z-20 flex flex-wrap gap-1.5 pe-14">
-              <span className="badge bg-ink/90 text-paper backdrop-blur-sm">{badgeConcentrazione(f)}</span>
-              <span className="badge border border-line/60 bg-raised/95 text-ink backdrop-blur-sm">
+              <span className="badge bg-ink/90 text-paper">{badgeConcentrazione(f)}</span>
+              <span className="badge border border-line/60 bg-raised/95 text-ink">
                 {tl(f.fascia_prezzo)}
               </span>
-              {f._custom ? <span className="badge bg-sage text-white backdrop-blur-sm">{t('dashboard.importato')}</span> : null}
+              {f._custom ? <span className="badge bg-sage text-white">{t('dashboard.importato')}</span> : null}
             </div>
             <button
               type="button"
@@ -264,7 +264,7 @@ export function Dashboard({ id }: { id: string }) {
             >
               {zoom ? <ZoomOut className="h-4 w-4" aria-hidden="true" /> : <ZoomIn className="h-4 w-4" aria-hidden="true" />}
             </button>
-            <p className="pointer-events-none absolute bottom-4 start-4 z-20 max-w-[56%] text-[11px] leading-snug text-ink/60">
+            <p className="pointer-events-none absolute bottom-4 start-4 z-20 hidden max-w-[56%] text-[11px] leading-snug text-ink/60 sm:block">
               {f.immagine?.url ? t('dashboard.immagine.illustrativa') : t('dashboard.immagine.procedurale')}
             </p>
           </BottleStage>

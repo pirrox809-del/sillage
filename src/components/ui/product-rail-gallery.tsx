@@ -172,6 +172,18 @@ export function ProfumoRailHero({
     setPlaying(autoplay);
   }, [autoplay]);
 
+  // Su touch/tablet l'autoplay si ferma: niente carosello che gira da solo e
+  // niente fisica in rAF mentre l'utente legge. Riparte solo se l'utente tocca una voce.
+  React.useEffect(() => {
+    const mq = window.matchMedia("(hover: none), (pointer: coarse)");
+    const update = () => {
+      if (mq.matches) setPlaying(false);
+    };
+    update();
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, []);
+
   React.useLayoutEffect(() => {
     const stage = stageRef.current;
     if (!stage) return;
@@ -400,6 +412,7 @@ export function ProfumoRailHero({
   const brushed = React.useRef(false);
   React.useEffect(() => {
     if (!size.width || brushed.current || reduced) return;
+    if (window.matchMedia("(hover: none), (pointer: coarse)").matches) return;
     brushed.current = true;
     const timers = items.map((_, i) => window.setTimeout(() => impulse(i, 46 - i * 2.5), 120 + i * 55));
     return () => timers.forEach((t) => window.clearTimeout(t));
@@ -777,7 +790,7 @@ export function ProfumoRailHero({
       </div>
 
       {size.carousel && count > 1 && (
-        <div className="relative z-10 mt-1 flex justify-center gap-1.5" role="group" aria-label={labels.show}>
+        <div className="relative z-10 -my-1 mt-0 flex justify-center" role="group" aria-label={labels.show}>
           {items.map((item, i) => (
             <button
               key={item.id}
@@ -788,10 +801,16 @@ export function ProfumoRailHero({
                 stop();
                 choose(i);
               }}
-              className={`h-1.5 rounded-full outline-none transition-[width,background-color] duration-300 focus-visible:ring-2 focus-visible:ring-brass focus-visible:ring-offset-2 focus-visible:ring-offset-surface ${
-                carouselIndex === i ? "w-6 bg-ink" : "w-1.5 bg-ink/25 hover:bg-ink/45"
-              }`}
-            />
+              /* Area di tocco 28×28 attorno al puntino: resta identico alla vista, comodo col pollice. */
+              className="flex h-7 w-7 items-center justify-center rounded-full outline-none focus-visible:ring-2 focus-visible:ring-brass focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
+            >
+              <span
+                aria-hidden="true"
+                className={`h-1.5 rounded-full transition-[width,background-color] duration-300 ${
+                  carouselIndex === i ? "w-6 bg-ink" : "w-1.5 bg-ink/25"
+                }`}
+              />
+            </button>
           ))}
         </div>
       )}
@@ -1074,7 +1093,7 @@ function Detail({
     >
       <div
         aria-hidden="true"
-        className={`absolute inset-0 bg-paper/90 backdrop-blur-xl transition-opacity duration-300 motion-reduce:transition-none ${shown ? "opacity-100" : "opacity-0"}`}
+        className={`absolute inset-0 bg-paper/[0.97] transition-opacity duration-300 motion-reduce:transition-none ${shown ? "opacity-100" : "opacity-0"}`}
         onClick={dismiss}
       />
       <button

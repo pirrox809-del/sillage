@@ -11,7 +11,8 @@ export default defineConfig({
     rollupOptions: {
       output: {
         manualChunks: {
-          charts: ['recharts'],
+          // Solo le icone restano un vendor chunk dell'entry. I grafici seguono
+          // le pagine lazy (Dashboard, Confronta): nessun modulepreload all'avvio.
           icons: ['lucide-react'],
         },
       },

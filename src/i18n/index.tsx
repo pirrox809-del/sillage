@@ -1,9 +1,11 @@
 import {
   createContext,
+  startTransition,
   useCallback,
   useContext,
   useEffect,
   useMemo,
+  useRef,
   useState,
   type ReactNode,
 } from 'react';
@@ -17,17 +19,8 @@ import {
   type LinguaInfo,
 } from './config';
 import it from './locales/it';
-import { ALTRE_LINGUE } from './locales';
-import { CONTENUTI } from './content';
+import type { ContenutiLingua } from './content/tipi';
 import { ROUTINE_IT, type ContenutiRoutine } from '../data/routine';
-import routineEn from './content/routine.en';
-import routineFr from './content/routine.fr';
-import routineEs from './content/routine.es';
-import routineDe from './content/routine.de';
-import routinePt from './content/routine.pt';
-import routineAr from './content/routine.ar';
-import routineJa from './content/routine.ja';
-import routineZh from './content/routine.zh';
 import { impostaLocale } from '../lib/utils';
 
 export type { Lingua, LinguaInfo } from './config';
@@ -35,6 +28,13 @@ export { LINGUE } from './config';
 export type Chiave = keyof typeof it;
 
 type Variabili = Record<string, string | number>;
+
+interface PacchettoLingua {
+  dizionario: Record<string, string>;
+  frasi: Record<string, string>;
+  descrizioni: Record<string, string>;
+  routine: ContenutiRoutine;
+}
 
 /* ------------------------------------------------------------------ */
 /* Stato di modulo: usato anche dalle funzioni pure (lib/*)            */
@@ -47,28 +47,60 @@ let descrizioniAttive: Record<string, string> = {};
 let routineAttiva: ContenutiRoutine = ROUTINE_IT;
 let pluraleAttivo: Intl.PluralRules = new Intl.PluralRules(infoLingua(LINGUA_DEFAULT).locale);
 
-const ROUTINE_LINGUE: Record<Exclude<Lingua, 'it'>, ContenutiRoutine> = {
-  en: routineEn,
-  fr: routineFr,
-  es: routineEs,
-  de: routineDe,
-  pt: routinePt,
-  ar: routineAr,
-  ja: routineJa,
-  zh: routineZh,
-};
+const pacchetti = new Map<Lingua, PacchettoLingua>();
+const caricamenti = new Map<Lingua, Promise<PacchettoLingua>>();
 
-function attiva(lingua: Lingua): void {
-  if (lingua === linguaAttiva && dizionarioAttivo !== it) return;
+/*
+ * Le lingue diverse dall'italiano vivono in chunk separati: all'avvio si scarica
+ * solo l'italiano (più il pacchetto della lingua salvata, se diversa). Il primo
+ * passaggio a una lingua ne carica il dizionario, le frasi, le descrizioni e la
+ * routine una sola volta, poi resta in cache per i cambi successivi.
+ */
+function caricaPacchetto(lingua: Lingua): Promise<PacchettoLingua> {
+  const inCache = pacchetti.get(lingua);
+  if (inCache) return Promise.resolve(inCache);
+  const inCorso = caricamenti.get(lingua);
+  if (inCorso) return inCorso;
+
+  const promessa = (async (): Promise<PacchettoLingua> => {
+    if (lingua === 'it') return { dizionario: it, frasi: {}, descrizioni: {}, routine: ROUTINE_IT };
+    const [modDizionario, modContenuti, modRoutine] = await Promise.all([
+      import(`./locales/${lingua}.ts`),
+      import(`./content/${lingua}.ts`),
+      import(`./content/routine.${lingua}.ts`),
+    ]);
+    const dizionario = { ...it, ...(modDizionario.default as Record<string, string>) };
+    const contenuti = modContenuti.default as ContenutiLingua;
+    const pacchetto: PacchettoLingua = {
+      dizionario,
+      frasi: contenuti.frasi ?? {},
+      descrizioni: contenuti.descrizioni ?? {},
+      routine: modRoutine.default as ContenutiRoutine,
+    };
+    pacchetti.set(lingua, pacchetto);
+    return pacchetto;
+  })();
+
+  caricamenti.set(lingua, promessa);
+  promessa.catch(() => caricamenti.delete(lingua));
+  return promessa;
+}
+
+/** Scarica in anticipo il pacchetto di una lingua (hover o apertura del selettore). */
+export function precaricaLingua(lingua: Lingua): void {
+  if (lingua === 'it' || pacchetti.has(lingua)) return;
+  void caricaPacchetto(lingua).catch(() => undefined);
+}
+
+function attiva(lingua: Lingua, pacchetto: PacchettoLingua): void {
   linguaAttiva = lingua;
   const info = infoLingua(lingua);
   impostaLocale(info.locale);
   pluraleAttivo = new Intl.PluralRules(info.locale);
-  dizionarioAttivo = lingua === 'it' ? it : ({ ...it, ...(ALTRE_LINGUE[lingua] ?? {}) } as Record<string, string>);
-  const contenuti = CONTENUTI[lingua];
-  frasiAttive = lingua === 'it' ? {} : (contenuti.frasi ?? {});
-  descrizioniAttive = lingua === 'it' ? {} : (contenuti.descrizioni ?? {});
-  routineAttiva = lingua === 'it' ? ROUTINE_IT : (ROUTINE_LINGUE[lingua] ?? ROUTINE_IT);
+  dizionarioAttivo = pacchetto.dizionario;
+  frasiAttive = pacchetto.frasi;
+  descrizioniAttive = pacchetto.descrizioni;
+  routineAttiva = pacchetto.routine;
 }
 
 /** Lingua attualmente attiva (per cache e ordinamenti nelle funzioni pure). */
@@ -133,13 +165,50 @@ export interface I18nContextValue {
 
 const I18nContext = createContext<I18nContextValue | null>(null);
 
-export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [lingua, setLinguaState] = useState<Lingua>(() => linguaSalvata() ?? LINGUA_DEFAULT);
+function pacchettoIniziale(lingua: Lingua): PacchettoLingua | null {
+  if (lingua === 'it') return { dizionario: it, frasi: {}, descrizioni: {}, routine: ROUTINE_IT };
+  return pacchetti.get(lingua) ?? null;
+}
 
-  // Aggiorna lo stato di modulo prima di renderizzare i figli.
-  attiva(lingua);
+export function LanguageProvider({ children }: { children: ReactNode }) {
+  const iniziale = useMemo<Lingua>(() => linguaSalvata() ?? LINGUA_DEFAULT, []);
+  const [lingua, setLinguaState] = useState<Lingua>(iniziale);
+  const [pronta, setPronta] = useState<boolean>(() => iniziale === 'it');
+  const ultimaRichiesta = useRef<Lingua>(iniziale);
+
+  // Applica il pacchetto alla prima renderizzazione utile (italiano: subito).
+  const pacchettoCorrente = pacchetti.get(lingua) ?? null;
+  if (pronta) {
+    attiva(lingua, lingua === 'it' ? { dizionario: it, frasi: {}, descrizioni: {}, routine: ROUTINE_IT } : pacchettoCorrente!);
+  }
+
+  // Lingua salvata diversa dall'italiano: carica il chunk prima di mostrare l'app.
+  useEffect(() => {
+    if (pronta) return;
+    let annullato = false;
+    caricaPacchetto(lingua).then(
+      (pacchetto) => {
+        if (annullato) return;
+        pacchetti.set(lingua, pacchetto);
+        attiva(lingua, pacchetto);
+        startTransition(() => setPronta(true));
+      },
+      () => {
+        if (annullato) return;
+        attiva('it', { dizionario: it, frasi: {}, descrizioni: {}, routine: ROUTINE_IT });
+        startTransition(() => {
+          setLinguaState('it');
+          setPronta(true);
+        });
+      },
+    );
+    return () => {
+      annullato = true;
+    };
+  }, [lingua, pronta]);
 
   useEffect(() => {
+    if (!pronta) return;
     const info = infoLingua(lingua);
     const root = document.documentElement;
     root.lang = info.code;
@@ -150,12 +219,34 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     } catch {
       /* quota piena o storage disabilitato: la lingua resta in memoria */
     }
-  }, [lingua]);
+  }, [lingua, pronta]);
 
-  const setLingua = useCallback((nuova: Lingua) => {
-    if (LINGUE.some((l) => l.code === nuova)) setLinguaState(nuova);
-  }, []);
+  const setLingua = useCallback(
+    (nuova: Lingua) => {
+      if (!LINGUE.some((l) => l.code === nuova)) return;
+      if (nuova === ultimaRichiesta.current) return;
+      ultimaRichiesta.current = nuova;
+      const pronto = pacchettoIniziale(nuova);
+      if (pronto) {
+        attiva(nuova, pronto);
+        // Transizione interrompibile: la UI resta reattiva mentre i componenti si aggiornano.
+        startTransition(() => setLinguaState(nuova));
+        return;
+      }
+      // Pacchetto non ancora in memoria: caricalo e poi applica in un'unica transizione.
+      void caricaPacchetto(nuova)
+        .then((pacchetto) => {
+          // Se nel frattempo l'utente ha già scelto altro, prevale l'ultima scelta.
+          if (ultimaRichiesta.current !== nuova) return;
+          attiva(nuova, pacchetto);
+          startTransition(() => setLinguaState(nuova));
+        })
+        .catch(() => undefined);
+    },
+    [],
+  );
 
+  const pacchetto = pacchetti.get(lingua) ?? null;
   const value = useMemo<I18nContextValue>(
     () => ({
       lingua,
@@ -168,9 +259,12 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       td: (id, fallback) => td(id, fallback),
       routine: routineAttiva,
     }),
-    [lingua, setLingua],
+    // `pacchetto` cambia quando arriva il chunk di una lingua: ricalcola routine e wrapper.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [lingua, pacchetto, setLingua],
   );
 
+  if (!pronta) return null;
   return <I18nContext.Provider value={value}>{children}</I18nContext.Provider>;
 }
 

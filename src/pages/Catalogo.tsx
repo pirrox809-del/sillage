@@ -331,7 +331,7 @@ export function Catalogo() {
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-[300px_minmax(0,1fr)]">
           {/* Sidebar desktop */}
           <aside className="hidden lg:block" aria-label={t('catalogo.filtriCatalogo')}>
-            <div className="sticky top-20 max-h-[calc(100vh-5.75rem)] overflow-y-auto rounded-3xl border border-line bg-surface/80 p-4 shadow-soft backdrop-blur-sm">
+            <div className="sticky top-20 max-h-[calc(100vh-5.75rem)] overflow-y-auto rounded-3xl border border-line bg-surface/95 p-4 shadow-soft">
               <FilterPanel
                 idPrefix="side"
                 filtri={filtri}

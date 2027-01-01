@@ -498,7 +498,7 @@ export function FilterPanel({ filtri, limiti, catalogo, onChange, onReset }: Pro
           ) : (
             brandsPerLettera.map(([iniziale, lista]) => (
               <div key={iniziale}>
-                <p className="sticky top-0 z-[1] bg-surface/95 py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-muted backdrop-blur-sm">
+                <p className="sticky top-0 z-[1] bg-surface py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-muted">
                   {iniziale}
                 </p>
                 <ul className="space-y-0.5">

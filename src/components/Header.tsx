@@ -9,7 +9,7 @@ import {
   Sparkles,
   X,
 } from 'lucide-react';
-import { useApp } from '../store/AppStore';
+import { useApp, useTema } from '../store/AppStore';
 import { useRoute } from '../lib/router';
 import { cn } from '../lib/utils';
 import { useI18n, type Chiave } from '../i18n';
@@ -34,7 +34,8 @@ const VOCI: Voce[] = [
 ];
 
 export function Header() {
-  const { tema, toggleTema, confronto, preferiti, collezione, catalogo } = useApp();
+  const { confronto, preferiti, collezione, catalogo } = useApp();
+  const { tema, toggleTema } = useTema();
   const { t } = useI18n();
   const route = useRoute();
   const [aperto, setAperto] = useState(false);
@@ -60,7 +61,7 @@ export function Header() {
   }, [aperto]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line/70 bg-paper/85 backdrop-blur-xl after:pointer-events-none after:absolute after:inset-x-0 after:bottom-0 after:h-px after:bg-gradient-to-r after:from-transparent after:via-brass/70 after:to-transparent">
+    <header className="sticky top-0 z-50 border-b border-line/70 bg-paper/95 after:pointer-events-none after:absolute after:inset-x-0 after:bottom-0 after:h-px after:bg-gradient-to-r after:from-transparent after:via-brass/70 after:to-transparent">
       <div className="wrap flex h-16 items-center justify-between gap-3">
         <a href="#/catalogo" className="group flex shrink-0 items-center gap-2.5" title={t('header.vaiCatalogo')}>
           <Logo className="h-9 w-auto text-brass drop-shadow-[0_2px_10px_rgba(196,152,54,0.35)] transition-transform duration-300 group-hover:-rotate-6" />

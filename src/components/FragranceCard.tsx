@@ -57,7 +57,7 @@ export function FragranceCard({ fragranza: f, className, affinita, azioniCollezi
   return (
     <article
       className={cn(
-        'group relative flex min-w-0 flex-col rounded-3xl border border-line bg-surface transition-all duration-300 before:pointer-events-none before:absolute before:inset-x-10 before:top-0 before:z-20 before:h-px before:bg-gradient-to-r before:from-transparent before:via-brass/80 before:to-transparent hover:-translate-y-1 hover:border-brass/50 hover:shadow-lift',
+        'group relative flex min-w-0 flex-col rounded-3xl border border-line bg-surface duration-300 before:pointer-events-none before:absolute before:inset-x-10 before:top-0 before:z-20 before:h-px before:bg-gradient-to-r before:from-transparent before:via-brass/80 before:to-transparent [transition:transform_280ms_ease,border-color_200ms_ease,box-shadow_280ms_ease] lg:hover:-translate-y-1 lg:hover:border-brass/50 lg:hover:shadow-lift',
         className,
       )}
       style={{ ['--accento' as string]: accento }}
@@ -67,14 +67,14 @@ export function FragranceCard({ fragranza: f, className, affinita, azioniCollezi
         <BottleImage fragranza={f} className="rounded-none" />
 
         <div className="pointer-events-none absolute start-3 top-3 z-10 flex flex-wrap gap-1.5">
-          <span className="badge bg-ink/90 text-paper backdrop-blur-sm">{badgeConcentrazione(f)}</span>
-          {f._custom ? <span className="badge bg-sage text-white backdrop-blur-sm">{t('card.importato')}</span> : null}
+          <span className="badge bg-ink/90 text-paper">{badgeConcentrazione(f)}</span>
+          {f._custom ? <span className="badge bg-sage text-white">{t('card.importato')}</span> : null}
         </div>
 
         <div className="pointer-events-none absolute end-3 top-3 z-10">
           <span
             className={cn(
-              'badge border border-line/60 shadow-sm backdrop-blur-sm',
+              'badge border border-line/60 shadow-sm',
               COLORI_FASCIA[f.fascia_prezzo] ?? 'bg-raised text-ink',
             )}
           >

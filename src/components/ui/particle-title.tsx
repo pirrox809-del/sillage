@@ -541,6 +541,25 @@ function usePrefersReducedMotion() {
   return reduce;
 }
 
+/**
+ * Dispositivi touch, tablet e schermi sotto i 1024px: il titolo resta testo reale,
+ * nitido e immediato, senza canvas né particelle (meno lavoro per CPU e batteria).
+ */
+function useLowPower() {
+  const query = '(hover: none), (pointer: coarse), (max-width: 1023px)';
+  const [low, setLow] = useState(
+    () => typeof window !== 'undefined' && window.matchMedia(query).matches,
+  );
+  useEffect(() => {
+    const mq = window.matchMedia(query);
+    const on = () => setLow(mq.matches);
+    on();
+    mq.addEventListener('change', on);
+    return () => mq.removeEventListener('change', on);
+  }, []);
+  return low;
+}
+
 /** Scuro quando `<html>` porta `.dark` (o `data-theme="dark"`); altrimenti segue il sistema. */
 function leggiTemaScuro(): boolean {
   const root = document.documentElement;
@@ -619,12 +638,14 @@ export function ParticleTitle({
   align = 'center',
 }: ParticleTitleProps) {
   const reduce = usePrefersReducedMotion();
+  const lowPower = useLowPower();
   const dark = useIsDark();
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  const statico = reduce || lowPower;
 
   useEffect(() => {
     const cv = canvasRef.current;
-    if (reduce || !cv) return;
+    if (statico || !cv) return;
     const pal = dark ? DARK : LIGHT;
     const engine = createEngine(cv, text, pal, { maxFontSize, fontWeight, fontFamily, align });
     if (!engine) return;
@@ -667,9 +688,9 @@ export function ParticleTitle({
       ro.disconnect();
       engine.destroy();
     };
-  }, [reduce, dark, text, maxFontSize, fontWeight, fontFamily, align]);
+  }, [statico, dark, text, maxFontSize, fontWeight, fontFamily, align]);
 
-  if (reduce) {
+  if (statico) {
     return <Tag className={cn(headingClassName, className)}>{children ?? text}</Tag>;
   }
 
