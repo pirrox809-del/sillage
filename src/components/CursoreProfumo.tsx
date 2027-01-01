@@ -7,8 +7,8 @@ const SELEZIONE_INTERATTIVA =
 
 /**
  * Cursore personalizzato: freccia carbone con profilo oro e goccia interna trasparente.
- * L'icona sorgente è 192×192 px con la punta esattamente in (8,8); viene mostrata a 28×28 px
- * (punta a ~1,17px) per restare discreta e nitida anche sugli schermi ad alta densità.
+ * L'icona sorgente è 192×192 px con la punta esattamente in (8,8); viene mostrata a 24×24 px
+ * (punta a 1px) per restare discreta e nitida anche sugli schermi ad alta densità.
  * Posizione scritta 1:1 sull'evento di movimento, agganciata ai pixel fisici dello schermo.
  */
 export function CursoreProfumo() {
@@ -102,7 +102,7 @@ export function CursoreProfumo() {
   return (
     <div ref={riferimento} className="cursore-profumo" aria-hidden="true">
       <div className="cursore-profumo__corpo">
-        <img src={cursoreSillage} alt="" width={28} height={28} draggable={false} />
+        <img src={cursoreSillage} alt="" width={24} height={24} draggable={false} />
       </div>
     </div>
   );
